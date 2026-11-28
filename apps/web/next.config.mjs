@@ -29,6 +29,7 @@ const nextConfig = {
   transpilePackages: ["@yagoo-dori/core"],
   poweredByHeader: false,
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: ["lucide-react", "motion"],
   },
 };
