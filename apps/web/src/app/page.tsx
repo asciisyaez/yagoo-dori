@@ -134,7 +134,7 @@ export default function HomePage() {
             {currentBanner.offerNote && <p>{currentBanner.offerNote}</p>}
             <dl className="current-banner-stats">
               <div><dt>Featured</dt><dd>{bannerCards.length + currentBanner.announcedMembers.length} × ★5</dd></div>
-              <div><dt>Scheduled songs</dt><dd>{currentBanner.eventTracks.length}</dd></div>
+              <div><dt>{currentBanner.eventType === "spotlight" ? "Scheduled songs" : "Event songs"}</dt><dd>{currentBanner.eventTracks.length}</dd></div>
               <div><dt>Gacha ends (JST)</dt><dd>{bannerEndLabel}</dd></div>
             </dl>
             <Link className="secondary-action current-banner-action" href="/cards?rarity=5">
@@ -161,7 +161,7 @@ export default function HomePage() {
           </div>
         </div>
         <div className="announced-banner-schedule">
-          <h3>{currentBanner.eventName} · scheduled songs</h3>
+          <h3>{currentBanner.eventName} · {currentBanner.eventType === "spotlight" ? "scheduled songs" : "event songs"}</h3>
           <p>{currentBanner.eventType === "spotlight" ? "Spotlight event" : currentBanner.eventType === "point-rally" ? "Point rally event" : "Score-challenge event"} · starts {eventStartLabel} JST{eventEndLabel ? `–${eventEndLabel} JST.` : "; end time not announced."}</p>
           <ul>
             {currentBanner.eventTracks.map((track) => (

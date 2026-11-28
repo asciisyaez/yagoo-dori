@@ -77,15 +77,15 @@ describe("holomem Board model", () => {
     })).toEqual(gated);
   });
 
-  it("derives the real deterministic 154-group, 173-edge topology", () => {
+  it("derives the real deterministic 156-group, 177-edge topology", () => {
     expect(boardAdjacency.ruleId).toBe("board-derived-adjacency");
     expect(boardAdjacency.startGroupId).toBe("S-001");
-    expect(boardAdjacency.nodeGroupCount).toBe(154);
-    expect(boardAdjacency.edgeCount).toBe(173);
+    expect(boardAdjacency.nodeGroupCount).toBe(156);
+    expect(boardAdjacency.edgeCount).toBe(177);
     expect(boardAdjacency.treeModelIds).toHaveLength(4);
-    expect([...boardAdjacency.neighborsByGroupId.keys()]).toHaveLength(154);
+    expect([...boardAdjacency.neighborsByGroupId.keys()]).toHaveLength(156);
     expect(boardAdjacency.treeModelIds.map((id) => [...boardAdjacency.cellByGroupIdByTreeModel.get(id)!.keys()].length))
-      .toEqual([154, 154, 154, 154]);
+      .toEqual([156, 156, 156, 156]);
     expect(buildBoardAdjacency()).toEqual(boardAdjacency);
 
     const input = clonedCatalogs();
@@ -120,7 +120,7 @@ describe("holomem Board model", () => {
     missingPosition.boardNodePositions = missingPosition.boardNodePositions.filter(
       (row) => !(row.treeModelId === "tree-model-004" && row.nodeGroupId === "S-001"),
     );
-    expect(() => buildBoardAdjacency(missingPosition)).toThrow(/tree-model-004 must have exactly 154 groups/);
+    expect(() => buildBoardAdjacency(missingPosition)).toThrow(/tree-model-004 must have exactly 156 groups/);
 
     const duplicateCell = clonedCatalogs();
     const root = duplicateCell.boardNodePositions.find((row) => row.treeModelId === "tree-model-001" && row.nodeGroupId === "S-001")!;

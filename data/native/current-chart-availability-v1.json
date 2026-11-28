@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/HolodoriDB/holodori-db-eng-diff",
-    "commit": "bd0d2f234590ed4bc325978057eef60224014465",
-    "masterVersion": "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875",
+    "commit": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
+    "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
     "table": "MusicDifficultyChart.json",
-    "sourceSha256": "c92c64c02fd5985922b0742b5b1cb8d48ad8d866c9f4b67b55ad595699590c79",
-    "retrievedAt": "2026-11-14"
+    "sourceSha256": "3ae2b14cc98cedc06064c4f5aff321793bf683a70791f3919a5e2a580caa3231",
+    "retrievedAt": "2026-11-28"
   },
   "historicalScoringCommit": "f7428d4092d57b34311f030e00ff46e7dbbc29e8",
   "counts": {
-    "currentCharts": 960,
-    "currentSongs": 240,
-    "currentTimingUnavailable": 960,
+    "currentCharts": 980,
+    "currentSongs": 245,
+    "currentTimingUnavailable": 980,
     "alsoInHistoricalScoringSnapshot": 812,
-    "newlyObservedChartKeys": 148,
+    "newlyObservedChartKeys": 168,
     "historicalKeysAbsentFromCurrent": 0
   },
   "charts": [
@@ -9139,6 +9139,166 @@
       "presentInHistoricalScoringSnapshot": false
     },
     {
+      "key": "m0405:easy",
+      "songId": "m0405",
+      "difficulty": "easy",
+      "fullComboNoteCount": 386,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0405:expert",
+      "songId": "m0405",
+      "difficulty": "expert",
+      "fullComboNoteCount": 1267,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0405:hard",
+      "songId": "m0405",
+      "difficulty": "hard",
+      "fullComboNoteCount": 956,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0405:normal",
+      "songId": "m0405",
+      "difficulty": "normal",
+      "fullComboNoteCount": 465,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0407:easy",
+      "songId": "m0407",
+      "difficulty": "easy",
+      "fullComboNoteCount": 265,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0407:expert",
+      "songId": "m0407",
+      "difficulty": "expert",
+      "fullComboNoteCount": 723,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0407:hard",
+      "songId": "m0407",
+      "difficulty": "hard",
+      "fullComboNoteCount": 522,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0407:normal",
+      "songId": "m0407",
+      "difficulty": "normal",
+      "fullComboNoteCount": 415,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0408:easy",
+      "songId": "m0408",
+      "difficulty": "easy",
+      "fullComboNoteCount": 312,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0408:expert",
+      "songId": "m0408",
+      "difficulty": "expert",
+      "fullComboNoteCount": 1049,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0408:hard",
+      "songId": "m0408",
+      "difficulty": "hard",
+      "fullComboNoteCount": 908,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0408:normal",
+      "songId": "m0408",
+      "difficulty": "normal",
+      "fullComboNoteCount": 474,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0409:easy",
+      "songId": "m0409",
+      "difficulty": "easy",
+      "fullComboNoteCount": 203,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0409:expert",
+      "songId": "m0409",
+      "difficulty": "expert",
+      "fullComboNoteCount": 831,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0409:hard",
+      "songId": "m0409",
+      "difficulty": "hard",
+      "fullComboNoteCount": 550,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0409:normal",
+      "songId": "m0409",
+      "difficulty": "normal",
+      "fullComboNoteCount": 279,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
       "key": "m0413:easy",
       "songId": "m0413",
       "difficulty": "easy",
@@ -9217,6 +9377,46 @@
       "currentTiming": "unavailable",
       "reason": "source-omits-current-hash-and-timing",
       "presentInHistoricalScoringSnapshot": true
+    },
+    {
+      "key": "m0462:easy",
+      "songId": "m0462",
+      "difficulty": "easy",
+      "fullComboNoteCount": 240,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0462:expert",
+      "songId": "m0462",
+      "difficulty": "expert",
+      "fullComboNoteCount": 820,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0462:hard",
+      "songId": "m0462",
+      "difficulty": "hard",
+      "fullComboNoteCount": 534,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
+    },
+    {
+      "key": "m0462:normal",
+      "songId": "m0462",
+      "difficulty": "normal",
+      "fullComboNoteCount": 312,
+      "currentChartHash": null,
+      "currentTiming": "unavailable",
+      "reason": "source-omits-current-hash-and-timing",
+      "presentInHistoricalScoringSnapshot": false
     },
     {
       "key": "m0524:easy",

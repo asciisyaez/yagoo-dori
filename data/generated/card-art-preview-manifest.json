@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "expectedCount": 155,
+  "expectedCount": 159,
   "sourceManifest": {
     "path": "data/generated/card-art-manifest.json",
-    "sha256": "eb6061015277d1e8f0b57be3a11bda01916bec967dab2de6f0d6bcba4365d1fb",
+    "sha256": "de910c873bb1d1462dda11637b898645e1868ab5fd0abe5106524d31c2e32824",
     "schemaVersion": 2,
-    "retrievedAt": "2026-11-14"
+    "retrievedAt": "2026-11-28"
   },
   "generator": {
     "library": "sharp",
@@ -2189,6 +2189,62 @@
         "path": "/game/previews/card-00019-5-uniq-0108-00.webp",
         "sha256": "c0273c45125f319a6b41f82bdada930380addad386b15e6437757d94793c8bb7",
         "bytes": 68728,
+        "width": 1024,
+        "height": 576
+      }
+    },
+    {
+      "cardId": "card-00028-5-uniq-0121-00",
+      "source": {
+        "path": "/game/illustrations/card-00028-5-uniq-0121-00.webp",
+        "sha256": "be1533f454055c5930ee1a7577b09878ce569248cdaad4b6d29b504f12388136"
+      },
+      "output": {
+        "path": "/game/previews/card-00028-5-uniq-0121-00.webp",
+        "sha256": "632032b62017c569a7ff432bf3b2f4399ac235dc4cb53159ca5071c6843bccfc",
+        "bytes": 68178,
+        "width": 1024,
+        "height": 576
+      }
+    },
+    {
+      "cardId": "card-04003-5-uniq-0122-00",
+      "source": {
+        "path": "/game/illustrations/card-04003-5-uniq-0122-00.webp",
+        "sha256": "367f59273fbb5847426e7aed51611947e9f2d0c0cfd6b5361172fb5390cd0a99"
+      },
+      "output": {
+        "path": "/game/previews/card-04003-5-uniq-0122-00.webp",
+        "sha256": "7585aa998ebe554edd488488459f64bdd9306ebb3b1a2039a8a74bfef1a96c8f",
+        "bytes": 81066,
+        "width": 1024,
+        "height": 576
+      }
+    },
+    {
+      "cardId": "card-00015-5-uniq-0120-00",
+      "source": {
+        "path": "/game/illustrations/card-00015-5-uniq-0120-00.webp",
+        "sha256": "a718701b1aef653f3469c988fadd6ff1c40c6bee000d1a275769541bab6d6d50"
+      },
+      "output": {
+        "path": "/game/previews/card-00015-5-uniq-0120-00.webp",
+        "sha256": "9bb60eb9ffdbb46524c3e9e911c0d79ed609bae62370f2fde63ab75c92fd1462",
+        "bytes": 55352,
+        "width": 1024,
+        "height": 576
+      }
+    },
+    {
+      "cardId": "card-04013-5-uniq-0123-00",
+      "source": {
+        "path": "/game/illustrations/card-04013-5-uniq-0123-00.webp",
+        "sha256": "184d90d3cd0f6373bb7587dfb5f5c45631a81e885a7aa365f8ed2d4ff44210d5"
+      },
+      "output": {
+        "path": "/game/previews/card-04013-5-uniq-0123-00.webp",
+        "sha256": "0e7e64a32f9d3dfd1539433b79dde200c2e7f20cc476d714b0b3d0d1cddb2fb8",
+        "bytes": 60512,
         "width": 1024,
         "height": 576
       }

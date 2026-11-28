@@ -8,8 +8,8 @@ const outputFile = join(root, "data", "generated", "holodori-mechanics.json");
 
 const sourceSnapshot = {
   repository: "https://github.com/HolodoriDB/holodori-db-eng-diff",
-  commit: "bd0d2f234590ed4bc325978057eef60224014465",
-  masterVersion: "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875",
+  commit: "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
+  masterVersion: "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
 };
 
 const retrievedAt = process.argv
@@ -222,6 +222,13 @@ const runtimeRules = [
     sourceRefs: ["holodori-eng:LiveActiveSkillLevel.json", "holodori-eng:LangGeneratedLiveActiveSkillLevel_Eng.json"],
   },
   {
+    id: "passive-active-activation-rate",
+    status: "corroborated",
+    blocksScoring: false,
+    statement: "A persistent Passive Skill Activation Rate UP grant adds its declared permil to each eligible Member's Active check chance, capped at 1000. Capped recipient allocation is deterministic but its exact resolver is undocumented.",
+    sourceRefs: ["holodori-eng:LivePassiveSkillEffect.json", "holodori-eng:LangGeneratedLivePassiveSkillLevel_Eng.json", "game8:skill-order"],
+  },
+  {
     id: "member-upgrade-bonus-neutralized",
     status: "verified",
     blocksScoring: false,
@@ -400,6 +407,7 @@ const passiveKindByType = {
   LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_SENSE_UP_PERMIL_UP: "sense-up",
   LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_ALL_PARAMETER_UP_PERMIL_UP: "all-parameters-up",
   LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_EFFECT_UP_PERMIL_UP: "active-skill-effect-up",
+  LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP: "activation-rate-up",
 };
 
 const targetKindByType = {

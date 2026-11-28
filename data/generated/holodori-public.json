@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-11-14",
+  "retrievedAt": "2026-11-28",
   "sourceSnapshots": {
     "english": {
       "repository": "https://github.com/HolodoriDB/holodori-db-eng-diff",
-      "commit": "bd0d2f234590ed4bc325978057eef60224014465",
-      "masterVersion": "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875"
+      "commit": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
+      "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85"
     },
     "japanese": {
       "repository": "https://github.com/HolodoriDB/holodori-db-jpn-diff",
-      "commit": "f7e4961e2d9d5b1d1608b550345d78f9d1f6ce73",
-      "masterVersion": "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875"
+      "commit": "45316bc9d4de209fd8502e5a5250bc48a5a12fc2",
+      "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85"
     },
     "art": {
       "page": "https://appmedia.jp/hololive-dreams",
@@ -33,9 +33,9 @@
   "counts": {
     "talents": 54,
     "fourStar": 54,
-    "fiveStar": 101,
-    "total": 155,
-    "art": 155
+    "fiveStar": 105,
+    "total": 159,
+    "art": 159
   },
   "notes": [
     "HolodoriDB tables are joined by explicit IDs and pinned commits.",
@@ -2237,6 +2237,128 @@
         "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-gen_4-2",
         "additionalEffectGroupId": null,
         "additionalTriggerGroupId": null
+      }
+    },
+    {
+      "id": "card-00028-5-uniq-0121-00",
+      "firstSeenAt": "2026-11-28",
+      "slug": "himemori-luna-resplendent-princess-symphony-card-00028-5-uniq-0121-00",
+      "talentId": "chr-00028",
+      "generationOrder": 124,
+      "talentName": "Himemori Luna",
+      "title": "Resplendent Princess Symphony",
+      "titleJa": "輝きのプリンセスシンフォニー",
+      "rarity": 5,
+      "attribute": "cute",
+      "generation": "Gen 4",
+      "groups": [
+        "Gen 4"
+      ],
+      "branch": "hololive Japan",
+      "color": "#FF93D0",
+      "assetId": "00028-5-uniq-0121-00",
+      "artPath": "/game/cards/card-00028-5-uniq-0121-00.webp",
+      "illustrationPath": "/game/illustrations/card-00028-5-uniq-0121-00.webp",
+      "maxLevel": 80,
+      "parameterDistribution": {
+        "performance": 0.268,
+        "technique": 0.302,
+        "sense": 0.43
+      },
+      "parameters": {
+        "oneCopyMaxLevel": {
+          "performance": 6315,
+          "technique": 7116,
+          "sense": 10132
+        },
+        "maxPotential": {
+          "performance": 6947,
+          "technique": 7828,
+          "sense": 11145
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "level": 1,
+            "description": "With 2 or more [attribute=cute]Cute Type[/attribute] Members, For 7s, Score UP 115%. Every 22s with a Medium Probability chance.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-1150",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": 22,
+            "durationSeconds": 7,
+            "activationProbability": 0.46
+          },
+          {
+            "level": 2,
+            "description": "With 2 or more [attribute=cute]Cute Type[/attribute] Members, For 7s, Score UP 140%. Every 22s with a Medium Probability chance.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-1400",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": 22,
+            "durationSeconds": 7,
+            "activationProbability": 0.46
+          }
+        ],
+        "passive": [
+          {
+            "level": 1,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Skill Activation Rate UP 14% to 2 [attribute=cute]Cute Type[/attribute] Members. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Sense UP 13% to 2 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-140-live_skill_effect_target-attribute-attribute_1-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": "live_passive_skill_effect-sense_up_permil_up-130-live_skill_effect_target-attribute-attribute_1-2",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Skill Activation Rate UP 19% to 2 [attribute=cute]Cute Type[/attribute] Members. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Sense UP 17% to 2 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_1-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": "live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_1-2",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          }
+        ],
+        "special": [
+          {
+            "level": 1,
+            "description": "For 12s, Grants Score Support Effect of 60%. When LIFE is 1000 or higher, Grants Score Support Effect of 120%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-600",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1200",
+            "additionalTriggerGroupId": "live_skill_trigger-life_gte-1000",
+            "cooldownSeconds": null,
+            "durationSeconds": 12,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "For 12s, Grants Score Support Effect of 70%. When LIFE is 1000 or higher, Grants Score Support Effect of 145%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-700",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1450",
+            "additionalTriggerGroupId": "live_skill_trigger-life_gte-1000",
+            "cooldownSeconds": null,
+            "durationSeconds": 12,
+            "activationProbability": null
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-00028-uniq-0121-00",
+        "costumeName": "Regal Fluff Pastel",
+        "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Score Support Effect of 45% to all. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Sense UP 50% to all.",
+        "effectGroupId": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-450-live_skill_effect_target-all",
+        "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+        "additionalEffectGroupId": "live_leader_skill_effect-sense_up_permil_up-500-live_skill_effect_target-all",
+        "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3"
       }
     },
     {
@@ -7242,6 +7364,128 @@
       }
     },
     {
+      "id": "card-04003-5-uniq-0122-00",
+      "firstSeenAt": "2026-11-28",
+      "slug": "ninomae-ina-nis-sweet-snow-inavitation-card-04003-5-uniq-0122-00",
+      "talentId": "chr-04003",
+      "generationOrder": 145,
+      "talentName": "Ninomae Ina'nis",
+      "title": "Sweet Snow INAvitation",
+      "titleJa": "Sweet Snow INAvitation",
+      "rarity": 5,
+      "attribute": "cute",
+      "generation": "Myth",
+      "groups": [
+        "Myth"
+      ],
+      "branch": "hololive English",
+      "color": "#5D4E83",
+      "assetId": "04003-5-uniq-0122-00",
+      "artPath": "/game/cards/card-04003-5-uniq-0122-00.webp",
+      "illustrationPath": "/game/illustrations/card-04003-5-uniq-0122-00.webp",
+      "maxLevel": 80,
+      "parameterDistribution": {
+        "performance": 0.44,
+        "technique": 0.297,
+        "sense": 0.263
+      },
+      "parameters": {
+        "oneCopyMaxLevel": {
+          "performance": 10346,
+          "technique": 6984,
+          "sense": 6184
+        },
+        "maxPotential": {
+          "performance": 11380,
+          "technique": 7682,
+          "sense": 6803
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "level": 1,
+            "description": "For 10s, Score UP 50%. Every 29s with a High Probability chance. With a Combo of 40 or more, Score UP 100%.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-500",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_active_skill_effect-score_up_permil_up-1000",
+            "additionalTriggerGroupId": "live_skill_trigger-combo_gte-40",
+            "cooldownSeconds": 29,
+            "durationSeconds": 10,
+            "activationProbability": 0.55
+          },
+          {
+            "level": 2,
+            "description": "For 10s, Score UP 60%. Every 29s with a High Probability chance. With a Combo of 40 or more, Score UP 120%.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-600",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_active_skill_effect-score_up_permil_up-1200",
+            "additionalTriggerGroupId": "live_skill_trigger-combo_gte-40",
+            "cooldownSeconds": 29,
+            "durationSeconds": 10,
+            "activationProbability": 0.55
+          }
+        ],
+        "passive": [
+          {
+            "level": 1,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Performance UP 34% to 2 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-performance_up_permil_up-340-live_skill_effect_target-attribute-attribute_1-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Performance UP 45% to 2 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-performance_up_permil_up-450-live_skill_effect_target-attribute-attribute_1-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          }
+        ],
+        "special": [
+          {
+            "level": 1,
+            "description": "For 10s, Grants Score Support Effect of 70%. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Score Support Effect of 145%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-700",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1450",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "cooldownSeconds": null,
+            "durationSeconds": 10,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "For 10s, Grants Score Support Effect of 85%. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Score Support Effect of 175%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-850",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1750",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "cooldownSeconds": null,
+            "durationSeconds": 10,
+            "activationProbability": null
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-04003-uniq-0122-00",
+        "costumeName": "Winter White Fairy",
+        "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Performance UP 85% to all. With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Score Support Effect of 25% to all.",
+        "effectGroupId": "live_leader_skill_effect-performance_up_permil_up-850-live_skill_effect_target-all",
+        "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+        "additionalEffectGroupId": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all",
+        "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3"
+      }
+    },
+    {
       "id": "card-00034-5-uniq-0027-00",
       "firstSeenAt": "2026-08-08",
       "slug": "omaru-polka-polka-s-phantasm-card-00034-5-uniq-0027-00",
@@ -9072,6 +9316,128 @@
       }
     },
     {
+      "id": "card-00015-5-uniq-0120-00",
+      "firstSeenAt": "2026-11-28",
+      "slug": "sakura-miko-behold-the-elite-santa-card-00015-5-uniq-0120-00",
+      "talentId": "chr-00015",
+      "generationOrder": 104,
+      "talentName": "Sakura Miko",
+      "title": "Behold, the Elite Santa!",
+      "titleJa": "エリートサンタがやってきた！",
+      "rarity": 5,
+      "attribute": "cute",
+      "generation": "Gen 0",
+      "groups": [
+        "Gen 0"
+      ],
+      "branch": "hololive Japan",
+      "color": "#FF909E",
+      "assetId": "00015-5-uniq-0120-00",
+      "artPath": "/game/cards/card-00015-5-uniq-0120-00.webp",
+      "illustrationPath": "/game/illustrations/card-00015-5-uniq-0120-00.webp",
+      "maxLevel": 80,
+      "parameterDistribution": {
+        "performance": 0.268,
+        "technique": 0.43,
+        "sense": 0.302
+      },
+      "parameters": {
+        "oneCopyMaxLevel": {
+          "performance": 6315,
+          "technique": 10132,
+          "sense": 7116
+        },
+        "maxPotential": {
+          "performance": 6947,
+          "technique": 11145,
+          "sense": 7828
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "level": 1,
+            "description": "With 2 or more [attribute=cute]Cute Type[/attribute] Members, For 10s, Score UP 110%. Every 31s with a High Probability chance.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-1100",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": 31,
+            "durationSeconds": 10,
+            "activationProbability": 0.55
+          },
+          {
+            "level": 2,
+            "description": "With 2 or more [attribute=cute]Cute Type[/attribute] Members, For 10s, Score UP 130%. Every 31s with a High Probability chance.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-1300",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": 31,
+            "durationSeconds": 10,
+            "activationProbability": 0.55
+          }
+        ],
+        "passive": [
+          {
+            "level": 1,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Technique UP 23% to 3 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-technique_up_permil_up-230-live_skill_effect_target-attribute-attribute_1-3",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Technique UP 30% to 3 [attribute=cute]Cute Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-technique_up_permil_up-300-live_skill_effect_target-attribute-attribute_1-3",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          }
+        ],
+        "special": [
+          {
+            "level": 1,
+            "description": "For 11s, Grants Score Support Effect of 110%. Skill Activation Rate UP 35%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1100",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-350",
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": 11,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "For 11s, Grants Score Support Effect of 130%. Skill Activation Rate UP 45%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1300",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-450",
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": 11,
+            "activationProbability": null
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-00015-uniq-0120-00",
+        "costumeName": "Starlight Tartan",
+        "description": "With 3 or more [attribute=cute]Cute Type[/attribute] Members, Grants Technique UP 135% to all.",
+        "effectGroupId": "live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all",
+        "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-3",
+        "additionalEffectGroupId": null,
+        "additionalTriggerGroupId": null
+      }
+    },
+    {
       "id": "card-04013-5-uniq-0052-00",
       "firstSeenAt": "2026-08-08",
       "slug": "shiori-novella-library-inquisitor-card-04013-5-uniq-0052-00",
@@ -9313,6 +9679,128 @@
         "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2",
         "additionalEffectGroupId": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all",
         "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_1-2"
+      }
+    },
+    {
+      "id": "card-04013-5-uniq-0123-00",
+      "firstSeenAt": "2026-11-28",
+      "slug": "shiori-novella-lured-by-candlelight-card-04013-5-uniq-0123-00",
+      "talentId": "chr-04013",
+      "generationOrder": 153,
+      "talentName": "Shiori Novella",
+      "title": "Lured by Candlelight",
+      "titleJa": "キャンドルライトに誘われて",
+      "rarity": 5,
+      "attribute": "pure",
+      "generation": "Advent",
+      "groups": [
+        "Advent"
+      ],
+      "branch": "hololive English",
+      "color": "#C288F7",
+      "assetId": "04013-5-uniq-0123-00",
+      "artPath": "/game/cards/card-04013-5-uniq-0123-00.webp",
+      "illustrationPath": "/game/illustrations/card-04013-5-uniq-0123-00.webp",
+      "maxLevel": 80,
+      "parameterDistribution": {
+        "performance": 0.297,
+        "technique": 0.44,
+        "sense": 0.263
+      },
+      "parameters": {
+        "oneCopyMaxLevel": {
+          "performance": 6984,
+          "technique": 10346,
+          "sense": 6184
+        },
+        "maxPotential": {
+          "performance": 7682,
+          "technique": 11380,
+          "sense": 6803
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "level": 1,
+            "description": "For 7s, Score UP 50%. Every 21s with a High Probability chance. When LIFE is 600 or higher, Score UP 105%.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-500",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_active_skill_effect-score_up_permil_up-1050",
+            "additionalTriggerGroupId": "live_skill_trigger-life_gte-600",
+            "cooldownSeconds": 21,
+            "durationSeconds": 7,
+            "activationProbability": 0.55
+          },
+          {
+            "level": 2,
+            "description": "For 7s, Score UP 60%. Every 21s with a High Probability chance. When LIFE is 600 or higher, Score UP 125%.",
+            "effectGroupId": "live_active_skill_effect-score_up_permil_up-600",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_active_skill_effect-score_up_permil_up-1250",
+            "additionalTriggerGroupId": "live_skill_trigger-life_gte-600",
+            "cooldownSeconds": 21,
+            "durationSeconds": 7,
+            "activationProbability": 0.55
+          }
+        ],
+        "passive": [
+          {
+            "level": 1,
+            "description": "With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Technique UP 34% to 2 [attribute=pure]Pure Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_2-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Technique UP 45% to 2 [attribute=pure]Pure Type[/attribute] Members.",
+            "effectGroupId": "live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_2-2",
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3",
+            "additionalEffectGroupId": null,
+            "additionalTriggerGroupId": null,
+            "cooldownSeconds": null,
+            "durationSeconds": null,
+            "activationProbability": null
+          }
+        ],
+        "special": [
+          {
+            "level": 1,
+            "description": "For 13s, Grants Score Support Effect of 55%. With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Score Support Effect of 110%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-550",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1100",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3",
+            "cooldownSeconds": null,
+            "durationSeconds": 13,
+            "activationProbability": null
+          },
+          {
+            "level": 2,
+            "description": "For 13s, Grants Score Support Effect of 65%. With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Score Support Effect of 135%.",
+            "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-650",
+            "triggerGroupId": null,
+            "additionalEffectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1350",
+            "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3",
+            "cooldownSeconds": null,
+            "durationSeconds": 13,
+            "activationProbability": null
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-04013-uniq-0123-00",
+        "costumeName": "Holly Jolly Gothmas",
+        "description": "With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Technique UP 85% to all. With 3 or more [attribute=pure]Pure Type[/attribute] Members, Grants Score Support Effect of 25% to all.",
+        "effectGroupId": "live_leader_skill_effect-technique_up_permil_up-850-live_skill_effect_target-all",
+        "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3",
+        "additionalEffectGroupId": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all",
+        "additionalTriggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_2-3"
       }
     },
     {

@@ -128,6 +128,7 @@ type ActiveMemberUtility = {
   conditionalOverrideUpPermil: number | null;
   selectedAtFullComboPermil: UtilityInterval;
   activationProbabilityPermil: number;
+  persistentActivationRatePermil: UtilityInterval;
   cooldownMilliseconds: number;
   durationMilliseconds: number;
   modeledActiveNoteCoverage: number;
@@ -234,6 +235,7 @@ type ActiveProfile = {
   cardId: string;
   skill: CardMechanics["skills"]["active"][number];
   support: RawInterval;
+  persistentActivationRatePermil: RawInterval;
   fullComboSelection: RawInterval;
   baseUpPermil: number;
   conditionalOverrideUpPermil: number | null;
@@ -299,6 +301,10 @@ export type NativeActiveRunPass = Readonly<{
   passName: "active-base" | "active-special-support" | "active-special-activation";
   additionalSupport: number;
   activationRateUpPermil: number;
+  persistentActivationRateByMember: readonly Readonly<{
+    cardId: string;
+    ratePermil: UtilityInterval;
+  }>[];
   runs: readonly NativeActiveRunContribution[];
 }>;
 
@@ -660,6 +666,35 @@ function compilePersistentSupport(
   });
 }
 
+function compilePersistentActivationRate(
+  evaluator: EvaluatorResult,
+  memberCardIds: readonly string[],
+): Array<{ cardId: string; raw: RawInterval }> {
+  const activationRateContributions = [
+    ...evaluator.contributions.leader,
+    ...evaluator.contributions.passive,
+  ].filter(
+    (contribution) =>
+      contribution.effectKind === "activation-rate-up" && contribution.value !== null,
+  );
+  return memberCardIds.map((cardId, memberIndex) => {
+    let lower = 0;
+    let central = 0;
+    let upper = 0;
+    for (const contribution of activationRateContributions) {
+      const recipient = contribution.recipients?.recipientIntervalByMember[memberIndex];
+      if (!recipient) continue;
+      lower += contribution.value! * recipient.minimum;
+      // Recipient resolution is deterministic but its capped subset is
+      // undocumented; central uses the guaranteed floor, with the per-member
+      // maximum retained as the upper envelope.
+      central += contribution.value! * recipient.minimum;
+      upper += contribution.value! * recipient.maximum;
+    }
+    return { cardId, raw: interval(lower, central, upper) };
+  });
+}
+
 function scoreUpInterval(
   applications: readonly SkillApplication[],
   formation: LegalFormation,
@@ -697,6 +732,7 @@ function activeProbabilityForChecks(
   checkTimesMilliseconds: readonly number[],
   baseProbabilityPermil: number,
   activationRateWindows: readonly ActivationRateWindow[] = [],
+  persistentActivationRatePermil = 0,
 ): number {
   const noActivationProbability = checkTimesMilliseconds.reduce((probability, checkTime) => {
     const activationRateUpPermil = activationRateWindows.reduce(
@@ -708,7 +744,7 @@ function activeProbabilityForChecks(
     );
     const checkProbabilityPermil = Math.max(
       0,
-      Math.min(1_000, baseProbabilityPermil + activationRateUpPermil),
+      Math.min(1_000, baseProbabilityPermil + activationRateUpPermil + persistentActivationRatePermil),
     );
     return probability * (1 - checkProbabilityPermil / 1_000);
   }, 1);
@@ -746,6 +782,7 @@ function compileActiveProfiles(
   formation: LegalFormation,
   evaluator: EvaluatorResult,
   support: readonly { cardId: string; raw: RawInterval }[],
+  persistentActivationRate: readonly { cardId: string; raw: RawInterval }[],
   song: SongContext,
   chart: AggregateChartContext,
 ): ActiveProfile[] {
@@ -780,6 +817,7 @@ function compileActiveProfiles(
       cardId: member.cardId,
       skill,
       support: support[memberIndex]!.raw,
+      persistentActivationRatePermil: persistentActivationRate[memberIndex]!.raw,
       fullComboSelection,
       baseUpPermil,
       conditionalOverrideUpPermil,
@@ -853,10 +891,11 @@ function activeProbabilityForCheckCount(
   checkCount: number,
   baseProbabilityPermil: number,
   activationRateUpPermil = 0,
+  persistentActivationRatePermil = 0,
 ): number {
   const checkProbabilityPermil = Math.max(
     0,
-    Math.min(1_000, baseProbabilityPermil + activationRateUpPermil),
+    Math.min(1_000, baseProbabilityPermil + activationRateUpPermil + persistentActivationRatePermil),
   );
   let noActivationProbability = 1;
   for (let index = 0; index < checkCount; index += 1) {
@@ -1098,11 +1137,20 @@ function fillCompressedActiveState(
     const lowerProbability = activeProbabilityForCheckCount(
       checkCount,
       profile.skill.activationProbabilityPermil!,
+      0,
+      profile.persistentActivationRatePermil.lower,
     );
     const centralProbability = activeProbabilityForCheckCount(
       checkCount,
       profile.skill.activationProbabilityPermil!,
       activationRateUpPermil,
+      profile.persistentActivationRatePermil.central,
+    );
+    const upperProbability = activeProbabilityForCheckCount(
+      checkCount,
+      profile.skill.activationProbabilityPermil!,
+      activationRateUpPermil,
+      profile.persistentActivationRatePermil.upper,
     );
     const lowerValue =
       (selected.lower * (1_000 + profile.support.lower + additionalSupport)) / 1_000;
@@ -1120,7 +1168,7 @@ function fillCompressedActiveState(
     lower = Math.max(lower, lowerProbability * lowerValue);
     centralValues[memberIndex] = centralValue;
     centralProbabilities[memberIndex] = centralProbability;
-    upper += centralProbability * upperValue;
+    upper += upperProbability * upperValue;
   }
   return [lower, expectedMaximumFive(centralValues, centralProbabilities, expectedOrder), upper];
 }
@@ -1163,6 +1211,10 @@ function captureNativeActiveRunPass(
     passName,
     additionalSupport,
     activationRateUpPermil,
+    persistentActivationRateByMember: Object.freeze(trace.profiles.map((profile) => Object.freeze({
+      cardId: profile.cardId,
+      ratePermil: profile.persistentActivationRatePermil,
+    }))),
     runs: Object.freeze(trace.runs.map((run) => {
       const contribution = fillCompressedActiveState(
         trace,
@@ -1490,10 +1542,18 @@ function centralBulkPrecondition(
   if (!orderedFiniteInterval(parameterEffects)) return "unsupported-operation-path";
   if (trace.runs.length === 0 || trace.profiles.length !== 5) return "unsupported-operation-path";
   for (const profile of profiles) {
-    if (!orderedFiniteInterval(profile.support) || !orderedFiniteInterval(profile.fullComboSelection)) {
+    if (
+      !orderedFiniteInterval(profile.support) ||
+      !orderedFiniteInterval(profile.persistentActivationRatePermil) ||
+      !orderedFiniteInterval(profile.fullComboSelection)
+    ) {
       return "unsupported-operation-path";
     }
-    if (profile.support.lower < -1_000 || profile.fullComboSelection.lower < 0) {
+    if (
+      profile.support.lower < -1_000 ||
+      profile.persistentActivationRatePermil.lower < 0 ||
+      profile.fullComboSelection.lower < 0
+    ) {
       return "unsupported-operation-path";
     }
   }
@@ -1641,16 +1701,31 @@ function aggregateActiveIntervalUncompressed(
   for (const [noteIndex, noteStates] of states.entries()) {
     const additionalSupport = additionalSupportByNote[noteIndex] ?? 0;
     const entries = noteStates.map((state, memberIndex) => {
-      const support = profiles[memberIndex]!.support;
-      const boostedProbability = activeProbabilityForChecks(
+      const profile = profiles[memberIndex]!;
+      const support = profile.support;
+      const persistentRate = profile.persistentActivationRatePermil;
+      const lowerProbability = activeProbabilityForChecks(
+        state.checkTimesMilliseconds,
+        state.baseProbabilityPermil,
+        [],
+        persistentRate.lower,
+      );
+      const centralProbability = activeProbabilityForChecks(
         state.checkTimesMilliseconds,
         state.baseProbabilityPermil,
         activationRateWindows,
+        persistentRate.central,
+      );
+      const upperProbability = activeProbabilityForChecks(
+        state.checkTimesMilliseconds,
+        state.baseProbabilityPermil,
+        activationRateWindows,
+        persistentRate.upper,
       );
       return {
-        lowerProbability: state.probability,
-        centralProbability: boostedProbability,
-        upperProbability: boostedProbability,
+        lowerProbability,
+        centralProbability,
+        upperProbability,
         lower:
           (state.selectedUpPermil.lower * (1_000 + support.lower + additionalSupport)) / 1_000,
         central:
@@ -2079,8 +2154,13 @@ function assumptions(input: NativeUtilityInput): UtilityAssumption[] {
       ruleId: "active-skill-collision",
       sourceRefs: [],
       statement:
-        "Central applies duration-weighted Special activation-rate coverage to Active checks and caps probability at 1000; lower retains the base probability because rainbow-marker timing remains unresolved.",
+        "Central applies duration-weighted Special activation-rate coverage to Active checks and caps probability at 1000; lower excludes the Special boost because rainbow-marker timing remains unresolved. Persistent passive activation-rate grants are bounded separately by recipient resolution.",
     },
+    ruleAssumption(
+      "passive-activation-rate-recipient-envelope-v1",
+      "passive-active-activation-rate",
+      "Persistent passive grants use the guaranteed recipient floor for lower and central Active-check rates and the per-member recipient maximum for upper; capped target resolution is not assigned a probability distribution.",
+    ),
     {
       id: "caller-declared-neutral-board-v1",
       evidenceGrade: input.accountState.board.evidenceGrade,
@@ -2138,8 +2218,12 @@ function evaluateNativeRelativeUtilityWithIntrinsic(
     evaluator,
     baseMembers.map((member) => member.cardId),
   );
+  const persistentActivationRate = compilePersistentActivationRate(
+    evaluator,
+    baseMembers.map((member) => member.cardId),
+  );
   const notes = uniformNotes(chart, song);
-  const activeProfiles = compileActiveProfiles(legal, evaluator, support, song, chart);
+  const activeProfiles = compileActiveProfiles(legal, evaluator, support, persistentActivationRate, song, chart);
   const specials = compileSpecials(notes, legal, evaluator, song);
   const activeTrace = compileActiveTrace(
     chart.key,
@@ -2391,38 +2475,75 @@ function evaluateNativeRelativeUtilityWithIntrinsic(
 
   const activeByMember: ActiveMemberUtility[] = activeProfiles.map((profile, memberIndex) => {
     let averageProbability: number;
-    let averageBoostedProbability: number;
+    let averageLowerProbability: number;
+    let averageCentralProbability: number;
+    let averageUpperProbability: number;
     if (activeTraceExecution.mode === "trace-preserving-state-runs") {
       let probabilityTotal = 0;
-      let boostedProbabilityTotal = 0;
+      let lowerProbabilityTotal = 0;
+      let centralProbabilityTotal = 0;
+      let upperProbabilityTotal = 0;
       const checkCounts = activeTrace.checkCountsByMember[memberIndex]!;
       for (let noteIndex = 0; noteIndex < checkCounts.length; noteIndex += 1) {
         const checkCount = checkCounts[noteIndex]!;
+        const baseProbabilityPermil = profile.skill.activationProbabilityPermil!;
         probabilityTotal += activeProbabilityForCheckCount(
           checkCount,
-          profile.skill.activationProbabilityPermil!,
+          baseProbabilityPermil,
         );
-        boostedProbabilityTotal += activeProbabilityForCheckCount(
+        lowerProbabilityTotal += activeProbabilityForCheckCount(
           checkCount,
-          profile.skill.activationProbabilityPermil!,
+          baseProbabilityPermil,
+          0,
+          profile.persistentActivationRatePermil.lower,
+        );
+        centralProbabilityTotal += activeProbabilityForCheckCount(
+          checkCount,
+          baseProbabilityPermil,
           specialActivationRate!,
+          profile.persistentActivationRatePermil.central,
+        );
+        upperProbabilityTotal += activeProbabilityForCheckCount(
+          checkCount,
+          baseProbabilityPermil,
+          specialActivationRate!,
+          profile.persistentActivationRatePermil.upper,
         );
       }
       averageProbability = probabilityTotal / checkCounts.length;
-      averageBoostedProbability = boostedProbabilityTotal / checkCounts.length;
+      averageLowerProbability = lowerProbabilityTotal / checkCounts.length;
+      averageCentralProbability = centralProbabilityTotal / checkCounts.length;
+      averageUpperProbability = upperProbabilityTotal / checkCounts.length;
     } else {
       const states = fallbackStates!;
       averageProbability = mean(states.map((note) => note[memberIndex]!.probability));
-      averageBoostedProbability = mean(
-        states.map((note) => {
+      averageLowerProbability = mean(states.map((note) => {
+        const state = note[memberIndex]!;
+        return activeProbabilityForChecks(
+          state.checkTimesMilliseconds,
+          state.baseProbabilityPermil,
+          [],
+          profile.persistentActivationRatePermil.lower,
+        );
+      }));
+      averageCentralProbability = mean(states.map((note) => {
+        const state = note[memberIndex]!;
+        return activeProbabilityForChecks(
+          state.checkTimesMilliseconds,
+          state.baseProbabilityPermil,
+          specials.activationRateWindows,
+          profile.persistentActivationRatePermil.central,
+        );
+      }));
+      averageUpperProbability = mean(states.map((note) => {
           const state = note[memberIndex]!;
           return activeProbabilityForChecks(
             state.checkTimesMilliseconds,
             state.baseProbabilityPermil,
             specials.activationRateWindows,
+            profile.persistentActivationRatePermil.upper,
           );
-        }),
-      );
+        }));
     }
     const solo = interval(
       averageProbability *
@@ -2438,13 +2559,14 @@ function evaluateNativeRelativeUtilityWithIntrinsic(
       conditionalOverrideUpPermil: profile.conditionalOverrideUpPermil,
       selectedAtFullComboPermil: profile.fullComboSelection,
       activationProbabilityPermil: profile.skill.activationProbabilityPermil!,
+      persistentActivationRatePermil: profile.persistentActivationRatePermil,
       cooldownMilliseconds: profile.skill.cooldownMilliseconds!,
       durationMilliseconds: profile.skill.durationMilliseconds!,
       modeledActiveNoteCoverage: round(averageProbability),
       modeledActiveNoteCoverageInterval: interval(
-        averageProbability,
-        averageBoostedProbability,
-        averageBoostedProbability,
+        averageLowerProbability,
+        averageCentralProbability,
+        averageUpperProbability,
       ),
       modeledSoloEffectiveUpPermil: solo,
     };
@@ -2614,8 +2736,12 @@ export function evaluateNativeCentralUtilityWithCompiledTeam(
     evaluator,
     baseMembers.map((member) => member.cardId),
   );
+  const persistentActivationRate = compilePersistentActivationRate(
+    evaluator,
+    baseMembers.map((member) => member.cardId),
+  );
   const notes = uniformNotes(chart, song);
-  const activeProfiles = compileActiveProfiles(legal, evaluator, support, song, chart);
+  const activeProfiles = compileActiveProfiles(legal, evaluator, support, persistentActivationRate, song, chart);
   const specials = compileSpecials(notes, legal, evaluator, song);
   const activeTrace = compileActiveTrace(
     chart.key,

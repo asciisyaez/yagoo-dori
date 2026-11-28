@@ -47,6 +47,7 @@ const PassiveEffectSchema = z.object({
     "sense-up",
     "all-parameters-up",
     "active-skill-effect-up",
+    "activation-rate-up",
   ]),
   value: z.number().nonnegative(),
   unit: z.literal("permil"),

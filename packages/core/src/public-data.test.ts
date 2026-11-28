@@ -15,16 +15,16 @@ describe("pinned public hololive Dreams dataset", () => {
     expect(publicData.counts).toEqual({
       talents: 54,
       fourStar: 54,
-      fiveStar: 101,
-      total: 155,
-      art: 155,
+      fiveStar: 105,
+      total: 159,
+      art: 159,
     });
-    expect(publicCards).toHaveLength(155);
+    expect(publicCards).toHaveLength(159);
     expect(publicTalents).toHaveLength(54);
-    expect(new Set(publicCards.map((card) => card.id)).size).toBe(155);
-    expect(new Set(publicCards.map((card) => card.slug)).size).toBe(155);
+    expect(new Set(publicCards.map((card) => card.id)).size).toBe(159);
+    expect(new Set(publicCards.map((card) => card.slug)).size).toBe(159);
     expect(publicCards.filter((card) => card.rarity === 4)).toHaveLength(54);
-    expect(publicCards.filter((card) => card.rarity === 5)).toHaveLength(101);
+    expect(publicCards.filter((card) => card.rarity === 5)).toHaveLength(105);
   });
 
   it("validates declared counts instead of hard-coding the launch roster size", () => {

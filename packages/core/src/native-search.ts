@@ -178,6 +178,7 @@ export type NativeSearchTimingSummary = Readonly<{
   active: ReadonlyArray<{
     cardId: string;
     activationProbabilityPermil: number;
+    persistentActivationRatePermil: UtilityInterval;
     cooldownMilliseconds: number;
     durationMilliseconds: number;
     modeledActiveNoteCoverage: NativeUtilityResult["components"]["active"]["byMember"][number]["modeledActiveNoteCoverage"];
@@ -402,6 +403,27 @@ function maximumEffectValue(
   );
 }
 
+function activeSkillActivationRateMarginProxy(
+  card: SearchCard,
+  layer: NativeSearchInvestmentLayer,
+): number {
+  const active = selectedSkill(card, layer, "active");
+  const scoreUpPermil = maximumEffectValue(active, new Set(["score-up"]));
+  const scoreSupportPermil = maximumEffectValue(active, new Set(["score-support"]));
+  const uptime = Math.min(
+    1,
+    (active.durationMilliseconds ?? 0) / Math.max(1, active.cooldownMilliseconds ?? 1),
+  );
+  // Proxy the marginal utility of a fractional Active activation chance using
+  // the target Member's actual Active score effect, support and uptime.
+  return (
+    baseParameterProxy(card, layer) *
+    (scoreUpPermil / 1_000) *
+    (1 + scoreSupportPermil / 1_000) *
+    uptime
+  );
+}
+
 function cardDiversitySignature(card: SearchCard, layer: NativeSearchInvestmentLayer): string {
   const distribution = card.mechanics.parameterDistributionPermil;
   const focus = (["performance", "technique", "sense"] as Array<
@@ -517,6 +539,18 @@ function teamMechanicsProxy(cards: readonly SearchCard[], layer: NativeSearchInv
           confidence *
           targetConfidence *
           0.35;
+      } else if (effect.kind === "activation-rate-up") {
+        const averageActiveRateMargin =
+          cards.reduce(
+            (total, recipient) => total + activeSkillActivationRateMarginProxy(recipient, layer),
+            0,
+          ) / Math.max(1, cards.length);
+        proxy +=
+          averageActiveRateMargin *
+          recipientCount *
+          ((effect.value ?? 0) / 1_000) *
+          confidence *
+          targetConfidence;
       }
       if (target && target.kind !== "self" && target.kind !== "all") {
         const signature = `${target.kind}:${target.attribute ?? target.characterGroupingId ?? "unknown"}`;
@@ -957,6 +991,7 @@ function summarizeTiming(candidate: ScoredCandidate): NativeSearchTimingSummary 
     active: candidate.utility.components.active.byMember.map((member) => ({
       cardId: member.cardId,
       activationProbabilityPermil: member.activationProbabilityPermil,
+      persistentActivationRatePermil: member.persistentActivationRatePermil,
       cooldownMilliseconds: member.cooldownMilliseconds,
       durationMilliseconds: member.durationMilliseconds,
       modeledActiveNoteCoverage: member.modeledActiveNoteCoverage,

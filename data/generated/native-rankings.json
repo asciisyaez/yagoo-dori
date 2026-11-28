@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "snapshotId": "2026-11-14-yd-native-2.1",
-  "generatedAt": "2026-11-14T08:23:26.000Z",
-  "dataRetrievedAt": "2026-11-14",
-  "rosterCommit": "bd0d2f234590ed4bc325978057eef60224014465",
+  "snapshotId": "2026-11-28-yd-native-2.1",
+  "generatedAt": "2026-11-28T14:05:15.000Z",
+  "dataRetrievedAt": "2026-11-28",
+  "rosterCommit": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
   "mechanicsVersion": "yd-mechanics-catalog-1.2.0",
   "methodologyVersion": "yd-native-ranking-2.1.0",
   "evaluatorVersion": "yd-native-utility-1.0.0",
@@ -1008,7 +1008,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 865,
+            "probabilityTopDecilePermil": 863,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -1074,7 +1074,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 690,
+            "probabilityTopDecilePermil": 688,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -1208,7 +1208,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 610,
+            "probabilityTopDecilePermil": 608,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -1409,7 +1409,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 448,
+            "probabilityTopDecilePermil": 445,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -1542,7 +1542,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 440,
+            "probabilityTopDecilePermil": 438,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -1810,7 +1810,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 200,
+            "probabilityTopDecilePermil": 198,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -2011,7 +2011,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 60,
+            "probabilityTopDecilePermil": 55,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -2145,7 +2145,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 123,
+            "probabilityTopDecilePermil": 120,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -2437,8 +2437,74 @@
           ]
         },
         {
-          "cardId": "card-00004-5-uniq-0081-00",
+          "cardId": "card-04013-5-uniq-0123-00",
           "rank": 33,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 52.15348,
+            "central": 104.55744,
+            "upper": 166.9717
+          },
+          "metrics": {
+            "G": {
+              "lower": -33.7749,
+              "central": 3.9698,
+              "upper": 42.7516
+            },
+            "P": {
+              "lower": -21.2993,
+              "central": 9.1443,
+              "upper": 65.0849
+            },
+            "B": {
+              "lower": 0,
+              "central": 52.16,
+              "upper": 100
+            },
+            "E": {
+              "lower": -36.5696,
+              "central": 3.9578,
+              "upper": 45.5267
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.386,
+          "contextDispersion": 3.087,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 8,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              55,
+              57,
+              54,
+              57
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points."
+          ]
+        },
+        {
+          "cardId": "card-00004-5-uniq-0081-00",
+          "rank": 34,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2505,7 +2571,7 @@
         },
         {
           "cardId": "card-00015-5-uniq-0003-00",
-          "rank": 34,
+          "rank": 35,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2572,7 +2638,7 @@
         },
         {
           "cardId": "card-03003-5-uniq-0035-00",
-          "rank": 35,
+          "rank": 36,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2638,7 +2704,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0024-00",
-          "rank": 36,
+          "rank": 37,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2704,7 +2770,7 @@
         },
         {
           "cardId": "card-00034-5-uniq-0027-00",
-          "rank": 37,
+          "rank": 38,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2771,7 +2837,7 @@
         },
         {
           "cardId": "card-04013-5-uniq-0083-00",
-          "rank": 38,
+          "rank": 39,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2836,8 +2902,75 @@
           ]
         },
         {
+          "cardId": "card-00028-5-uniq-0121-00",
+          "rank": 40,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 50.13363,
+            "central": 104.08789,
+            "upper": 173.11337
+          },
+          "metrics": {
+            "G": {
+              "lower": -35.6405,
+              "central": 3.2433,
+              "upper": 44.7442
+            },
+            "P": {
+              "lower": -21.7207,
+              "central": 10.3895,
+              "upper": 75.9461
+            },
+            "B": {
+              "lower": 0,
+              "central": 47.48,
+              "upper": 99.65
+            },
+            "E": {
+              "lower": -38.4352,
+              "central": 3.3178,
+              "upper": 48.3376
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.688,
+          "contextDispersion": 4.173,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 15,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              57,
+              55,
+              55,
+              57,
+              54
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00036-5-uniq-0029-00",
-          "rank": 39,
+          "rank": 41,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2904,7 +3037,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0077-00",
-          "rank": 40,
+          "rank": 42,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -2971,7 +3104,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0040-00",
-          "rank": 41,
+          "rank": 43,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3038,7 +3171,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0041-00",
-          "rank": 42,
+          "rank": 44,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3104,7 +3237,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0016-00",
-          "rank": 43,
+          "rank": 45,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3171,7 +3304,7 @@
         },
         {
           "cardId": "card-00037-5-uniq-0086-00",
-          "rank": 44,
+          "rank": 46,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3238,7 +3371,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0025-00",
-          "rank": 45,
+          "rank": 47,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3305,7 +3438,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0089-00",
-          "rank": 46,
+          "rank": 48,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3370,8 +3503,75 @@
           ]
         },
         {
+          "cardId": "card-00015-5-uniq-0120-00",
+          "rank": 49,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 51.55524,
+            "central": 103.63647,
+            "upper": 166.51688
+          },
+          "metrics": {
+            "G": {
+              "lower": -34.6599,
+              "central": 3.0907,
+              "upper": 41.855
+            },
+            "P": {
+              "lower": -20.4903,
+              "central": 9.4879,
+              "upper": 66.5947
+            },
+            "B": {
+              "lower": 0,
+              "central": 48.57,
+              "upper": 99.66
+            },
+            "E": {
+              "lower": -37.4561,
+              "central": 3.1039,
+              "upper": 44.7915
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.537,
+          "contextDispersion": 3.949,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 280,
+            "referenceContexts": 196,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              54,
+              57,
+              56,
+              55,
+              58
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-04017-5-uniq-0080-00",
-          "rank": 47,
+          "rank": 50,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3437,7 +3637,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0099-00",
-          "rank": 48,
+          "rank": 51,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3503,7 +3703,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0108-00",
-          "rank": 49,
+          "rank": 52,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3570,7 +3770,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 50,
+          "rank": 53,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3636,7 +3836,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0066-00",
-          "rank": 51,
+          "rank": 54,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3702,7 +3902,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 52,
+          "rank": 55,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3769,7 +3969,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0088-00",
-          "rank": 53,
+          "rank": 56,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3836,7 +4036,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 54,
+          "rank": 57,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3902,7 +4102,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0014-00",
-          "rank": 55,
+          "rank": 58,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -3969,7 +4169,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0010-00",
-          "rank": 56,
+          "rank": 59,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4035,7 +4235,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0015-00",
-          "rank": 57,
+          "rank": 60,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4102,7 +4302,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 58,
+          "rank": 61,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4168,7 +4368,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 59,
+          "rank": 62,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4235,7 +4435,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0033-00",
-          "rank": 60,
+          "rank": 63,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4301,7 +4501,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0075-00",
-          "rank": 61,
+          "rank": 64,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4367,7 +4567,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0085-00",
-          "rank": 62,
+          "rank": 65,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4433,7 +4633,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0091-00",
-          "rank": 63,
+          "rank": 66,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4500,7 +4700,7 @@
         },
         {
           "cardId": "card-00026-5-uniq-0021-00",
-          "rank": 64,
+          "rank": 67,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4567,7 +4767,7 @@
         },
         {
           "cardId": "card-04010-5-uniq-0049-00",
-          "rank": 65,
+          "rank": 68,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4634,7 +4834,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0044-00",
-          "rank": 66,
+          "rank": 69,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4700,7 +4900,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 67,
+          "rank": 70,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -4767,7 +4967,7 @@
         },
         {
           "cardId": "card-00032-5-uniq-0093-00",
-          "rank": 68,
+          "rank": 71,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -4834,7 +5034,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 69,
+          "rank": 72,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -4900,7 +5100,7 @@
         },
         {
           "cardId": "card-00039-5-uniq-0032-00",
-          "rank": 70,
+          "rank": 73,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -4967,7 +5167,7 @@
         },
         {
           "cardId": "card-04017-5-uniq-0056-00",
-          "rank": 71,
+          "rank": 74,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5034,7 +5234,7 @@
         },
         {
           "cardId": "card-00011-5-uniq-0011-00",
-          "rank": 72,
+          "rank": 75,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5100,7 +5300,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0082-00",
-          "rank": 73,
+          "rank": 76,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5166,7 +5366,7 @@
         },
         {
           "cardId": "card-00015-5-uniq-0067-00",
-          "rank": 74,
+          "rank": 77,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5232,7 +5432,7 @@
         },
         {
           "cardId": "card-00002-5-uniq-0104-00",
-          "rank": 75,
+          "rank": 78,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5299,7 +5499,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 76,
+          "rank": 79,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5365,7 +5565,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 77,
+          "rank": 80,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5432,7 +5632,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 78,
+          "rank": 81,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5497,8 +5697,75 @@
           ]
         },
         {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 82,
+          "modelBand": "A",
+          "tier": "B",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 51.07984,
+            "central": 101.99868,
+            "upper": 164.39343
+          },
+          "metrics": {
+            "G": {
+              "lower": -34.8698,
+              "central": 2.2785,
+              "upper": 41.224
+            },
+            "P": {
+              "lower": -21.2399,
+              "central": 8.9594,
+              "upper": 62.6391
+            },
+            "B": {
+              "lower": 0,
+              "central": 32.97,
+              "upper": 100
+            },
+            "E": {
+              "lower": -37.6735,
+              "central": 2.2315,
+              "upper": 43.9852
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.508,
+          "contextDispersion": 3.402,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 279,
+            "referenceContexts": 195,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              57,
+              54,
+              58,
+              55
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00007-5-uniq-0096-00",
-          "rank": 79,
+          "rank": 83,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5564,7 +5831,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 80,
+          "rank": 84,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5631,7 +5898,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0113-00",
-          "rank": 81,
+          "rank": 85,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5698,7 +5965,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 82,
+          "rank": 86,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5765,7 +6032,7 @@
         },
         {
           "cardId": "card-00005-5-uniq-0006-00",
-          "rank": 83,
+          "rank": 87,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5831,7 +6098,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 84,
+          "rank": 88,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5897,7 +6164,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0071-00",
-          "rank": 85,
+          "rank": 89,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -5963,7 +6230,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 86,
+          "rank": 90,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6029,7 +6296,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0074-00",
-          "rank": 87,
+          "rank": 91,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6096,7 +6363,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0058-00",
-          "rank": 88,
+          "rank": 92,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6162,7 +6429,7 @@
         },
         {
           "cardId": "card-04002-5-uniq-0043-00",
-          "rank": 89,
+          "rank": 93,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6228,7 +6495,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 90,
+          "rank": 94,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6295,7 +6562,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 91,
+          "rank": 95,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6361,7 +6628,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 92,
+          "rank": 96,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6427,7 +6694,7 @@
         },
         {
           "cardId": "card-00001-5-uniq-0000-00",
-          "rank": 93,
+          "rank": 97,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6494,7 +6761,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 94,
+          "rank": 98,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6560,7 +6827,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 95,
+          "rank": 99,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6626,7 +6893,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 96,
+          "rank": 100,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6693,7 +6960,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0100-00",
-          "rank": 97,
+          "rank": 101,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6759,7 +7026,7 @@
         },
         {
           "cardId": "card-03004-5-uniq-0036-00",
-          "rank": 98,
+          "rank": 102,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6825,7 +7092,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0051-00",
-          "rank": 99,
+          "rank": 103,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6891,7 +7158,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 100,
+          "rank": 104,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -6957,7 +7224,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 101,
+          "rank": 105,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -7023,7 +7290,7 @@
         },
         {
           "cardId": "card-00026-4-cmmn-0000-00",
-          "rank": 102,
+          "rank": 106,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7090,7 +7357,7 @@
         },
         {
           "cardId": "card-00021-4-cmmn-0000-00",
-          "rank": 103,
+          "rank": 107,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7157,7 +7424,7 @@
         },
         {
           "cardId": "card-04014-4-cmmn-0000-00",
-          "rank": 104,
+          "rank": 108,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7223,7 +7490,7 @@
         },
         {
           "cardId": "card-00030-4-cmmn-0000-00",
-          "rank": 105,
+          "rank": 109,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7289,7 +7556,7 @@
         },
         {
           "cardId": "card-04012-4-cmmn-0000-00",
-          "rank": 106,
+          "rank": 110,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7355,7 +7622,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 107,
+          "rank": 111,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7422,7 +7689,7 @@
         },
         {
           "cardId": "card-00023-4-cmmn-0000-00",
-          "rank": 108,
+          "rank": 112,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7489,7 +7756,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 109,
+          "rank": 113,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7556,7 +7823,7 @@
         },
         {
           "cardId": "card-00018-4-cmmn-0000-00",
-          "rank": 110,
+          "rank": 114,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7623,7 +7890,7 @@
         },
         {
           "cardId": "card-06004-4-cmmn-0000-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7689,7 +7956,7 @@
         },
         {
           "cardId": "card-00012-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7755,7 +8022,7 @@
         },
         {
           "cardId": "card-00014-4-cmmn-0000-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7821,7 +8088,7 @@
         },
         {
           "cardId": "card-03002-4-cmmn-0000-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7887,7 +8154,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -7954,7 +8221,7 @@
         },
         {
           "cardId": "card-04001-4-cmmn-0000-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8020,7 +8287,7 @@
         },
         {
           "cardId": "card-00011-4-cmmn-0000-00",
-          "rank": 117,
+          "rank": 121,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8086,7 +8353,7 @@
         },
         {
           "cardId": "card-00001-4-cmmn-0000-00",
-          "rank": 118,
+          "rank": 122,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8152,7 +8419,7 @@
         },
         {
           "cardId": "card-00027-4-cmmn-0000-00",
-          "rank": 119,
+          "rank": 123,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8219,7 +8486,7 @@
         },
         {
           "cardId": "card-00004-4-cmmn-0000-00",
-          "rank": 120,
+          "rank": 124,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8286,7 +8553,7 @@
         },
         {
           "cardId": "card-00034-4-cmmn-0000-00",
-          "rank": 121,
+          "rank": 125,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8353,7 +8620,7 @@
         },
         {
           "cardId": "card-00019-4-cmmn-0000-00",
-          "rank": 122,
+          "rank": 126,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8420,7 +8687,7 @@
         },
         {
           "cardId": "card-00037-4-cmmn-0000-00",
-          "rank": 123,
+          "rank": 127,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8486,7 +8753,7 @@
         },
         {
           "cardId": "card-04017-4-cmmn-0000-00",
-          "rank": 124,
+          "rank": 128,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8552,7 +8819,7 @@
         },
         {
           "cardId": "card-06003-4-cmmn-0000-00",
-          "rank": 125,
+          "rank": 129,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8618,7 +8885,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 126,
+          "rank": 130,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8685,7 +8952,7 @@
         },
         {
           "cardId": "card-03009-4-cmmn-0000-00",
-          "rank": 127,
+          "rank": 131,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8751,7 +9018,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 128,
+          "rank": 132,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8818,7 +9085,7 @@
         },
         {
           "cardId": "card-00035-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8884,7 +9151,7 @@
         },
         {
           "cardId": "card-03005-4-cmmn-0000-00",
-          "rank": 130,
+          "rank": 134,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -8951,7 +9218,7 @@
         },
         {
           "cardId": "card-03004-4-cmmn-0000-00",
-          "rank": 131,
+          "rank": 135,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9018,7 +9285,7 @@
         },
         {
           "cardId": "card-00036-4-cmmn-0000-00",
-          "rank": 132,
+          "rank": 136,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9084,7 +9351,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 133,
+          "rank": 137,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9150,7 +9417,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 134,
+          "rank": 138,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9216,7 +9483,7 @@
         },
         {
           "cardId": "card-04016-4-cmmn-0000-00",
-          "rank": 135,
+          "rank": 139,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9282,7 +9549,7 @@
         },
         {
           "cardId": "card-03007-4-cmmn-0000-00",
-          "rank": 136,
+          "rank": 140,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9348,7 +9615,7 @@
         },
         {
           "cardId": "card-00002-4-cmmn-0000-00",
-          "rank": 137,
+          "rank": 141,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9415,7 +9682,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 138,
+          "rank": 142,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9482,7 +9749,7 @@
         },
         {
           "cardId": "card-00006-4-cmmn-0000-00",
-          "rank": 139,
+          "rank": 143,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9549,7 +9816,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 140,
+          "rank": 144,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9615,7 +9882,7 @@
         },
         {
           "cardId": "card-04007-4-cmmn-0000-00",
-          "rank": 141,
+          "rank": 145,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9681,7 +9948,7 @@
         },
         {
           "cardId": "card-04015-4-cmmn-0000-00",
-          "rank": 142,
+          "rank": 146,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9748,7 +10015,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 143,
+          "rank": 147,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9814,7 +10081,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 144,
+          "rank": 148,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9880,7 +10147,7 @@
         },
         {
           "cardId": "card-00032-4-cmmn-0000-00",
-          "rank": 145,
+          "rank": 149,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -9947,7 +10214,7 @@
         },
         {
           "cardId": "card-00015-4-cmmn-0000-00",
-          "rank": 146,
+          "rank": 150,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10013,7 +10280,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 147,
+          "rank": 151,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10079,7 +10346,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 148,
+          "rank": 152,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10145,7 +10412,7 @@
         },
         {
           "cardId": "card-06005-4-cmmn-0000-00",
-          "rank": 149,
+          "rank": 153,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10211,7 +10478,7 @@
         },
         {
           "cardId": "card-00007-4-cmmn-0000-00",
-          "rank": 150,
+          "rank": 154,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10277,7 +10544,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 151,
+          "rank": 155,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10343,7 +10610,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 152,
+          "rank": 156,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10409,7 +10676,7 @@
         },
         {
           "cardId": "card-00016-4-cmmn-0000-00",
-          "rank": 153,
+          "rank": 157,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10476,7 +10743,7 @@
         },
         {
           "cardId": "card-04003-4-cmmn-0000-00",
-          "rank": 154,
+          "rank": 158,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -10542,7 +10809,7 @@
         },
         {
           "cardId": "card-03001-4-cmmn-0000-00",
-          "rank": 155,
+          "rank": 159,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -11322,7 +11589,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 865,
+            "probabilityTopDecilePermil": 863,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -11388,7 +11655,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 688,
+            "probabilityTopDecilePermil": 685,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -11522,7 +11789,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 610,
+            "probabilityTopDecilePermil": 608,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -11723,7 +11990,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 448,
+            "probabilityTopDecilePermil": 445,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -11856,7 +12123,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 433,
+            "probabilityTopDecilePermil": 430,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -12124,7 +12391,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 203,
+            "probabilityTopDecilePermil": 200,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -12325,7 +12592,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 60,
+            "probabilityTopDecilePermil": 55,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -12459,7 +12726,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 123,
+            "probabilityTopDecilePermil": 120,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -12751,8 +13018,74 @@
           ]
         },
         {
-          "cardId": "card-00004-5-uniq-0081-00",
+          "cardId": "card-04013-5-uniq-0123-00",
           "rank": 33,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 52.19622,
+            "central": 104.55386,
+            "upper": 166.92312
+          },
+          "metrics": {
+            "G": {
+              "lower": -33.7729,
+              "central": 3.9716,
+              "upper": 42.7541
+            },
+            "P": {
+              "lower": -21.297,
+              "central": 9.1464,
+              "upper": 65.0879
+            },
+            "B": {
+              "lower": 0,
+              "central": 52.16,
+              "upper": 100
+            },
+            "E": {
+              "lower": -36.5696,
+              "central": 3.9578,
+              "upper": 45.5267
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.386,
+          "contextDispersion": 3.087,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 8,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              55,
+              57,
+              54,
+              57
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points."
+          ]
+        },
+        {
+          "cardId": "card-00004-5-uniq-0081-00",
+          "rank": 34,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -12819,7 +13152,7 @@
         },
         {
           "cardId": "card-00015-5-uniq-0003-00",
-          "rank": 34,
+          "rank": 35,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -12886,7 +13219,7 @@
         },
         {
           "cardId": "card-03003-5-uniq-0035-00",
-          "rank": 35,
+          "rank": 36,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -12952,7 +13285,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0024-00",
-          "rank": 36,
+          "rank": 37,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13018,7 +13351,7 @@
         },
         {
           "cardId": "card-00034-5-uniq-0027-00",
-          "rank": 37,
+          "rank": 38,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13085,7 +13418,7 @@
         },
         {
           "cardId": "card-04013-5-uniq-0083-00",
-          "rank": 38,
+          "rank": 39,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13150,8 +13483,75 @@
           ]
         },
         {
+          "cardId": "card-00028-5-uniq-0121-00",
+          "rank": 40,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 50.17353,
+            "central": 104.08013,
+            "upper": 173.05506
+          },
+          "metrics": {
+            "G": {
+              "lower": -35.6425,
+              "central": 3.241,
+              "upper": 44.7407
+            },
+            "P": {
+              "lower": -21.7225,
+              "central": 10.3871,
+              "upper": 75.9413
+            },
+            "B": {
+              "lower": 0,
+              "central": 47.48,
+              "upper": 99.65
+            },
+            "E": {
+              "lower": -38.4352,
+              "central": 3.3178,
+              "upper": 48.3376
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.688,
+          "contextDispersion": 4.173,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 15,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              57,
+              55,
+              55,
+              57,
+              54
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00036-5-uniq-0029-00",
-          "rank": 39,
+          "rank": 41,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13218,7 +13618,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0077-00",
-          "rank": 40,
+          "rank": 42,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13285,7 +13685,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0040-00",
-          "rank": 41,
+          "rank": 43,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13352,7 +13752,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0041-00",
-          "rank": 42,
+          "rank": 44,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13418,7 +13818,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0016-00",
-          "rank": 43,
+          "rank": 45,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13485,7 +13885,7 @@
         },
         {
           "cardId": "card-00037-5-uniq-0086-00",
-          "rank": 44,
+          "rank": 46,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13552,7 +13952,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0025-00",
-          "rank": 45,
+          "rank": 47,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13619,7 +14019,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0089-00",
-          "rank": 46,
+          "rank": 48,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13684,8 +14084,75 @@
           ]
         },
         {
+          "cardId": "card-00015-5-uniq-0120-00",
+          "rank": 49,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 51.59388,
+            "central": 103.62888,
+            "upper": 166.46203
+          },
+          "metrics": {
+            "G": {
+              "lower": -34.662,
+              "central": 3.0885,
+              "upper": 41.8516
+            },
+            "P": {
+              "lower": -20.4925,
+              "central": 9.4854,
+              "upper": 66.5908
+            },
+            "B": {
+              "lower": 0,
+              "central": 48.57,
+              "upper": 99.66
+            },
+            "E": {
+              "lower": -37.4561,
+              "central": 3.1039,
+              "upper": 44.7915
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.536,
+          "contextDispersion": 3.949,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 280,
+            "referenceContexts": 196,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              54,
+              57,
+              56,
+              55,
+              58
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-04017-5-uniq-0080-00",
-          "rank": 47,
+          "rank": 50,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13751,7 +14218,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0099-00",
-          "rank": 48,
+          "rank": 51,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13817,7 +14284,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0108-00",
-          "rank": 49,
+          "rank": 52,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13884,7 +14351,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 50,
+          "rank": 53,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -13950,7 +14417,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0066-00",
-          "rank": 51,
+          "rank": 54,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14016,7 +14483,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 52,
+          "rank": 55,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14083,7 +14550,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0088-00",
-          "rank": 53,
+          "rank": 56,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14150,7 +14617,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 54,
+          "rank": 57,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14216,7 +14683,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0014-00",
-          "rank": 55,
+          "rank": 58,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14283,7 +14750,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0010-00",
-          "rank": 56,
+          "rank": 59,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14349,7 +14816,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0015-00",
-          "rank": 57,
+          "rank": 60,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14416,7 +14883,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 58,
+          "rank": 61,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14482,7 +14949,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 59,
+          "rank": 62,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14549,7 +15016,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0033-00",
-          "rank": 60,
+          "rank": 63,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14615,7 +15082,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0075-00",
-          "rank": 61,
+          "rank": 64,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14681,7 +15148,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0085-00",
-          "rank": 62,
+          "rank": 65,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14747,7 +15214,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0091-00",
-          "rank": 63,
+          "rank": 66,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14814,7 +15281,7 @@
         },
         {
           "cardId": "card-00026-5-uniq-0021-00",
-          "rank": 64,
+          "rank": 67,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14881,7 +15348,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 65,
+          "rank": 68,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -14948,7 +15415,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0044-00",
-          "rank": 66,
+          "rank": 69,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -15014,7 +15481,7 @@
         },
         {
           "cardId": "card-04010-5-uniq-0049-00",
-          "rank": 67,
+          "rank": 70,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -15081,7 +15548,7 @@
         },
         {
           "cardId": "card-00032-5-uniq-0093-00",
-          "rank": 68,
+          "rank": 71,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15148,7 +15615,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 69,
+          "rank": 72,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15214,7 +15681,7 @@
         },
         {
           "cardId": "card-00039-5-uniq-0032-00",
-          "rank": 70,
+          "rank": 73,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15281,7 +15748,7 @@
         },
         {
           "cardId": "card-04017-5-uniq-0056-00",
-          "rank": 71,
+          "rank": 74,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15348,7 +15815,7 @@
         },
         {
           "cardId": "card-00011-5-uniq-0011-00",
-          "rank": 72,
+          "rank": 75,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15414,7 +15881,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0082-00",
-          "rank": 73,
+          "rank": 76,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15480,7 +15947,7 @@
         },
         {
           "cardId": "card-00015-5-uniq-0067-00",
-          "rank": 74,
+          "rank": 77,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15546,7 +16013,7 @@
         },
         {
           "cardId": "card-00002-5-uniq-0104-00",
-          "rank": 75,
+          "rank": 78,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15613,7 +16080,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 76,
+          "rank": 79,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15679,7 +16146,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 77,
+          "rank": 80,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15745,8 +16212,75 @@
           ]
         },
         {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 81,
+          "modelBand": "A",
+          "tier": "B",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 51.12347,
+            "central": 101.99789,
+            "upper": 164.34744
+          },
+          "metrics": {
+            "G": {
+              "lower": -34.8677,
+              "central": 2.2803,
+              "upper": 41.2266
+            },
+            "P": {
+              "lower": -21.2377,
+              "central": 8.9618,
+              "upper": 62.6424
+            },
+            "B": {
+              "lower": 0,
+              "central": 32.97,
+              "upper": 100
+            },
+            "E": {
+              "lower": -37.6735,
+              "central": 2.2315,
+              "upper": 43.9852
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.508,
+          "contextDispersion": 3.402,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 279,
+            "referenceContexts": 195,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              57,
+              54,
+              58,
+              55
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 78,
+          "rank": 82,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15812,7 +16346,7 @@
         },
         {
           "cardId": "card-00007-5-uniq-0096-00",
-          "rank": 79,
+          "rank": 83,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15878,7 +16412,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 80,
+          "rank": 84,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -15945,7 +16479,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0113-00",
-          "rank": 81,
+          "rank": 85,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16012,7 +16546,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 82,
+          "rank": 86,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16079,7 +16613,7 @@
         },
         {
           "cardId": "card-00005-5-uniq-0006-00",
-          "rank": 83,
+          "rank": 87,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16145,7 +16679,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 84,
+          "rank": 88,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16211,7 +16745,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0071-00",
-          "rank": 85,
+          "rank": 89,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16277,7 +16811,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 86,
+          "rank": 90,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16343,7 +16877,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0074-00",
-          "rank": 87,
+          "rank": 91,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16410,7 +16944,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0058-00",
-          "rank": 88,
+          "rank": 92,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16476,7 +17010,7 @@
         },
         {
           "cardId": "card-04002-5-uniq-0043-00",
-          "rank": 89,
+          "rank": 93,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16542,7 +17076,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 90,
+          "rank": 94,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16609,7 +17143,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 91,
+          "rank": 95,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16675,7 +17209,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 92,
+          "rank": 96,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16741,7 +17275,7 @@
         },
         {
           "cardId": "card-00001-5-uniq-0000-00",
-          "rank": 93,
+          "rank": 97,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16808,7 +17342,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 94,
+          "rank": 98,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16874,7 +17408,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 95,
+          "rank": 99,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -16940,7 +17474,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 96,
+          "rank": 100,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17007,7 +17541,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0100-00",
-          "rank": 97,
+          "rank": 101,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17073,7 +17607,7 @@
         },
         {
           "cardId": "card-03004-5-uniq-0036-00",
-          "rank": 98,
+          "rank": 102,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17139,7 +17673,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0051-00",
-          "rank": 99,
+          "rank": 103,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17205,7 +17739,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 100,
+          "rank": 104,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17271,7 +17805,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 101,
+          "rank": 105,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -17337,7 +17871,7 @@
         },
         {
           "cardId": "card-00026-4-cmmn-0000-00",
-          "rank": 102,
+          "rank": 106,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17404,7 +17938,7 @@
         },
         {
           "cardId": "card-00021-4-cmmn-0000-00",
-          "rank": 103,
+          "rank": 107,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17471,7 +18005,7 @@
         },
         {
           "cardId": "card-04014-4-cmmn-0000-00",
-          "rank": 104,
+          "rank": 108,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17537,7 +18071,7 @@
         },
         {
           "cardId": "card-00030-4-cmmn-0000-00",
-          "rank": 105,
+          "rank": 109,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17603,7 +18137,7 @@
         },
         {
           "cardId": "card-04012-4-cmmn-0000-00",
-          "rank": 106,
+          "rank": 110,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17669,7 +18203,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 107,
+          "rank": 111,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17736,7 +18270,7 @@
         },
         {
           "cardId": "card-00023-4-cmmn-0000-00",
-          "rank": 108,
+          "rank": 112,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17803,7 +18337,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 109,
+          "rank": 113,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17870,7 +18404,7 @@
         },
         {
           "cardId": "card-00018-4-cmmn-0000-00",
-          "rank": 110,
+          "rank": 114,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -17937,7 +18471,7 @@
         },
         {
           "cardId": "card-06004-4-cmmn-0000-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18003,7 +18537,7 @@
         },
         {
           "cardId": "card-00012-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18069,7 +18603,7 @@
         },
         {
           "cardId": "card-00014-4-cmmn-0000-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18135,7 +18669,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18202,7 +18736,7 @@
         },
         {
           "cardId": "card-03002-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18268,7 +18802,7 @@
         },
         {
           "cardId": "card-04001-4-cmmn-0000-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18334,7 +18868,7 @@
         },
         {
           "cardId": "card-00011-4-cmmn-0000-00",
-          "rank": 117,
+          "rank": 121,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18400,7 +18934,7 @@
         },
         {
           "cardId": "card-00001-4-cmmn-0000-00",
-          "rank": 118,
+          "rank": 122,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18466,7 +19000,7 @@
         },
         {
           "cardId": "card-00027-4-cmmn-0000-00",
-          "rank": 119,
+          "rank": 123,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18533,7 +19067,7 @@
         },
         {
           "cardId": "card-00004-4-cmmn-0000-00",
-          "rank": 120,
+          "rank": 124,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18600,7 +19134,7 @@
         },
         {
           "cardId": "card-00034-4-cmmn-0000-00",
-          "rank": 121,
+          "rank": 125,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18667,7 +19201,7 @@
         },
         {
           "cardId": "card-00019-4-cmmn-0000-00",
-          "rank": 122,
+          "rank": 126,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18734,7 +19268,7 @@
         },
         {
           "cardId": "card-00037-4-cmmn-0000-00",
-          "rank": 123,
+          "rank": 127,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18800,7 +19334,7 @@
         },
         {
           "cardId": "card-04017-4-cmmn-0000-00",
-          "rank": 124,
+          "rank": 128,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18866,7 +19400,7 @@
         },
         {
           "cardId": "card-06003-4-cmmn-0000-00",
-          "rank": 125,
+          "rank": 129,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18932,7 +19466,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 126,
+          "rank": 130,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -18999,7 +19533,7 @@
         },
         {
           "cardId": "card-03009-4-cmmn-0000-00",
-          "rank": 127,
+          "rank": 131,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19065,7 +19599,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 128,
+          "rank": 132,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19132,7 +19666,7 @@
         },
         {
           "cardId": "card-00035-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19198,7 +19732,7 @@
         },
         {
           "cardId": "card-03005-4-cmmn-0000-00",
-          "rank": 130,
+          "rank": 134,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19265,7 +19799,7 @@
         },
         {
           "cardId": "card-03004-4-cmmn-0000-00",
-          "rank": 131,
+          "rank": 135,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19332,7 +19866,7 @@
         },
         {
           "cardId": "card-00036-4-cmmn-0000-00",
-          "rank": 132,
+          "rank": 136,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19398,7 +19932,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 133,
+          "rank": 137,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19464,7 +19998,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 134,
+          "rank": 138,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19530,7 +20064,7 @@
         },
         {
           "cardId": "card-04016-4-cmmn-0000-00",
-          "rank": 135,
+          "rank": 139,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19596,7 +20130,7 @@
         },
         {
           "cardId": "card-03007-4-cmmn-0000-00",
-          "rank": 136,
+          "rank": 140,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19662,7 +20196,7 @@
         },
         {
           "cardId": "card-00002-4-cmmn-0000-00",
-          "rank": 137,
+          "rank": 141,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19729,7 +20263,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 138,
+          "rank": 142,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19796,7 +20330,7 @@
         },
         {
           "cardId": "card-00006-4-cmmn-0000-00",
-          "rank": 139,
+          "rank": 143,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19863,7 +20397,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 140,
+          "rank": 144,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19929,7 +20463,7 @@
         },
         {
           "cardId": "card-04007-4-cmmn-0000-00",
-          "rank": 141,
+          "rank": 145,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -19995,7 +20529,7 @@
         },
         {
           "cardId": "card-04015-4-cmmn-0000-00",
-          "rank": 142,
+          "rank": 146,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20062,7 +20596,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 143,
+          "rank": 147,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20128,7 +20662,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 144,
+          "rank": 148,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20194,7 +20728,7 @@
         },
         {
           "cardId": "card-00032-4-cmmn-0000-00",
-          "rank": 145,
+          "rank": 149,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20261,7 +20795,7 @@
         },
         {
           "cardId": "card-00015-4-cmmn-0000-00",
-          "rank": 146,
+          "rank": 150,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20327,7 +20861,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 147,
+          "rank": 151,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20393,7 +20927,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 148,
+          "rank": 152,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20459,7 +20993,7 @@
         },
         {
           "cardId": "card-06005-4-cmmn-0000-00",
-          "rank": 149,
+          "rank": 153,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20525,7 +21059,7 @@
         },
         {
           "cardId": "card-00007-4-cmmn-0000-00",
-          "rank": 150,
+          "rank": 154,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20591,7 +21125,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 151,
+          "rank": 155,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20657,7 +21191,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 152,
+          "rank": 156,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20723,7 +21257,7 @@
         },
         {
           "cardId": "card-00016-4-cmmn-0000-00",
-          "rank": 153,
+          "rank": 157,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20790,7 +21324,7 @@
         },
         {
           "cardId": "card-04003-4-cmmn-0000-00",
-          "rank": 154,
+          "rank": 158,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -20856,7 +21390,7 @@
         },
         {
           "cardId": "card-03001-4-cmmn-0000-00",
-          "rank": 155,
+          "rank": 159,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -21704,7 +22238,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 728,
+            "probabilityTopDecilePermil": 725,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -21771,7 +22305,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 708,
+            "probabilityTopDecilePermil": 705,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -21905,7 +22439,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 593,
+            "probabilityTopDecilePermil": 585,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22240,7 +22774,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 290,
+            "probabilityTopDecilePermil": 288,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22307,7 +22841,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 275,
+            "probabilityTopDecilePermil": 270,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22374,7 +22908,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 198,
+            "probabilityTopDecilePermil": 195,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22441,7 +22975,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 163,
+            "probabilityTopDecilePermil": 160,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22641,7 +23175,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 40,
+            "probabilityTopDecilePermil": 35,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22775,7 +23309,7 @@
             "replicates": 400,
             "confidenceLevelPermil": 900,
             "probabilityAbove120Permil": 0,
-            "probabilityTopDecilePermil": 8,
+            "probabilityTopDecilePermil": 5,
             "probabilityBelow80Permil": 0,
             "definitelyNegativeMarginalPermil": 0
           },
@@ -22869,8 +23403,75 @@
           ]
         },
         {
-          "cardId": "card-00030-5-uniq-0024-00",
+          "cardId": "card-00028-5-uniq-0121-00",
           "rank": 30,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 39.6239,
+            "central": 106.28438,
+            "upper": 196.16416
+          },
+          "metrics": {
+            "G": {
+              "lower": -46.8695,
+              "central": 3.546,
+              "upper": 59.0918
+            },
+            "P": {
+              "lower": -30.04,
+              "central": 10.8126,
+              "upper": 100.921
+            },
+            "B": {
+              "lower": 0,
+              "central": 42.81,
+              "upper": 99.65
+            },
+            "E": {
+              "lower": -38.4352,
+              "central": 3.3178,
+              "upper": 48.3376
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.672,
+          "contextDispersion": 4.415,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 33,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              57,
+              55,
+              55,
+              57,
+              54
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00030-5-uniq-0024-00",
+          "rank": 31,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -22936,7 +23537,7 @@
         },
         {
           "cardId": "card-04017-5-uniq-0080-00",
-          "rank": 31,
+          "rank": 32,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23002,7 +23603,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0038-00",
-          "rank": 32,
+          "rank": 33,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23069,7 +23670,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0077-00",
-          "rank": 33,
+          "rank": 34,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23136,7 +23737,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0041-00",
-          "rank": 34,
+          "rank": 35,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23202,7 +23803,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0029-00",
-          "rank": 35,
+          "rank": 36,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23269,7 +23870,7 @@
         },
         {
           "cardId": "card-00028-5-uniq-0023-00",
-          "rank": 36,
+          "rank": 37,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23336,7 +23937,7 @@
         },
         {
           "cardId": "card-00027-5-uniq-0022-00",
-          "rank": 37,
+          "rank": 38,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23403,7 +24004,7 @@
         },
         {
           "cardId": "card-03003-5-uniq-0035-00",
-          "rank": 38,
+          "rank": 39,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23468,8 +24069,74 @@
           ]
         },
         {
+          "cardId": "card-04013-5-uniq-0123-00",
+          "rank": 40,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 41.71428,
+            "central": 105.86357,
+            "upper": 184.72091
+          },
+          "metrics": {
+            "G": {
+              "lower": -44.9358,
+              "central": 3.9181,
+              "upper": 53.9047
+            },
+            "P": {
+              "lower": -29.5239,
+              "central": 9.7252,
+              "upper": 82.4813
+            },
+            "B": {
+              "lower": 0,
+              "central": 36.69,
+              "upper": 100
+            },
+            "E": {
+              "lower": -36.5696,
+              "central": 3.9578,
+              "upper": 45.5267
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.475,
+          "contextDispersion": 3.481,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 278,
+            "referenceContexts": 194,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              55,
+              57,
+              54,
+              57
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points."
+          ]
+        },
+        {
           "cardId": "card-03008-5-uniq-0040-00",
-          "rank": 39,
+          "rank": 41,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23536,7 +24203,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0062-00",
-          "rank": 40,
+          "rank": 42,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23601,8 +24268,75 @@
           ]
         },
         {
+          "cardId": "card-00015-5-uniq-0120-00",
+          "rank": 43,
+          "modelBand": "A",
+          "tier": "A",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 41.04674,
+            "central": 105.49364,
+            "upper": 184.83779
+          },
+          "metrics": {
+            "G": {
+              "lower": -45.8344,
+              "central": 3.1479,
+              "upper": 53.5918
+            },
+            "P": {
+              "lower": -28.7791,
+              "central": 9.9122,
+              "upper": 83.9666
+            },
+            "B": {
+              "lower": 0,
+              "central": 41.43,
+              "upper": 100
+            },
+            "E": {
+              "lower": -37.4561,
+              "central": 3.1039,
+              "upper": 44.7915
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.595,
+          "contextDispersion": 4.173,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 280,
+            "referenceContexts": 196,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              54,
+              57,
+              56,
+              55,
+              58
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00016-5-uniq-0076-00",
-          "rank": 41,
+          "rank": 44,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23669,7 +24403,7 @@
         },
         {
           "cardId": "card-00004-5-uniq-0081-00",
-          "rank": 42,
+          "rank": 45,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23736,7 +24470,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 43,
+          "rank": 46,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23802,7 +24536,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0066-00",
-          "rank": 44,
+          "rank": 47,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23869,7 +24603,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0089-00",
-          "rank": 45,
+          "rank": 48,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -23935,7 +24669,7 @@
         },
         {
           "cardId": "card-00037-5-uniq-0086-00",
-          "rank": 46,
+          "rank": 49,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24002,7 +24736,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 47,
+          "rank": 50,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24069,7 +24803,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0010-00",
-          "rank": 48,
+          "rank": 51,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24135,7 +24869,7 @@
         },
         {
           "cardId": "card-03009-5-uniq-0088-00",
-          "rank": 49,
+          "rank": 52,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24202,7 +24936,7 @@
         },
         {
           "cardId": "card-00028-5-uniq-0070-00",
-          "rank": 50,
+          "rank": 53,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24269,7 +25003,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0025-00",
-          "rank": 51,
+          "rank": 54,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24336,7 +25070,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 52,
+          "rank": 55,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24402,7 +25136,7 @@
         },
         {
           "cardId": "card-00017-5-uniq-0015-00",
-          "rank": 53,
+          "rank": 56,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24469,7 +25203,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0014-00",
-          "rank": 54,
+          "rank": 57,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24536,7 +25270,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0075-00",
-          "rank": 55,
+          "rank": 58,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24602,7 +25336,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 56,
+          "rank": 59,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24668,7 +25402,7 @@
         },
         {
           "cardId": "card-04010-5-uniq-0049-00",
-          "rank": 57,
+          "rank": 60,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24735,7 +25469,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0082-00",
-          "rank": 58,
+          "rank": 61,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24802,7 +25536,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0108-00",
-          "rank": 59,
+          "rank": 62,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24869,7 +25603,7 @@
         },
         {
           "cardId": "card-00039-5-uniq-0032-00",
-          "rank": 60,
+          "rank": 63,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -24936,7 +25670,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0033-00",
-          "rank": 61,
+          "rank": 64,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25003,7 +25737,7 @@
         },
         {
           "cardId": "card-00019-5-uniq-0016-00",
-          "rank": 62,
+          "rank": 65,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25070,7 +25804,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0091-00",
-          "rank": 63,
+          "rank": 66,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25137,7 +25871,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0099-00",
-          "rank": 64,
+          "rank": 67,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25204,7 +25938,7 @@
         },
         {
           "cardId": "card-00026-5-uniq-0021-00",
-          "rank": 65,
+          "rank": 68,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25271,7 +26005,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0113-00",
-          "rank": 66,
+          "rank": 69,
           "modelBand": "A",
           "tier": "A",
           "stableTier": "Provisional",
@@ -25338,7 +26072,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0044-00",
-          "rank": 67,
+          "rank": 70,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25404,7 +26138,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0085-00",
-          "rank": 68,
+          "rank": 71,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25470,7 +26204,7 @@
         },
         {
           "cardId": "card-00032-5-uniq-0093-00",
-          "rank": 69,
+          "rank": 72,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25537,7 +26271,7 @@
         },
         {
           "cardId": "card-00002-5-uniq-0104-00",
-          "rank": 70,
+          "rank": 73,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25604,7 +26338,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 71,
+          "rank": 74,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25670,7 +26404,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 72,
+          "rank": 75,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25737,7 +26471,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 73,
+          "rank": 76,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25804,7 +26538,7 @@
         },
         {
           "cardId": "card-00011-5-uniq-0011-00",
-          "rank": 74,
+          "rank": 77,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25870,7 +26604,7 @@
         },
         {
           "cardId": "card-00015-5-uniq-0067-00",
-          "rank": 75,
+          "rank": 78,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -25936,7 +26670,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 76,
+          "rank": 79,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26003,7 +26737,7 @@
         },
         {
           "cardId": "card-00007-5-uniq-0096-00",
-          "rank": 77,
+          "rank": 80,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26069,7 +26803,7 @@
         },
         {
           "cardId": "card-04017-5-uniq-0056-00",
-          "rank": 78,
+          "rank": 81,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26136,7 +26870,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 79,
+          "rank": 82,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26201,8 +26935,75 @@
           ]
         },
         {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 83,
+          "modelBand": "A",
+          "tier": "B",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 40.51938,
+            "central": 102.88688,
+            "upper": 181.7135
+          },
+          "metrics": {
+            "G": {
+              "lower": -46.1146,
+              "central": 2.087,
+              "upper": 52.2515
+            },
+            "P": {
+              "lower": -29.4155,
+              "central": 9.1022,
+              "upper": 78.8638
+            },
+            "B": {
+              "lower": 0,
+              "central": 24.01,
+              "upper": 100
+            },
+            "E": {
+              "lower": -37.6735,
+              "central": 2.2315,
+              "upper": 43.9852
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.521,
+          "contextDispersion": 3.696,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 279,
+            "referenceContexts": 195,
+            "currentContexts": 84,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 103,
+            "maximumAlternativesPerContext": 105,
+            "formationSlotCounts": [
+              55,
+              57,
+              54,
+              58,
+              55
+            ]
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 80,
+          "rank": 84,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26268,7 +27069,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 81,
+          "rank": 85,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26335,7 +27136,7 @@
         },
         {
           "cardId": "card-00005-5-uniq-0006-00",
-          "rank": 82,
+          "rank": 86,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26401,7 +27202,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 83,
+          "rank": 87,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26467,7 +27268,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 84,
+          "rank": 88,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26534,7 +27335,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0071-00",
-          "rank": 85,
+          "rank": 89,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26600,7 +27401,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0074-00",
-          "rank": 86,
+          "rank": 90,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26667,7 +27468,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 87,
+          "rank": 91,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26734,7 +27535,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 88,
+          "rank": 92,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26800,7 +27601,7 @@
         },
         {
           "cardId": "card-04002-5-uniq-0043-00",
-          "rank": 89,
+          "rank": 93,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26866,7 +27667,7 @@
         },
         {
           "cardId": "card-06002-5-uniq-0058-00",
-          "rank": 90,
+          "rank": 94,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26932,7 +27733,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 91,
+          "rank": 95,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -26999,7 +27800,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 92,
+          "rank": 96,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27066,7 +27867,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 93,
+          "rank": 97,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27132,7 +27933,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0100-00",
-          "rank": 94,
+          "rank": 98,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27198,7 +27999,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 95,
+          "rank": 99,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27264,7 +28065,7 @@
         },
         {
           "cardId": "card-03004-5-uniq-0036-00",
-          "rank": 96,
+          "rank": 100,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27330,7 +28131,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 97,
+          "rank": 101,
           "modelBand": "A",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27397,7 +28198,7 @@
         },
         {
           "cardId": "card-00001-5-uniq-0000-00",
-          "rank": 98,
+          "rank": 102,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27464,7 +28265,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0051-00",
-          "rank": 99,
+          "rank": 103,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27530,7 +28331,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 100,
+          "rank": 104,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27596,7 +28397,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 101,
+          "rank": 105,
           "modelBand": "B",
           "tier": "B",
           "stableTier": "Provisional",
@@ -27662,7 +28463,7 @@
         },
         {
           "cardId": "card-00026-4-cmmn-0000-00",
-          "rank": 102,
+          "rank": 106,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -27729,7 +28530,7 @@
         },
         {
           "cardId": "card-00021-4-cmmn-0000-00",
-          "rank": 103,
+          "rank": 107,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -27796,7 +28597,7 @@
         },
         {
           "cardId": "card-04014-4-cmmn-0000-00",
-          "rank": 104,
+          "rank": 108,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -27862,7 +28663,7 @@
         },
         {
           "cardId": "card-00030-4-cmmn-0000-00",
-          "rank": 105,
+          "rank": 109,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -27928,7 +28729,7 @@
         },
         {
           "cardId": "card-04012-4-cmmn-0000-00",
-          "rank": 106,
+          "rank": 110,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -27994,7 +28795,7 @@
         },
         {
           "cardId": "card-06004-4-cmmn-0000-00",
-          "rank": 107,
+          "rank": 111,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28060,7 +28861,7 @@
         },
         {
           "cardId": "card-00012-4-cmmn-0000-00",
-          "rank": 108,
+          "rank": 112,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28126,7 +28927,7 @@
         },
         {
           "cardId": "card-00023-4-cmmn-0000-00",
-          "rank": 109,
+          "rank": 113,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28193,7 +28994,7 @@
         },
         {
           "cardId": "card-00014-4-cmmn-0000-00",
-          "rank": 110,
+          "rank": 114,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28259,7 +29060,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28326,7 +29127,7 @@
         },
         {
           "cardId": "card-03002-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28392,7 +29193,7 @@
         },
         {
           "cardId": "card-00018-4-cmmn-0000-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28459,7 +29260,7 @@
         },
         {
           "cardId": "card-04001-4-cmmn-0000-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28525,7 +29326,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28592,7 +29393,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28659,7 +29460,7 @@
         },
         {
           "cardId": "card-00011-4-cmmn-0000-00",
-          "rank": 117,
+          "rank": 121,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28725,7 +29526,7 @@
         },
         {
           "cardId": "card-00004-4-cmmn-0000-00",
-          "rank": 118,
+          "rank": 122,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28791,7 +29592,7 @@
         },
         {
           "cardId": "card-00035-4-cmmn-0000-00",
-          "rank": 119,
+          "rank": 123,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28857,7 +29658,7 @@
         },
         {
           "cardId": "card-04017-4-cmmn-0000-00",
-          "rank": 120,
+          "rank": 124,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28923,7 +29724,7 @@
         },
         {
           "cardId": "card-00001-4-cmmn-0000-00",
-          "rank": 121,
+          "rank": 125,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -28989,7 +29790,7 @@
         },
         {
           "cardId": "card-00037-4-cmmn-0000-00",
-          "rank": 122,
+          "rank": 126,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29055,7 +29856,7 @@
         },
         {
           "cardId": "card-03009-4-cmmn-0000-00",
-          "rank": 123,
+          "rank": 127,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29121,7 +29922,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 124,
+          "rank": 128,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29187,7 +29988,7 @@
         },
         {
           "cardId": "card-03007-4-cmmn-0000-00",
-          "rank": 125,
+          "rank": 129,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29253,7 +30054,7 @@
         },
         {
           "cardId": "card-06003-4-cmmn-0000-00",
-          "rank": 126,
+          "rank": 130,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29319,7 +30120,7 @@
         },
         {
           "cardId": "card-00034-4-cmmn-0000-00",
-          "rank": 127,
+          "rank": 131,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29386,7 +30187,7 @@
         },
         {
           "cardId": "card-03004-4-cmmn-0000-00",
-          "rank": 128,
+          "rank": 132,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29452,7 +30253,7 @@
         },
         {
           "cardId": "card-00027-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29519,7 +30320,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 130,
+          "rank": 134,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29586,7 +30387,7 @@
         },
         {
           "cardId": "card-00036-4-cmmn-0000-00",
-          "rank": 131,
+          "rank": 135,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29652,7 +30453,7 @@
         },
         {
           "cardId": "card-04016-4-cmmn-0000-00",
-          "rank": 132,
+          "rank": 136,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29718,7 +30519,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 133,
+          "rank": 137,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29785,7 +30586,7 @@
         },
         {
           "cardId": "card-00019-4-cmmn-0000-00",
-          "rank": 134,
+          "rank": 138,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29852,7 +30653,7 @@
         },
         {
           "cardId": "card-04007-4-cmmn-0000-00",
-          "rank": 135,
+          "rank": 139,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29918,7 +30719,7 @@
         },
         {
           "cardId": "card-00002-4-cmmn-0000-00",
-          "rank": 136,
+          "rank": 140,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -29984,7 +30785,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 137,
+          "rank": 141,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30050,7 +30851,7 @@
         },
         {
           "cardId": "card-03005-4-cmmn-0000-00",
-          "rank": 138,
+          "rank": 142,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30117,7 +30918,7 @@
         },
         {
           "cardId": "card-04015-4-cmmn-0000-00",
-          "rank": 139,
+          "rank": 143,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30183,7 +30984,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 140,
+          "rank": 144,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30249,7 +31050,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 141,
+          "rank": 145,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30315,7 +31116,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 142,
+          "rank": 146,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30381,7 +31182,7 @@
         },
         {
           "cardId": "card-00006-4-cmmn-0000-00",
-          "rank": 143,
+          "rank": 147,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30448,7 +31249,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 144,
+          "rank": 148,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30514,7 +31315,7 @@
         },
         {
           "cardId": "card-00015-4-cmmn-0000-00",
-          "rank": 145,
+          "rank": 149,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30580,7 +31381,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 146,
+          "rank": 150,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30646,7 +31447,7 @@
         },
         {
           "cardId": "card-00032-4-cmmn-0000-00",
-          "rank": 147,
+          "rank": 151,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30713,7 +31514,7 @@
         },
         {
           "cardId": "card-06005-4-cmmn-0000-00",
-          "rank": 148,
+          "rank": 152,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30779,7 +31580,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 149,
+          "rank": 153,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30845,7 +31646,7 @@
         },
         {
           "cardId": "card-00007-4-cmmn-0000-00",
-          "rank": 150,
+          "rank": 154,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30911,7 +31712,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 151,
+          "rank": 155,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -30977,7 +31778,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 152,
+          "rank": 156,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -31043,7 +31844,7 @@
         },
         {
           "cardId": "card-00016-4-cmmn-0000-00",
-          "rank": 153,
+          "rank": 157,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -31110,7 +31911,7 @@
         },
         {
           "cardId": "card-04003-4-cmmn-0000-00",
-          "rank": 154,
+          "rank": 158,
           "modelBand": "B",
           "tier": "C",
           "stableTier": "Provisional",
@@ -31176,7 +31977,7 @@
         },
         {
           "cardId": "card-03001-4-cmmn-0000-00",
-          "rank": 155,
+          "rank": 159,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -37772,8 +38573,69 @@
           ]
         },
         {
-          "cardId": "card-00021-4-cmmn-0000-00",
+          "cardId": "card-00015-5-uniq-0120-00",
           "rank": 109,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 33.62755,
+            "central": 89.96426,
+            "upper": 149.79227
+          },
+          "metrics": {
+            "G": {
+              "lower": -42.4233,
+              "central": -6.6425,
+              "upper": 26.6642
+            },
+            "P": {
+              "lower": -17.0865,
+              "central": 11.9173,
+              "upper": 52.0505
+            },
+            "B": {
+              "lower": 0,
+              "central": 15.33,
+              "upper": 99
+            },
+            "E": {
+              "lower": -45.1993,
+              "central": -6.5397,
+              "upper": 29.5106
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.71,
+          "contextDispersion": 8.323,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00021-4-cmmn-0000-00",
+          "rank": 110,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -37833,8 +38695,191 @@
           ]
         },
         {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 111,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 31.26017,
+            "central": 88.28887,
+            "upper": 149.22369
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.1592,
+              "central": -7.0854,
+              "upper": 26.6085
+            },
+            "P": {
+              "lower": -20.8248,
+              "central": 9.0482,
+              "upper": 50.8454
+            },
+            "B": {
+              "lower": 0,
+              "central": 16.33,
+              "upper": 99
+            },
+            "E": {
+              "lower": -45.8893,
+              "central": -6.9224,
+              "upper": 29.5054
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.641,
+          "contextDispersion": 7.386,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-04013-5-uniq-0123-00",
+          "rank": 112,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 29.20448,
+            "central": 87.91839,
+            "upper": 149.5411
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.6035,
+              "central": -7.3875,
+              "upper": 26.2624
+            },
+            "P": {
+              "lower": -24.9118,
+              "central": 9.1423,
+              "upper": 52.231
+            },
+            "B": {
+              "lower": 0,
+              "central": 15,
+              "upper": 99.34
+            },
+            "E": {
+              "lower": -46.3219,
+              "central": -7.2195,
+              "upper": 29.2252
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.687,
+          "contextDispersion": 7.061,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00028-5-uniq-0121-00",
+          "rank": 113,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 29.37825,
+            "central": 87.26635,
+            "upper": 150.76998
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.5969,
+              "central": -7.3113,
+              "upper": 26.7565
+            },
+            "P": {
+              "lower": -24.1675,
+              "central": 7.5508,
+              "upper": 53.5391
+            },
+            "B": {
+              "lower": 0,
+              "central": 12,
+              "upper": 99
+            },
+            "E": {
+              "lower": -46.3039,
+              "central": -7.1037,
+              "upper": 29.7463
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.584,
+          "contextDispersion": 6.906,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00001-5-uniq-0000-00",
-          "rank": 110,
+          "rank": 114,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -37895,7 +38940,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -37956,7 +39001,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38017,7 +39062,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38078,7 +39123,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0076-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38139,7 +39184,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38200,7 +39245,7 @@
         },
         {
           "cardId": "card-00004-5-uniq-0081-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38260,7 +39305,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38320,7 +39365,7 @@
         },
         {
           "cardId": "card-00028-5-uniq-0070-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38380,7 +39425,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0105-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38440,7 +39485,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38500,7 +39545,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38560,7 +39605,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38620,7 +39665,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38680,7 +39725,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38740,7 +39785,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38800,7 +39845,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38860,7 +39905,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38920,7 +39965,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -38980,7 +40025,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39040,7 +40085,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39100,7 +40145,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39160,7 +40205,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39220,7 +40265,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39280,7 +40325,7 @@
         },
         {
           "cardId": "card-00022-5-uniq-0063-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39340,7 +40385,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0019-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39400,7 +40445,7 @@
         },
         {
           "cardId": "card-00027-5-uniq-0022-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39460,7 +40505,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39520,7 +40565,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0024-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39580,7 +40625,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39640,7 +40685,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39700,7 +40745,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39760,7 +40805,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39820,7 +40865,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39880,7 +40925,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -39940,7 +40985,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40000,7 +41045,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40060,7 +41105,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40120,7 +41165,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40180,7 +41225,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40240,7 +41285,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40300,7 +41345,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40360,7 +41405,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40420,7 +41465,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40480,7 +41525,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -40540,7 +41585,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47128,8 +48173,69 @@
           ]
         },
         {
-          "cardId": "card-00021-4-cmmn-0000-00",
+          "cardId": "card-00015-5-uniq-0120-00",
           "rank": 109,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 33.62756,
+            "central": 89.96441,
+            "upper": 149.79227
+          },
+          "metrics": {
+            "G": {
+              "lower": -42.4231,
+              "central": -6.6424,
+              "upper": 26.6642
+            },
+            "P": {
+              "lower": -17.087,
+              "central": 11.918,
+              "upper": 52.0521
+            },
+            "B": {
+              "lower": 0,
+              "central": 15.33,
+              "upper": 99
+            },
+            "E": {
+              "lower": -45.1993,
+              "central": -6.5397,
+              "upper": 29.5106
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.71,
+          "contextDispersion": 8.323,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00021-4-cmmn-0000-00",
+          "rank": 110,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47189,8 +48295,191 @@
           ]
         },
         {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 111,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 31.2607,
+            "central": 88.28907,
+            "upper": 149.22301
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.159,
+              "central": -7.0853,
+              "upper": 26.6084
+            },
+            "P": {
+              "lower": -20.8242,
+              "central": 9.0489,
+              "upper": 50.8454
+            },
+            "B": {
+              "lower": 0,
+              "central": 16.33,
+              "upper": 99
+            },
+            "E": {
+              "lower": -45.8893,
+              "central": -6.9224,
+              "upper": 29.5054
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.641,
+          "contextDispersion": 7.386,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-04013-5-uniq-0123-00",
+          "rank": 112,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 29.20434,
+            "central": 87.91796,
+            "upper": 149.53962
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.6035,
+              "central": -7.3876,
+              "upper": 26.2622
+            },
+            "P": {
+              "lower": -24.9122,
+              "central": 9.142,
+              "upper": 52.2297
+            },
+            "B": {
+              "lower": 0,
+              "central": 15,
+              "upper": 99.34
+            },
+            "E": {
+              "lower": -46.3219,
+              "central": -7.2195,
+              "upper": 29.2252
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.687,
+          "contextDispersion": 7.061,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00028-5-uniq-0121-00",
+          "rank": 113,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": 29.37817,
+            "central": 87.266,
+            "upper": 150.76881
+          },
+          "metrics": {
+            "G": {
+              "lower": -43.5968,
+              "central": -7.3114,
+              "upper": 26.7563
+            },
+            "P": {
+              "lower": -24.1676,
+              "central": 7.5506,
+              "upper": 53.5383
+            },
+            "B": {
+              "lower": 0,
+              "central": 12,
+              "upper": 99
+            },
+            "E": {
+              "lower": -46.3039,
+              "central": -7.1037,
+              "upper": 29.7463
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.584,
+          "contextDispersion": 6.906,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
           "cardId": "card-00001-5-uniq-0000-00",
-          "rank": 110,
+          "rank": 114,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47251,7 +48540,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47312,7 +48601,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47373,7 +48662,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47434,7 +48723,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0076-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47495,7 +48784,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47556,7 +48845,7 @@
         },
         {
           "cardId": "card-00004-5-uniq-0081-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47616,7 +48905,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47676,7 +48965,7 @@
         },
         {
           "cardId": "card-00028-5-uniq-0070-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47736,7 +49025,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0105-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47796,7 +49085,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47856,7 +49145,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47916,7 +49205,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -47976,7 +49265,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48036,7 +49325,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48096,7 +49385,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48156,7 +49445,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48216,7 +49505,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48276,7 +49565,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48336,7 +49625,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48396,7 +49685,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48456,7 +49745,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48516,7 +49805,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48576,7 +49865,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48636,7 +49925,7 @@
         },
         {
           "cardId": "card-00022-5-uniq-0063-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48696,7 +49985,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0019-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48756,7 +50045,7 @@
         },
         {
           "cardId": "card-00027-5-uniq-0022-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48816,7 +50105,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48876,7 +50165,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0024-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48936,7 +50225,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -48996,7 +50285,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49056,7 +50345,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49116,7 +50405,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49176,7 +50465,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49236,7 +50525,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49296,7 +50585,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49356,7 +50645,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49416,7 +50705,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49476,7 +50765,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49536,7 +50825,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49596,7 +50885,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49656,7 +50945,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49716,7 +51005,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49776,7 +51065,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49836,7 +51125,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -49896,7 +51185,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56546,8 +57835,252 @@
           ]
         },
         {
-          "cardId": "card-00001-5-uniq-0000-00",
+          "cardId": "card-00015-5-uniq-0120-00",
           "rank": 110,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": -20.98696,
+            "central": 84.33945,
+            "upper": 196.51738
+          },
+          "metrics": {
+            "G": {
+              "lower": -53.579,
+              "central": -6.2314,
+              "upper": 37.9252
+            },
+            "P": {
+              "lower": -27.556,
+              "central": 10.5524,
+              "upper": 64.578
+            },
+            "B": {
+              "lower": 0,
+              "central": 15.33,
+              "upper": 100
+            },
+            "E": {
+              "lower": -45.1993,
+              "central": -6.5397,
+              "upper": 29.5106
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.932,
+          "contextDispersion": 7.523,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-04003-5-uniq-0122-00",
+          "rank": 111,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": -23.61468,
+            "central": 83.09989,
+            "upper": 197.76064
+          },
+          "metrics": {
+            "G": {
+              "lower": -54.202,
+              "central": -6.4334,
+              "upper": 38.2597
+            },
+            "P": {
+              "lower": -30.2945,
+              "central": 9.0144,
+              "upper": 65.4239
+            },
+            "B": {
+              "lower": 0,
+              "central": 18.33,
+              "upper": 100
+            },
+            "E": {
+              "lower": -45.8893,
+              "central": -6.9224,
+              "upper": 29.5054
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.891,
+          "contextDispersion": 7.084,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00028-5-uniq-0121-00",
+          "rank": 112,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": -25.6299,
+            "central": 82.69179,
+            "upper": 201.20264
+          },
+          "metrics": {
+            "G": {
+              "lower": -54.4672,
+              "central": -6.4808,
+              "upper": 38.7273
+            },
+            "P": {
+              "lower": -32.7752,
+              "central": 8.5411,
+              "upper": 69.722
+            },
+            "B": {
+              "lower": 0,
+              "central": 18.33,
+              "upper": 100
+            },
+            "E": {
+              "lower": -46.3039,
+              "central": -7.1037,
+              "upper": 29.7463
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.854,
+          "contextDispersion": 6.974,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-04013-5-uniq-0123-00",
+          "rank": 113,
+          "modelBand": "C",
+          "tier": "C",
+          "stableTier": "Provisional",
+          "publicationState": "theorycraft-beta",
+          "index": {
+            "lower": -27.20096,
+            "central": 82.59026,
+            "upper": 198.54301
+          },
+          "metrics": {
+            "G": {
+              "lower": -54.4958,
+              "central": -6.7154,
+              "upper": 38.0651
+            },
+            "P": {
+              "lower": -35.2984,
+              "central": 9.1576,
+              "upper": 67.517
+            },
+            "B": {
+              "lower": 0,
+              "central": 15.67,
+              "upper": 100
+            },
+            "E": {
+              "lower": -46.3219,
+              "central": -7.2195,
+              "upper": 29.2252
+            }
+          },
+          "boundaryConfidencePermil": 0,
+          "samplingError": 0.948,
+          "contextDispersion": 6.791,
+          "bootstrap": {
+            "replicates": 400,
+            "confidenceLevelPermil": 900,
+            "probabilityAbove120Permil": 0,
+            "probabilityTopDecilePermil": 0,
+            "probabilityBelow80Permil": 0,
+            "definitelyNegativeMarginalPermil": 0
+          },
+          "evaluation": {
+            "method": "frozen-matched-substitution",
+            "status": "complete",
+            "matchedContexts": 300,
+            "referenceContexts": 210,
+            "currentContexts": 90,
+            "frozenComparisonCohortSize": 113,
+            "minimumAlternativesPerContext": 113,
+            "maximumAlternativesPerContext": 113,
+            "formationSlotCounts": null
+          },
+          "provisionalReasons": [
+            "The 90% matched-context index interval is wider than ten points.",
+            "Bootstrap sampling error exceeds 0.5 index points."
+          ]
+        },
+        {
+          "cardId": "card-00001-5-uniq-0000-00",
+          "rank": 114,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56608,7 +58141,7 @@
         },
         {
           "cardId": "card-00018-5-uniq-0068-00",
-          "rank": 111,
+          "rank": 115,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56669,7 +58202,7 @@
         },
         {
           "cardId": "card-00013-4-cmmn-0000-00",
-          "rank": 112,
+          "rank": 116,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56730,7 +58263,7 @@
         },
         {
           "cardId": "card-00014-5-uniq-0013-00",
-          "rank": 113,
+          "rank": 117,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56791,7 +58324,7 @@
         },
         {
           "cardId": "card-00016-5-uniq-0076-00",
-          "rank": 114,
+          "rank": 118,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56852,7 +58385,7 @@
         },
         {
           "cardId": "card-00017-4-cmmn-0000-00",
-          "rank": 115,
+          "rank": 119,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56913,7 +58446,7 @@
         },
         {
           "cardId": "card-00004-5-uniq-0081-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -56973,7 +58506,7 @@
         },
         {
           "cardId": "card-00010-5-uniq-0069-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57033,7 +58566,7 @@
         },
         {
           "cardId": "card-00028-5-uniq-0070-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57093,7 +58626,7 @@
         },
         {
           "cardId": "card-00031-5-uniq-0105-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57153,7 +58686,7 @@
         },
         {
           "cardId": "card-00036-5-uniq-0078-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57213,7 +58746,7 @@
         },
         {
           "cardId": "card-03001-5-uniq-0114-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57273,7 +58806,7 @@
         },
         {
           "cardId": "card-03006-5-uniq-0107-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57333,7 +58866,7 @@
         },
         {
           "cardId": "card-03008-5-uniq-0095-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57393,7 +58926,7 @@
         },
         {
           "cardId": "card-04003-5-uniq-0072-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57453,7 +58986,7 @@
         },
         {
           "cardId": "card-04012-5-uniq-0087-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57513,7 +59046,7 @@
         },
         {
           "cardId": "card-04014-5-uniq-0094-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57573,7 +59106,7 @@
         },
         {
           "cardId": "card-06004-5-uniq-0098-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57633,7 +59166,7 @@
         },
         {
           "cardId": "card-06005-5-uniq-0097-00",
-          "rank": 116,
+          "rank": 120,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57693,7 +59226,7 @@
         },
         {
           "cardId": "card-00005-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57753,7 +59286,7 @@
         },
         {
           "cardId": "card-00006-5-uniq-0007-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57813,7 +59346,7 @@
         },
         {
           "cardId": "card-00010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57873,7 +59406,7 @@
         },
         {
           "cardId": "card-00012-5-uniq-0012-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57933,7 +59466,7 @@
         },
         {
           "cardId": "card-00022-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -57993,7 +59526,7 @@
         },
         {
           "cardId": "card-00022-5-uniq-0063-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58053,7 +59586,7 @@
         },
         {
           "cardId": "card-00023-5-uniq-0019-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58113,7 +59646,7 @@
         },
         {
           "cardId": "card-00027-5-uniq-0022-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58173,7 +59706,7 @@
         },
         {
           "cardId": "card-00028-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58233,7 +59766,7 @@
         },
         {
           "cardId": "card-00030-5-uniq-0024-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58293,7 +59826,7 @@
         },
         {
           "cardId": "card-00031-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58353,7 +59886,7 @@
         },
         {
           "cardId": "card-00035-5-uniq-0028-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58413,7 +59946,7 @@
         },
         {
           "cardId": "card-00039-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58473,7 +60006,7 @@
         },
         {
           "cardId": "card-03002-5-uniq-0034-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58533,7 +60066,7 @@
         },
         {
           "cardId": "card-03003-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58593,7 +60126,7 @@
         },
         {
           "cardId": "card-03005-5-uniq-0037-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58653,7 +60186,7 @@
         },
         {
           "cardId": "card-03006-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58713,7 +60246,7 @@
         },
         {
           "cardId": "card-03007-5-uniq-0039-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58773,7 +60306,7 @@
         },
         {
           "cardId": "card-03008-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58833,7 +60366,7 @@
         },
         {
           "cardId": "card-04001-5-uniq-0042-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58893,7 +60426,7 @@
         },
         {
           "cardId": "card-04002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -58953,7 +60486,7 @@
         },
         {
           "cardId": "card-04007-5-uniq-0047-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -59013,7 +60546,7 @@
         },
         {
           "cardId": "card-04010-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -59073,7 +60606,7 @@
         },
         {
           "cardId": "card-04013-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -59133,7 +60666,7 @@
         },
         {
           "cardId": "card-04015-5-uniq-0054-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -59193,7 +60726,7 @@
         },
         {
           "cardId": "card-06002-4-cmmn-0000-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",
@@ -59253,7 +60786,7 @@
         },
         {
           "cardId": "card-06003-5-uniq-0059-00",
-          "rank": 129,
+          "rank": 133,
           "modelBand": "C",
           "tier": "C",
           "stableTier": "Provisional",

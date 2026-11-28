@@ -200,7 +200,7 @@ describe("native global team search", () => {
         eligibleMemberCardIds: [...mechanicsData.cards].map((card) => card.cardId),
         maxFiveStarMembers: 5,
       }),
-    ).toBe(614_592_459);
+    ).toBe(696_862_066);
   });
 
   it("reports counters without issuing a certificate when a runtime budget expires", () => {

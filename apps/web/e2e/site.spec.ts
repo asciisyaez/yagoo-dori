@@ -47,24 +47,27 @@ test("renders the exact unofficial-site disclaimer once per public page", async 
   }
 });
 
-test("homepage shows the live Bright Autumn banner and spotlight song schedule", async ({ page }) => {
+test("homepage shows the live Dancing Christmas banner and point-rally event songs", async ({ page }) => {
   await page.goto("/", GOTO_OPTIONS);
-  const banner = page.getByRole("region", { name: "Bright Autumn Trip Gacha" });
+  const banner = page.getByRole("region", { name: "Dancing Christmas Moments Gacha" });
   await expect(banner).toContainText("Featured banner");
-  await expect(banner).toContainText("14 Nov 2026, 11:00 JST");
+  await expect(banner).toContainText("26 Nov 2026, 11:00 JST");
   await expect(banner.locator("li")).toHaveCount(5);
-  await expect(banner).toContainText("Spotlight event · starts 14 Nov, 20:00 JST–24 Nov, 19:59 JST.");
-  await expect(page.getByText("うららかな秋にお出かけを♪", { exact: true })).toBeVisible();
+  await expect(banner).toContainText("Point rally event · starts 26 Nov, 12:00 JST–4 Dec, 19:59 JST.");
+  await expect(page.getByText("心舞うクリスマスモーメント", { exact: true })).toBeVisible();
   await expect(banner).toContainText("Gacha ends (JST)");
-  await expect(banner).toContainText("26 Nov, 10:59");
-  await expect(banner).toContainText("Chapter: 14 Nov, 20:00–16 Nov, 19:59 JST");
-  await expect(banner).toContainText("Chapter: 22 Nov, 20:00–24 Nov, 19:59 JST");
-  await expect(banner).toContainText("A Select Gacha is also available.");
-  await expect(banner.locator(".current-banner-card")).toHaveCount(5);
-  for (const name of ["Robocosan", "Usada Pekora", "IRyS", "Momosuzu Nene", "Pavolia Reine"]) {
+  await expect(banner).toContainText("6 Dec, 10:59");
+  await expect(banner).toContainText("The first 10-pull on this Gacha is free.");
+  await expect(banner).toContainText("Point rally event");
+  await expect(banner).toContainText("Event songs");
+  await expect(banner.locator(".current-banner-card")).toHaveCount(4);
+  for (const name of ["Sakura Miko", "Himemori Luna", "Ninomae Ina'nis", "Shiori Novella"]) {
     await expect(banner.locator(".current-banner-card").filter({ hasText: name })).toBeVisible();
   }
-  for (const title of ["slight fever", "PEKORISER", "Burning hope", "Dear You, A Love Song Just for You!", "Halulu"]) {
+  for (const title of ["Behold, the Elite Santa!", "Resplendent Princess Symphony", "Sweet Snow INAvitation", "Lured by Candlelight"]) {
+    await expect(banner).toContainText(title);
+  }
+  for (const title of ["Holiday Dream", "SUNAO", "Zettai Chuusei Nanonanora", "TAKO∞TAKOVER", "Whisper Whisper Whisper"]) {
     await expect(banner).toContainText(title);
   }
 });
@@ -121,25 +124,25 @@ test("native tier contexts and lenses expose the full real 4-star and 5-star ros
     "aria-selected",
     "true",
   );
-  await expect(page.getByText("155 cards shown", { exact: true })).toBeVisible();
-  await expect(page.locator(".game-card-tile")).toHaveCount(155);
-  await expect(page.locator(".tier-new-card-chip")).toHaveCount(5);
+  await expect(page.getByText("159 cards shown", { exact: true })).toBeVisible();
+  await expect(page.locator(".game-card-tile")).toHaveCount(159);
+  await expect(page.locator(".tier-new-card-chip")).toHaveCount(4);
   await expect(page.locator(".tier-ss .game-card-tile")).toHaveCount(0);
   await expect(page.locator(".tier-s .game-card-tile")).toHaveCount(26);
-  await expect(page.locator(".tier-a .game-card-tile")).toHaveCount(41);
-  await expect(page.locator(".tier-b .game-card-tile")).toHaveCount(34);
+  await expect(page.locator(".tier-a .game-card-tile")).toHaveCount(44);
+  await expect(page.locator(".tier-b .game-card-tile")).toHaveCount(35);
   await expect(page.locator(".tier-c .game-card-tile")).toHaveCount(54);
   await expect(page.locator(".tier-d .game-card-tile")).toHaveCount(0);
   await expect(page.locator("body")).not.toContainText("Theorycraft Beta");
 
   await page.getByRole("tab", { name: /Leader \/ Outfits/i }).click();
   await expect(page).toHaveURL(/(?:\?|&)context=outfits(?:&|$)/);
-  await expect(page.getByText("155 Outfits shown", { exact: true })).toBeVisible();
-  await expect(page.locator(".game-card-tile")).toHaveCount(155);
-  await expect(page.locator(".tier-new-card-chip")).toHaveCount(5);
+  await expect(page.getByText("159 Outfits shown", { exact: true })).toBeVisible();
+  await expect(page.locator(".game-card-tile")).toHaveCount(159);
+  await expect(page.locator(".tier-new-card-chip")).toHaveCount(4);
 
   await page.getByRole("tab", { name: /Member cards/i }).click();
-  await expect(page.getByText("155 cards shown", { exact: true })).toBeVisible();
+  await expect(page.getByText("159 cards shown", { exact: true })).toBeVisible();
 
   await page.getByRole("tab", { name: /Low Investment/i }).click();
   await expect(page).toHaveURL(/(?:\?|&)lens=low-investment(?:&|$)/);
@@ -254,7 +257,7 @@ test("tier filters hydrate from a shareable deep link and survive reload", async
 
   await page.getByRole("button", { name: /^Reset/ }).click();
   await expect(page).toHaveURL(/\/tier-list\?lens=low-investment$/);
-  await expect(page.getByText("155 cards shown", { exact: true })).toBeVisible();
+  await expect(page.getByText("159 cards shown", { exact: true })).toBeVisible();
 });
 
 test("AZKi profile renders the pinned real illustration, stats, skills, and Outfit", async ({

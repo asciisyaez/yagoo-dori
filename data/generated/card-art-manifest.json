@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "retrievedAt": "2026-11-14",
+  "retrievedAt": "2026-11-28",
   "source": {
     "page": "https://appmedia.jp/hololive-dreams",
     "label": "AppMedia public Member-card pages",
@@ -19,9 +19,9 @@
     }
   },
   "expectedCounts": {
-    "cards": 155,
-    "icons": 155,
-    "illustrations": 155
+    "cards": 159,
+    "icons": 159,
+    "illustrations": 159
   },
   "assets": [
     {
@@ -5447,6 +5447,146 @@
         "height": 1165,
         "bytes": 163960,
         "sha256": "bfb2b391eb3f2ee248899f674ea143cfa0bb5e3b081ec5fb89107478187022e9"
+      }
+    },
+    {
+      "cardId": "card-00028-5-uniq-0121-00",
+      "talentId": "chr-00028",
+      "talentNameJa": "姫森ルーナ",
+      "status": "downloaded",
+      "retrievedAt": "2026-11-28",
+      "icon": {
+        "assetClass": "card-icon",
+        "cardId": "card-00028-5-uniq-0121-00",
+        "talentId": "chr-00028",
+        "sourcePage": "https://appmedia.jp/hololive-dreams/80234893",
+        "sourceUrl": "https://appmedia.jp/wp-content/uploads/2026/11/122358_g5w4x.webp",
+        "localPath": "/game/cards/card-00028-5-uniq-0121-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 300,
+        "height": 300,
+        "bytes": 18338,
+        "sha256": "ace6ac907f613662fcaf6b57d91185eeba3d43e5bd1b380750195deb8c993add"
+      },
+      "illustration": {
+        "assetClass": "card-illustration",
+        "cardId": "card-00028-5-uniq-0121-00",
+        "talentId": "chr-00028",
+        "sourcePage": "https://game8.jp/hololive-dreams/847835",
+        "sourceUrl": "https://img.game8.jp/13277657/8f3273f3b9a63d1da8cbef495a2f6c3b.webp/original",
+        "localPath": "/game/illustrations/card-00028-5-uniq-0121-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 2101,
+        "height": 1165,
+        "bytes": 155270,
+        "sha256": "be1533f454055c5930ee1a7577b09878ce569248cdaad4b6d29b504f12388136"
+      }
+    },
+    {
+      "cardId": "card-04003-5-uniq-0122-00",
+      "talentId": "chr-04003",
+      "talentNameJa": "一伊那尓栖",
+      "status": "downloaded",
+      "retrievedAt": "2026-11-28",
+      "icon": {
+        "assetClass": "card-icon",
+        "cardId": "card-04003-5-uniq-0122-00",
+        "talentId": "chr-04003",
+        "sourcePage": "https://appmedia.jp/hololive-dreams/80234953",
+        "sourceUrl": "https://appmedia.jp/wp-content/uploads/2026/11/122400_a7ugc.webp",
+        "localPath": "/game/cards/card-04003-5-uniq-0122-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 300,
+        "height": 300,
+        "bytes": 16686,
+        "sha256": "105251441932f1c26696c0d2f71385780d9bc12a31f0842e07f9eab044a65dfa"
+      },
+      "illustration": {
+        "assetClass": "card-illustration",
+        "cardId": "card-04003-5-uniq-0122-00",
+        "talentId": "chr-04003",
+        "sourcePage": "https://game8.jp/hololive-dreams/847835",
+        "sourceUrl": "https://img.game8.jp/13277658/7d2eca368c2d008d4965502c61608aff.webp/original",
+        "localPath": "/game/illustrations/card-04003-5-uniq-0122-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 2101,
+        "height": 1165,
+        "bytes": 191140,
+        "sha256": "367f59273fbb5847426e7aed51611947e9f2d0c0cfd6b5361172fb5390cd0a99"
+      }
+    },
+    {
+      "cardId": "card-00015-5-uniq-0120-00",
+      "talentId": "chr-00015",
+      "talentNameJa": "さくらみこ",
+      "status": "downloaded",
+      "retrievedAt": "2026-11-28",
+      "icon": {
+        "assetClass": "card-icon",
+        "cardId": "card-00015-5-uniq-0120-00",
+        "talentId": "chr-00015",
+        "sourcePage": "https://appmedia.jp/hololive-dreams/80234839",
+        "sourceUrl": "https://appmedia.jp/wp-content/uploads/2026/11/122358_icl64.webp",
+        "localPath": "/game/cards/card-00015-5-uniq-0120-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 300,
+        "height": 300,
+        "bytes": 16704,
+        "sha256": "039c1efbaf6c712d1eab540f825f9ba59b25cbba245772116d2c5a7c228ea4eb"
+      },
+      "illustration": {
+        "assetClass": "card-illustration",
+        "cardId": "card-00015-5-uniq-0120-00",
+        "talentId": "chr-00015",
+        "sourcePage": "https://game8.jp/hololive-dreams/847835",
+        "sourceUrl": "https://img.game8.jp/13277656/86d9d304d748b6b812e7a8e3ba800f95.webp/original",
+        "localPath": "/game/illustrations/card-00015-5-uniq-0120-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 2101,
+        "height": 1165,
+        "bytes": 128048,
+        "sha256": "a718701b1aef653f3469c988fadd6ff1c40c6bee000d1a275769541bab6d6d50"
+      }
+    },
+    {
+      "cardId": "card-04013-5-uniq-0123-00",
+      "talentId": "chr-04013",
+      "talentNameJa": "シオリ・ノヴェラ",
+      "status": "downloaded",
+      "retrievedAt": "2026-11-28",
+      "icon": {
+        "assetClass": "card-icon",
+        "cardId": "card-04013-5-uniq-0123-00",
+        "talentId": "chr-04013",
+        "sourcePage": "https://appmedia.jp/hololive-dreams/80234965",
+        "sourceUrl": "https://appmedia.jp/wp-content/uploads/2026/11/122359_mt9fu.webp",
+        "localPath": "/game/cards/card-04013-5-uniq-0123-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 300,
+        "height": 300,
+        "bytes": 15384,
+        "sha256": "342071f698e198982b4a2f2d415655c5df4971d3675f55f1228dae3773d966aa"
+      },
+      "illustration": {
+        "assetClass": "card-illustration",
+        "cardId": "card-04013-5-uniq-0123-00",
+        "talentId": "chr-04013",
+        "sourcePage": "https://game8.jp/hololive-dreams/847835",
+        "sourceUrl": "https://img.game8.jp/13277654/a88b62e19c7fe74ea3edc43c33beeeb9.webp/original",
+        "localPath": "/game/illustrations/card-04013-5-uniq-0123-00.webp",
+        "retrievedAt": "2026-11-28",
+        "matchMethod": "explicit-media-override",
+        "width": 2101,
+        "height": 1165,
+        "bytes": 142524,
+        "sha256": "184d90d3cd0f6373bb7587dfb5f5c45631a81e885a7aa365f8ed2d4ff44210d5"
       }
     }
   ]

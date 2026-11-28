@@ -12,13 +12,13 @@ describe("observed exact-song timing breakpoints", () => {
       })),
     );
 
-    expect(transitions).toHaveLength(35);
+    expect(transitions).toHaveLength(82);
     expect(transitions[0]).toMatchObject({
-      anchorCardId: "card-00012-5-uniq-0062-00",
+      anchorCardId: "card-00004-5-uniq-0081-00",
       kind: "placement",
-      durationGapMilliseconds: 7_000,
-      from: { chartKey: "m0032:expert", durationMilliseconds: 96_000 },
-      to: { chartKey: "m0085:expert", durationMilliseconds: 103_000 },
+      durationGapMilliseconds: 9_000,
+      from: { chartKey: "m0153:expert", durationMilliseconds: 137_000 },
+      to: { chartKey: "m0026:expert", durationMilliseconds: 146_000 },
     });
     expect(transitions.every(({ from, to }) =>
       from.orderStatus === "timed-corpus" &&

@@ -3,20 +3,20 @@
   "scopeId": "yd-exact-full-roster-v1",
   "roster": {
     "sourceRepository": "https://github.com/HolodoriDB/holodori-db-eng-diff",
-    "sourceCommit": "bd0d2f234590ed4bc325978057eef60224014465",
+    "sourceCommit": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
     "publicDataPath": "data/generated/holodori-public.json",
-    "publicDataSha256": "9cc9e472acefcfe9443cec1dea4c8c2199017571042c7fcf4a04b5e15a441b87",
+    "publicDataSha256": "9ddf6be41de7a03da4c45fa4c0ef7c88e9a13d9c3dff7ea2325e5ab85000c8db",
     "orderedCardIdsSha256": "464bc16340a7bee8c1ce0cb8e637fcffc9cadba82c2c3d2aee5f0ef506e80d9f",
-    "cardCount": 155
+    "cardCount": 159
   },
   "mechanics": {
     "path": "data/generated/holodori-mechanics.json",
-    "sha256": "68a9ced12030f6155192e1b81e3a619c78ba6fba1ab72073cb787f4fadd5efa4",
+    "sha256": "aeb48ba0d402cab1052168ed1b34b4638cf832480611246593e6f53499545012",
     "evaluatorMethodologyVersion": "yd-native-utility-1.0.0"
   },
   "songCorpus": {
     "path": "data/generated/holodori-songs.json",
-    "sha256": "b6a59fdf46e667adabf597fe3618675b2072b936a03c5c90db882e184dfe1331",
+    "sha256": "13f886d537d2f2c496fac7c558c2f87ad3ee7e467ace94534e75e0221f5957c6",
     "songCorpusVersion": "pinned-public-songs-v1"
   },
   "chartCorpus": {
@@ -258,6 +258,7 @@
       "card-00015-4-cmmn-0000-00",
       "card-00015-5-uniq-0003-00",
       "card-00015-5-uniq-0067-00",
+      "card-00015-5-uniq-0120-00",
       "card-00016-4-cmmn-0000-00",
       "card-00016-5-uniq-0014-00",
       "card-00016-5-uniq-0076-00",
@@ -288,6 +289,7 @@
       "card-00028-4-cmmn-0000-00",
       "card-00028-5-uniq-0023-00",
       "card-00028-5-uniq-0070-00",
+      "card-00028-5-uniq-0121-00",
       "card-00030-4-cmmn-0000-00",
       "card-00030-5-uniq-0024-00",
       "card-00030-5-uniq-0089-00",
@@ -346,6 +348,7 @@
       "card-04003-4-cmmn-0000-00",
       "card-04003-5-uniq-0044-00",
       "card-04003-5-uniq-0072-00",
+      "card-04003-5-uniq-0122-00",
       "card-04007-4-cmmn-0000-00",
       "card-04007-5-uniq-0047-00",
       "card-04007-5-uniq-0106-00",
@@ -357,6 +360,7 @@
       "card-04013-4-cmmn-0000-00",
       "card-04013-5-uniq-0052-00",
       "card-04013-5-uniq-0083-00",
+      "card-04013-5-uniq-0123-00",
       "card-04014-4-cmmn-0000-00",
       "card-04014-5-uniq-0053-00",
       "card-04014-5-uniq-0094-00",
@@ -415,6 +419,7 @@
       "card-00015-4-cmmn-0000-00",
       "card-00015-5-uniq-0003-00",
       "card-00015-5-uniq-0067-00",
+      "card-00015-5-uniq-0120-00",
       "card-00016-4-cmmn-0000-00",
       "card-00016-5-uniq-0014-00",
       "card-00016-5-uniq-0076-00",
@@ -445,6 +450,7 @@
       "card-00028-4-cmmn-0000-00",
       "card-00028-5-uniq-0023-00",
       "card-00028-5-uniq-0070-00",
+      "card-00028-5-uniq-0121-00",
       "card-00030-4-cmmn-0000-00",
       "card-00030-5-uniq-0024-00",
       "card-00030-5-uniq-0089-00",
@@ -503,6 +509,7 @@
       "card-04003-4-cmmn-0000-00",
       "card-04003-5-uniq-0044-00",
       "card-04003-5-uniq-0072-00",
+      "card-04003-5-uniq-0122-00",
       "card-04007-4-cmmn-0000-00",
       "card-04007-5-uniq-0047-00",
       "card-04007-5-uniq-0106-00",
@@ -514,6 +521,7 @@
       "card-04013-4-cmmn-0000-00",
       "card-04013-5-uniq-0052-00",
       "card-04013-5-uniq-0083-00",
+      "card-04013-5-uniq-0123-00",
       "card-04014-4-cmmn-0000-00",
       "card-04014-5-uniq-0053-00",
       "card-04014-5-uniq-0094-00",
@@ -579,6 +587,7 @@
       "card-00015-4-cmmn-0000-00": 0,
       "card-00015-5-uniq-0003-00": 0,
       "card-00015-5-uniq-0067-00": 0,
+      "card-00015-5-uniq-0120-00": 0,
       "card-00016-4-cmmn-0000-00": 0,
       "card-00016-5-uniq-0014-00": 0,
       "card-00016-5-uniq-0076-00": 0,
@@ -609,6 +618,7 @@
       "card-00028-4-cmmn-0000-00": 0,
       "card-00028-5-uniq-0023-00": 0,
       "card-00028-5-uniq-0070-00": 0,
+      "card-00028-5-uniq-0121-00": 0,
       "card-00030-4-cmmn-0000-00": 0,
       "card-00030-5-uniq-0024-00": 0,
       "card-00030-5-uniq-0089-00": 0,
@@ -667,6 +677,7 @@
       "card-04003-4-cmmn-0000-00": 0,
       "card-04003-5-uniq-0044-00": 0,
       "card-04003-5-uniq-0072-00": 0,
+      "card-04003-5-uniq-0122-00": 0,
       "card-04007-4-cmmn-0000-00": 0,
       "card-04007-5-uniq-0047-00": 0,
       "card-04007-5-uniq-0106-00": 0,
@@ -678,6 +689,7 @@
       "card-04013-4-cmmn-0000-00": 0,
       "card-04013-5-uniq-0052-00": 0,
       "card-04013-5-uniq-0083-00": 0,
+      "card-04013-5-uniq-0123-00": 0,
       "card-04014-4-cmmn-0000-00": 0,
       "card-04014-5-uniq-0053-00": 0,
       "card-04014-5-uniq-0094-00": 0,
@@ -738,5 +750,5 @@
     "methodologyVersion": "yd-formation-order-timed-corpus-1.0.0",
     "globallyCertified": false
   },
-  "scopeHash": "b809842a053ba63cdd74502132f83aacf1ab4daef659452ec878e1e9e0f3a88c"
+  "scopeHash": "3dff64158f54c0bc5e698325c0e7c292b0758e322108b309799b69a5be434ce2"
 }

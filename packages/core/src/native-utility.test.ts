@@ -335,6 +335,36 @@ describe("site-owned provisional native utility", () => {
     );
   });
 
+  it("bounds recipient-limited Passive activation-rate boosts without inventing a target distribution", () => {
+    const lunaId = "card-00028-5-uniq-0121-00";
+    const mikoId = "card-00015-5-uniq-0120-00";
+    const inaId = "card-04003-5-uniq-0122-00";
+    const result = evaluateNativeRelativeUtility({
+      ...input,
+      formation: {
+        leaderOutfitCardId: CARD_IDS.azki,
+        members: [lunaId, mikoId, inaId, CARD_IDS.azki, CARD_IDS.suisei].map(member),
+      },
+    });
+    const activeByCardId = new Map(result.components.active.byMember.map((entry) => [entry.cardId, entry]));
+
+    for (const cardId of [lunaId, mikoId, inaId]) {
+      expect(activeByCardId.get(cardId)?.persistentActivationRatePermil).toEqual({
+        lower: 0,
+        central: 0,
+        upper: 140,
+      });
+    }
+    expect(activeByCardId.get(CARD_IDS.azki)?.persistentActivationRatePermil).toEqual({
+      lower: 0,
+      central: 0,
+      upper: 0,
+    });
+    expect(activeByCardId.get(lunaId)?.modeledActiveNoteCoverageInterval.upper).toBeGreaterThan(
+      activeByCardId.get(lunaId)!.modeledActiveNoteCoverageInterval.central,
+    );
+  });
+
   it("does not misattribute Active-overlap uncertainty when real Specials have no activation-rate effect", () => {
     const zeroActivationCardIds = [
       "card-00001-5-uniq-0000-00",

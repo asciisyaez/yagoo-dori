@@ -40,7 +40,7 @@ const GUIDES = [
   {
     talent: "Tsunomaki Watame",
     cardTitle: "Floatie Float Time",
-    standardLeaderCardTitle: "Floatie Float Time",
+    standardLeaderCardTitle: "Woolly Smile Festival",
     guideSlug: "tsunomaki-watame-floatie-float-time-card-00026-5-uniq-0065-00-team-guide",
     cardSlug: "tsunomaki-watame-floatie-float-time-card-00026-5-uniq-0065-00",
   },
@@ -117,7 +117,7 @@ const GUIDES = [
   {
     talent: "Nekomata Okayu",
     cardTitle: "Parasol Stray Cat",
-    standardLeaderCardTitle: "Parasol Stray Cat",
+    standardLeaderCardTitle: "Secret Post-Feast",
     guideSlug: "nekomata-okayu-parasol-stray-cat-card-00016-5-uniq-0076-00-team-guide",
     cardSlug: "nekomata-okayu-parasol-stray-cat-card-00016-5-uniq-0076-00",
   },
@@ -139,7 +139,7 @@ const GUIDES = [
   {
     talent: "Fuwawa Abyssgard",
     cardTitle: "Fluffy Flowing Summer",
-    standardLeaderCardTitle: "Fluffy Flowing Summer",
+    standardLeaderCardTitle: "Fluffy Donut Feast",
     guideSlug: "fuwawa-abyssgard-fluffy-flowing-summer-card-04016-5-uniq-0079-00-team-guide",
     cardSlug: "fuwawa-abyssgard-fluffy-flowing-summer-card-04016-5-uniq-0079-00"
   },
@@ -210,7 +210,7 @@ const GUIDES = [
   {
     talent: "Yukihana Lamy",
     cardTitle: "A Cool, Healing Sip",
-    standardLeaderCardTitle: "Lonely Snow Heiress",
+    standardLeaderCardTitle: "A Cool, Healing Sip",
     guideSlug: "yukihana-lamy-a-cool-healing-sip-card-00030-5-uniq-0089-00-team-guide",
     cardSlug: "yukihana-lamy-a-cool-healing-sip-card-00030-5-uniq-0089-00",
   },
@@ -238,7 +238,7 @@ const GUIDES = [
   {
     "talent": "Shishiro Botan",
     "cardTitle": "Slurping Frenzy",
-    "standardLeaderCardTitle": "Slurping Frenzy",
+    "standardLeaderCardTitle": "Lion’s Deadeye",
     "guideSlug": "shishiro-botan-slurping-frenzy-card-00032-5-uniq-0093-00-team-guide",
     "cardSlug": "shishiro-botan-slurping-frenzy-card-00032-5-uniq-0093-00"
   },
@@ -266,9 +266,13 @@ const GUIDES = [
   {"talent": "Momosuzu Nene", "cardTitle": "Vibrant Shower of Fallen Gold", "standardLeaderCardTitle": "Vibrant Shower of Fallen Gold", "guideSlug": "momosuzu-nene-vibrant-shower-of-fallen-gold-card-00031-5-uniq-0105-00-team-guide", "cardSlug": "momosuzu-nene-vibrant-shower-of-fallen-gold-card-00031-5-uniq-0105-00"},
   {"talent": "Pavolia Reine", "cardTitle": "The Breeze of Ginkgo Trees", "standardLeaderCardTitle": "The Breeze of Ginkgo Trees", "guideSlug": "pavolia-reine-the-breeze-of-ginkgo-trees-card-03006-5-uniq-0107-00-team-guide", "cardSlug": "pavolia-reine-the-breeze-of-ginkgo-trees-card-03006-5-uniq-0107-00"},
   {"talent": "IRyS", "cardTitle": "Sowing Hope", "standardLeaderCardTitle": "Nephilim Sonority", "guideSlug": "irys-sowing-hope-card-04007-5-uniq-0106-00-team-guide", "cardSlug": "irys-sowing-hope-card-04007-5-uniq-0106-00"},
-  {"talent": "Ayunda Risu", "cardTitle": "Drowsy Morning Routine", "standardLeaderCardTitle": "Drowsy Morning Routine", "guideSlug": "ayunda-risu-drowsy-morning-routine-card-03001-5-uniq-0114-00-team-guide", "cardSlug": "ayunda-risu-drowsy-morning-routine-card-03001-5-uniq-0114-00"},
+  {"talent": "Ayunda Risu", "cardTitle": "Drowsy Morning Routine", "standardLeaderCardTitle": "Sylvan Mischief", "guideSlug": "ayunda-risu-drowsy-morning-routine-card-03001-5-uniq-0114-00-team-guide", "cardSlug": "ayunda-risu-drowsy-morning-routine-card-03001-5-uniq-0114-00"},
   {"talent": "Moona Hoshinova", "cardTitle": "Starlight Soak", "standardLeaderCardTitle": "Starlight Soak", "guideSlug": "moona-hoshinova-starlight-soak-card-03002-5-uniq-0113-00-team-guide", "cardSlug": "moona-hoshinova-starlight-soak-card-03002-5-uniq-0113-00"},
   {"talent": "Airani Iofifteen", "cardTitle": "Radiant Solstice Smile", "standardLeaderCardTitle": "Radiant Solstice Smile", "guideSlug": "airani-iofifteen-radiant-solstice-smile-card-03003-5-uniq-0115-00-team-guide", "cardSlug": "airani-iofifteen-radiant-solstice-smile-card-03003-5-uniq-0115-00"},
+  {"talent": "Sakura Miko", "cardTitle": "Behold, the Elite Santa!", "standardLeaderCardTitle": "Radiant Beach Shot", "guideSlug": "sakura-miko-behold-the-elite-santa-card-00015-5-uniq-0120-00-team-guide", "cardSlug": "sakura-miko-behold-the-elite-santa-card-00015-5-uniq-0120-00"},
+  {"talent": "Himemori Luna", "cardTitle": "Resplendent Princess Symphony", "standardLeaderCardTitle": "Resplendent Princess Symphony", "guideSlug": "himemori-luna-resplendent-princess-symphony-card-00028-5-uniq-0121-00-team-guide", "cardSlug": "himemori-luna-resplendent-princess-symphony-card-00028-5-uniq-0121-00"},
+  {"talent": "Ninomae Ina'nis", "cardTitle": "Sweet Snow INAvitation", "standardLeaderCardTitle": "Sweet Snow INAvitation", "guideSlug": "ninomae-ina-nis-sweet-snow-inavitation-card-04003-5-uniq-0122-00-team-guide", "cardSlug": "ninomae-ina-nis-sweet-snow-inavitation-card-04003-5-uniq-0122-00"},
+  {"talent": "Shiori Novella", "cardTitle": "Lured by Candlelight", "standardLeaderCardTitle": "Lured by Candlelight", "guideSlug": "shiori-novella-lured-by-candlelight-card-04013-5-uniq-0123-00-team-guide", "cardSlug": "shiori-novella-lured-by-candlelight-card-04013-5-uniq-0123-00"},
 ] as const;
 
 const AZKI_GUIDE = GUIDES[0];
@@ -595,7 +599,7 @@ test("generated guide renders three legal formations and decision details", asyn
     page.getByRole("heading", { name: "Use one build unless the chart changes the answer" }),
   ).toBeVisible();
   await expect(page.getByRole("heading", { name: "Most studied charts" })).toBeVisible();
-  await expect(page.locator("#rating-song-comparisons article")).toHaveCount(1);
+  await expect(page.locator("#rating-song-comparisons article")).toHaveCount(7);
   await expect(page.getByText("Standard build", { exact: true })).toBeVisible();
 
   await expect(page.getByText(DISCLAIMER, { exact: true })).toHaveCount(1);
@@ -607,14 +611,14 @@ test("generated guide renders three legal formations and decision details", asyn
 });
 
 test("meaningful exact song-order changes are shown without publishing timing ties", async ({ page }) => {
-  await page.goto(`/guides/${SUBARU_GUIDE.guideSlug}`, { waitUntil: "domcontentloaded" });
+  await page.goto(`/guides/${AZKI_GUIDE.guideSlug}`, { waitUntil: "domcontentloaded" });
 
   await expect(page.locator("#rating-song-comparisons article")).toHaveCount(7);
   await expect(page.getByText("Order change", { exact: true })).toHaveCount(6);
   const breakpointPanel = page.getByLabel("Observed chart timing breakpoints");
   await expect(breakpointPanel).toContainText("Observed chart-timing breakpoints");
   await expect(breakpointPanel).toContainText(
-    "1:36 Pleiades! → 1:43 Do my best!",
+    "1:45 Setsunatick Code → 1:49 Inochi(2024 ver.)",
   );
   await expect(breakpointPanel).toContainText("not universal time thresholds");
 });

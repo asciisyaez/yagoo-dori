@@ -4,31 +4,31 @@
   "methodologyVersion": "yd-holomem-board-1.0.0",
   "mechanics": {
     "path": "data/generated/holodori-mechanics.json",
-    "sha256": "68a9ced12030f6155192e1b81e3a619c78ba6fba1ab72073cb787f4fadd5efa4"
+    "sha256": "aeb48ba0d402cab1052168ed1b34b4638cf832480611246593e6f53499545012"
   },
   "adjacency": {
     "ruleId": "board-derived-adjacency",
     "derivation": "orthogonal-unit-neighbors-on-position-grid",
     "startGroupId": "S-001",
-    "nodeGroupCount": 154,
-    "edgeCount": 173,
-    "edgeSetSha256": "7adf3e07ee5d8e034af4455b2b7a501cb4b46b31a8c5b55093d1b0032f90c1aa",
+    "nodeGroupCount": 156,
+    "edgeCount": 177,
+    "edgeSetSha256": "6bde0e20a0be0193b14dded3c1dbd601b51417aa4bd24bfb3abda60b1418d01b",
     "treeModels": [
       {
         "id": "tree-model-001",
-        "cellsSha256": "2b1d6df08ce8723fbe565208bda81bf7db5c49d99933ef96f7e107f4e6043763"
+        "cellsSha256": "23bf70728c88aa4bd072ba4975d271a6d3dced73a0dd7760127f5609085e69af"
       },
       {
         "id": "tree-model-002",
-        "cellsSha256": "ab5ed5cb70aa140fb0773c778fae6bef87f7356c915b44248b2dab6e6d8065fd"
+        "cellsSha256": "b484ca9f67309a0d0a696ff1b13543591868c1a7daa77a1b7e3260f516cb737a"
       },
       {
         "id": "tree-model-003",
-        "cellsSha256": "f74ea24932660922bda92c54f093c9194b3fe323bf0028a8297a424ad7bd3527"
+        "cellsSha256": "ffd205b3e451238e3810ab0ed6e2fd12038a52a4710cab59e39f5c12514fee4b"
       },
       {
         "id": "tree-model-004",
-        "cellsSha256": "388521506f9d4fbda074238915dc36be4caeb1b3919857a22b1da9d8fc6088b1"
+        "cellsSha256": "5ed1e83553405dc44fd5e17b2a76b4461ab325fbad65b9a3b54a9bc6f14303fb"
       }
     ],
     "identicalAcrossTreeModels": true,
@@ -37,8 +37,8 @@
   },
   "budget": {
     "maxRankIncome": 361,
-    "wholeBoardCostPerMember": 453,
-    "inScopeCost": 301
+    "wholeBoardCostPerMember": 462,
+    "inScopeCost": 307
   },
   "assumptions": [
     {
@@ -91,5 +91,5 @@
     "Unit-Connect independence is user-confirmed, not source-documented; only cross-board exclusivity is corroborated.",
     "Other modeling assumptions are explicitly labeled."
   ],
-  "modelHash": "93ff3de3bd567e5e6656822a78b7219f32ab62daf8897a3e44863f0bb6fd37f3"
+  "modelHash": "19990444d184c8d3a38b1ebb5b8a61c545f6440699f1de3c1c08e107718652e9"
 }

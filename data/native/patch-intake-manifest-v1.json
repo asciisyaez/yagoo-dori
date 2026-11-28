@@ -3,9 +3,9 @@
   "id": "patch-intake-manifest-v1",
   "methodologyVersion": "yd-patch-intake-v1",
   "retrievedAt": {
-    "public": "2026-11-14",
-    "mechanics": "2026-11-14",
-    "songs": "2026-11-14",
+    "public": "2026-11-28",
+    "mechanics": "2026-11-28",
+    "songs": "2026-11-28",
     "timelines": "2026-08-02"
   },
   "timelineStage": {
@@ -127,13 +127,13 @@
       "changedRowCount": 0,
       "countsBefore": {
         "rows": {
-          "assets": 155
+          "assets": 159
         },
         "declared": {}
       },
       "countsAfter": {
         "rows": {
-          "assets": 155
+          "assets": 159
         },
         "declared": {}
       }
@@ -146,13 +146,13 @@
       "changedRowCount": 0,
       "countsBefore": {
         "rows": {
-          "previews": 155
+          "previews": 159
         },
         "declared": {}
       },
       "countsAfter": {
         "rows": {
-          "previews": 155
+          "previews": 159
         },
         "declared": {}
       }
@@ -204,31 +204,31 @@
       "changedRowCount": 0,
       "countsBefore": {
         "rows": {
-          "charts": 131,
-          "unavailableCharts": 25
+          "charts": 150,
+          "unavailableCharts": 26
         },
         "declared": {
           "counts": {
-            "charts": 131,
-            "events": 128922,
-            "specialMarkers": 655,
-            "feverMarkers": 524,
-            "unavailableCharts": 25
+            "charts": 150,
+            "events": 146821,
+            "specialMarkers": 750,
+            "feverMarkers": 600,
+            "unavailableCharts": 26
           }
         }
       },
       "countsAfter": {
         "rows": {
-          "charts": 131,
-          "unavailableCharts": 25
+          "charts": 150,
+          "unavailableCharts": 26
         },
         "declared": {
           "counts": {
-            "charts": 131,
-            "events": 128922,
-            "specialMarkers": 655,
-            "feverMarkers": 524,
-            "unavailableCharts": 25
+            "charts": 150,
+            "events": 146821,
+            "specialMarkers": 750,
+            "feverMarkers": 600,
+            "unavailableCharts": 26
           }
         }
       }
@@ -242,13 +242,13 @@
       "countsBefore": {
         "rows": {
           "evidenceSources": 50,
-          "runtimeRules": 25,
-          "cards": 155
+          "runtimeRules": 26,
+          "cards": 159
         },
         "declared": {
           "coverage": {
-            "cards": 155,
-            "mappedCards": 155,
+            "cards": 159,
+            "mappedCards": 159,
             "unresolvedReferences": []
           }
         }
@@ -256,13 +256,13 @@
       "countsAfter": {
         "rows": {
           "evidenceSources": 50,
-          "runtimeRules": 25,
-          "cards": 155
+          "runtimeRules": 26,
+          "cards": 159
         },
         "declared": {
           "coverage": {
-            "cards": 155,
-            "mappedCards": 155,
+            "cards": 159,
+            "mappedCards": 159,
             "unresolvedReferences": []
           }
         }
@@ -277,30 +277,30 @@
       "countsBefore": {
         "rows": {
           "notes": 3,
-          "cards": 155
+          "cards": 159
         },
         "declared": {
           "counts": {
             "talents": 54,
             "fourStar": 54,
-            "fiveStar": 101,
-            "total": 155,
-            "art": 155
+            "fiveStar": 105,
+            "total": 159,
+            "art": 159
           }
         }
       },
       "countsAfter": {
         "rows": {
           "notes": 3,
-          "cards": 155
+          "cards": 159
         },
         "declared": {
           "counts": {
             "talents": 54,
             "fourStar": 54,
-            "fiveStar": 101,
-            "total": 155,
-            "art": 155
+            "fiveStar": 105,
+            "total": 159,
+            "art": 159
           }
         }
       }
@@ -385,13 +385,13 @@
       "changedRowCount": 0,
       "countsBefore": {
         "rows": {
-          "guides": 41
+          "guides": 49
         },
         "declared": {}
       },
       "countsAfter": {
         "rows": {
-          "guides": 41
+          "guides": 49
         },
         "declared": {}
       }
@@ -404,13 +404,13 @@
       "changedRowCount": 0,
       "countsBefore": {
         "rows": {
-          "entries": 540
+          "entries": 733
         },
         "declared": {}
       },
       "countsAfter": {
         "rows": {
-          "entries": 540
+          "entries": 733
         },
         "declared": {}
       }
@@ -633,6 +633,12 @@
       "firstSeenAt": "2026-08-08"
     },
     {
+      "id": "card-00015-5-uniq-0120-00",
+      "talent": "Sakura Miko",
+      "rarity": 5,
+      "firstSeenAt": "2026-11-28"
+    },
+    {
       "id": "card-00016-4-cmmn-0000-00",
       "talent": "Nekomata Okayu",
       "rarity": 4,
@@ -811,6 +817,12 @@
       "talent": "Himemori Luna",
       "rarity": 5,
       "firstSeenAt": "2026-08-17"
+    },
+    {
+      "id": "card-00028-5-uniq-0121-00",
+      "talent": "Himemori Luna",
+      "rarity": 5,
+      "firstSeenAt": "2026-11-28"
     },
     {
       "id": "card-00030-4-cmmn-0000-00",
@@ -1161,6 +1173,12 @@
       "firstSeenAt": "2026-08-17"
     },
     {
+      "id": "card-04003-5-uniq-0122-00",
+      "talent": "Ninomae Ina'nis",
+      "rarity": 5,
+      "firstSeenAt": "2026-11-28"
+    },
+    {
       "id": "card-04007-4-cmmn-0000-00",
       "talent": "IRyS",
       "rarity": 4,
@@ -1225,6 +1243,12 @@
       "talent": "Shiori Novella",
       "rarity": 5,
       "firstSeenAt": "2026-09-19"
+    },
+    {
+      "id": "card-04013-5-uniq-0123-00",
+      "talent": "Shiori Novella",
+      "rarity": 5,
+      "firstSeenAt": "2026-11-28"
     },
     {
       "id": "card-04014-4-cmmn-0000-00",
@@ -1382,10 +1406,10 @@
     ]
   },
   "testCountPinFiles": [],
-  "deterministicDigest": "82902894fd5c4b070d3afa7361c9b50521f6bc87840f42dd6b780cc65194cfb9",
+  "deterministicDigest": "158066d390c84f2705f25712c0b85d6982bb0cac00003894f99ad3579a18e361",
   "runtimeMetadata": {
-    "generatedAt": "2026-11-14T08:03:13.042Z",
-    "elapsedMilliseconds": 35510,
+    "generatedAt": "2026-11-28T14:00:05.664Z",
+    "elapsedMilliseconds": 38629,
     "changedDatasetCount": 0,
     "timelineStageError": "Error: Failed to read chart API revision: 403\r"
   }

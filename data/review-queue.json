@@ -36,14 +36,28 @@
   },
   {
     "id": "whistling-wind-walk-end-window-2026-11-14",
-    "status": "recorded-source-disagreement",
+    "status": "resolved",
     "scope": "Whistling Wind Walk event end time",
     "sourceRefs": [
       "source-official-whistling-wind-walk",
       "source-official-whistling-wind-song-schedule",
-      "source-seesaawiki-whistling-wind-end"
+      "source-seesaawiki-whistling-wind-end",
+      "source-gamer-bright-autumn-schedule",
+      "source-game8-whistling-wind-schedule"
     ],
-    "reason": "The official English event and chapter announcements reviewed here do not state an end time. A fan-maintained schedule lists November 24 at 19:59 JST. The public banner keeps eventEndsAt null until an official notice corroborates that close time.",
-    "nextAction": "Check the official in-game Notice or publisher announcement before adding an event end time."
+    "reason": "The initial official English posts omitted the event close, while a fan-maintained schedule listed November 24 at 19:59 JST. The later publisher schedule reproduced by Gamer and independently corroborated by Game8 confirms that same close time; the historical banner data was updated accordingly.",
+    "nextAction": "Closed; use the current event record for the new live banner."
+  },
+  {
+    "id": "joyful-twinkle-night-end-window-2026-11-26",
+    "status": "recorded-source-disagreement",
+    "scope": "Joyful Twinkle Night Point Rally event end time",
+    "sourceRefs": [
+      "source-official-joyful-twinkle-live",
+      "source-gamewith-christmas-release",
+      "source-hololivedream-event-calendar"
+    ],
+    "reason": "The official live notice and publisher release reproduced by GameWith state December 4 at 19:59 JST; the community event calendar lists December 10 at 20:00 JST. Public banner data uses the official/publisher date and records the conflicting community value for review.",
+    "nextAction": "Check for an official in-game Notice if the publisher changes the event window."
   }
 ]

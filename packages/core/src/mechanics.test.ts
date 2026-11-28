@@ -26,8 +26,8 @@ describe("evidence-linked mechanics catalog", () => {
     expect(mechanicsData.sourceSnapshot.masterVersion).toBe(
       publicData.sourceSnapshots.english.masterVersion,
     );
-    expect(mechanicsData.cards).toHaveLength(155);
-    expect(new Set(mechanicsData.cards.map((card) => card.cardId)).size).toBe(155);
+    expect(mechanicsData.cards).toHaveLength(159);
+    expect(new Set(mechanicsData.cards.map((card) => card.cardId)).size).toBe(159);
     expect(new Set(mechanicsData.cards.map((card) => card.cardId))).toEqual(
       new Set(publicData.cards.map((card) => card.id)),
     );
@@ -35,8 +35,8 @@ describe("evidence-linked mechanics catalog", () => {
       expect(mechanicsCardById.get(card.id)?.talentId).toBe(card.talentId);
     }
     expect(mechanicsData.coverage).toMatchObject({
-      cards: 155,
-      mappedCards: 155,
+      cards: 159,
+      mappedCards: 159,
       unresolvedReferences: [],
     });
   });
@@ -58,19 +58,19 @@ describe("evidence-linked mechanics catalog", () => {
   });
 
   it("normalizes every current effect, target, trigger, progression, Connect, and Board catalog", () => {
-    expect(mechanicsData.catalogs.activeEffects).toHaveLength(55);
-    expect(mechanicsData.catalogs.passiveEffects).toHaveLength(202);
+    expect(mechanicsData.catalogs.activeEffects).toHaveLength(58);
+    expect(mechanicsData.catalogs.passiveEffects).toHaveLength(216);
     expect(mechanicsData.catalogs.targets).toHaveLength(83);
     expect(mechanicsData.catalogs.triggers).toHaveLength(215);
     expect(mechanicsData.catalogs.potentialEffects).toHaveLength(15);
-    expect(mechanicsData.catalogs.connectEffects).toHaveLength(40);
-    expect(mechanicsData.catalogs.connectExtents).toHaveLength(17);
-    expect(mechanicsData.catalogs.boardEffects).toHaveLength(122);
+    expect(mechanicsData.catalogs.connectEffects).toHaveLength(46);
+    expect(mechanicsData.catalogs.connectExtents).toHaveLength(20);
+    expect(mechanicsData.catalogs.boardEffects).toHaveLength(124);
     expect(mechanicsData.catalogs.boardPassiveTriggers).toHaveLength(81);
     expect(mechanicsData.catalogs.boardTargets).toHaveLength(79);
     expect(mechanicsData.catalogs.boardValueLimits).toHaveLength(2);
-    expect(mechanicsData.catalogs.boardNodes).toHaveLength(325);
-    expect(mechanicsData.catalogs.boardNodePositions).toHaveLength(616);
+    expect(mechanicsData.catalogs.boardNodes).toHaveLength(327);
+    expect(mechanicsData.catalogs.boardNodePositions).toHaveLength(624);
     expect(mechanicsData.catalogs.boardPointPools).toHaveLength(54);
     expect(mechanicsData.catalogs.talentBoardProfiles).toHaveLength(54);
     expect(mechanicsData.catalogs.holomemRankPoints).toHaveLength(50);
@@ -92,6 +92,7 @@ describe("evidence-linked mechanics catalog", () => {
         "sense-up",
         "all-parameters-up",
         "active-skill-effect-up",
+        "activation-rate-up",
       ]),
     );
   });
@@ -117,7 +118,7 @@ describe("evidence-linked mechanics catalog", () => {
         histogram[node.pointCost] = (histogram[node.pointCost] ?? 0) + 1;
         return histogram;
       }, {}),
-    ).toEqual({ 0: 1, 1: 25, 2: 98, 3: 105, 4: 12, 5: 80, 6: 4 });
+    ).toEqual({ 0: 1, 1: 25, 2: 98, 3: 106, 4: 12, 5: 80, 6: 5 });
     expect(mechanicsData.catalogs.holomemRankPoints.reduce((sum, row) => sum + row.points, 0)).toBe(361);
     expect(mechanicsData.methodologyVersion).toBe("yd-mechanics-catalog-1.2.0");
   });
@@ -270,7 +271,7 @@ describe("evidence-linked mechanics catalog", () => {
         ),
       })),
     );
-    expect(leaderCoeffects).toHaveLength(23);
+    expect(leaderCoeffects).toHaveLength(26);
     expect(
       leaderCoeffects.every(
         ({ additional, primary }) =>

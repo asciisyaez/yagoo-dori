@@ -20,8 +20,8 @@ assertRelativeUtilityModelValidationCurrent();
 function assertBoardCatalogs(catalogs: MechanicsData["catalogs"], publicTalentIds: Set<string>) {
   const nodeGroupIds = [...new Set(catalogs.boardNodes.map((node) => node.groupId))].sort();
   const positionModels = [...new Set(catalogs.boardNodePositions.map((position) => position.treeModelId))].sort();
-  if (nodeGroupIds.length !== 154 || positionModels.length !== 4) {
-    throw new Error("Board catalog must contain 154 node groups and four tree models.");
+  if (nodeGroupIds.length !== 156 || positionModels.length !== 4) {
+    throw new Error("Board catalog must contain 156 node groups and four tree models.");
   }
 
   const positionsByModel = new Map<string, Map<string, { x: number; y: number }>>();
@@ -36,8 +36,8 @@ function assertBoardCatalogs(catalogs: MechanicsData["catalogs"], publicTalentId
 
   const edgeSets = positionModels.map((modelId) => {
     const positions = positionsByModel.get(modelId);
-    if (!positions || positions.size !== 154) {
-      throw new Error(`${modelId} must contain exactly 154 Board positions.`);
+    if (!positions || positions.size !== 156) {
+      throw new Error(`${modelId} must contain exactly 156 Board positions.`);
     }
     const cells = new Set([...positions.values()].map((cell) => `${cell.x},${cell.y}`));
     if (cells.size !== positions.size) {
@@ -64,8 +64,8 @@ function assertBoardCatalogs(catalogs: MechanicsData["catalogs"], publicTalentId
   });
 
   const canonicalEdges = edgeSets[0]!;
-  if (canonicalEdges.size !== 173 || edgeSets.some((edges) => edges.size !== canonicalEdges.size)) {
-    throw new Error("Board adjacency must contain 173 edges in every tree model.");
+  if (canonicalEdges.size !== 177 || edgeSets.some((edges) => edges.size !== canonicalEdges.size)) {
+    throw new Error("Board adjacency must contain 177 edges in every tree model.");
   }
   for (const edges of edgeSets.slice(1)) {
     if ([...canonicalEdges].some((edge) => !edges.has(edge))) {
@@ -88,8 +88,8 @@ function assertBoardCatalogs(catalogs: MechanicsData["catalogs"], publicTalentId
       }
     }
   }
-  if (reached.size !== 154) {
-    throw new Error(`Board adjacency is not connected from S-001 (${reached.size}/154).`);
+  if (reached.size !== 156) {
+    throw new Error(`Board adjacency is not connected from S-001 (${reached.size}/156).`);
   }
 
   const poolTalentIds = catalogs.boardPointPools.map((pool) => pool.talentId);
@@ -138,16 +138,16 @@ function assertBoardCatalogs(catalogs: MechanicsData["catalogs"], publicTalentId
       wholeBoardCost += node.pointCost;
       if (["leader", "card", "connection"].includes(node.kind)) inScopeCost += node.pointCost;
     }
-    if (wholeBoardCost !== 453 || inScopeCost !== 301) {
+    if (wholeBoardCost !== 462 || inScopeCost !== 307) {
       throw new Error(
-        `Board cost drift for ${talentId}: expected 453/301, got ${wholeBoardCost}/${inScopeCost}.`,
+        `Board cost drift for ${talentId}: expected 462/307, got ${wholeBoardCost}/${inScopeCost}.`,
       );
     }
   }
 
   console.log(
-    `Board validation: ${poolTalentIds.length} pools, ${positionModels.length}x154 positions, ` +
-      `${canonicalEdges.size} invariant connected edges, uniform costs 453 whole/301 leader+card+connection.`,
+    `Board validation: ${poolTalentIds.length} pools, ${positionModels.length}x156 positions, ` +
+      `${canonicalEdges.size} invariant connected edges, uniform costs 462 whole/307 leader+card+connection.`,
   );
 }
 

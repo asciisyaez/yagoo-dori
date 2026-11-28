@@ -18,12 +18,12 @@ import { evaluateNativeRelativeUtility } from "./native-utility";
 import { publicCardById, publicCards, publicData } from "./public-data";
 import { songContextData } from "./song-contexts";
 
-const PINNED_GUIDE_ROSTER_COMMIT = "bd0d2f234590ed4bc325978057eef60224014465";
+const PINNED_GUIDE_ROSTER_COMMIT = "76f8000e75ca813e377ba32a50fa9b4644d6ebbd";
 
 const EXPECTED_GUIDE_IDENTITIES = [
   {"anchorCardId": "card-00007-5-uniq-0096-00", "talentId": "chr-00007", "talentName": "Natsuiro Matsuri", "cardTitle": "Wolf's Sugary Trick", "leaders": {"premium": "card-00007-5-uniq-0096-00", "standard": "card-00007-5-uniq-0096-00", "accessible-4-star": "card-00007-4-cmmn-0000-00"}},
   {"anchorCardId": "card-03007-5-uniq-0100-00", "talentId": "chr-03007", "talentName": "Vestia Zeta", "cardTitle": "Heartbeat Clinic", "leaders": {"premium": "card-03007-5-uniq-0100-00", "standard": "card-03007-5-uniq-0100-00", "accessible-4-star": "card-03007-4-cmmn-0000-00"}},
-  {"anchorCardId": "card-04015-5-uniq-0099-00", "talentId": "chr-04015", "talentName": "Nerissa Ravencroft", "cardTitle": "Bewitching Elixir", "leaders": {"premium": "card-04015-5-uniq-0099-00", "standard": "card-04015-5-uniq-0054-00", "accessible-4-star": "card-04015-4-cmmn-0000-00"}},
+  {"anchorCardId": "card-04015-5-uniq-0099-00", "talentId": "chr-04015", "talentName": "Nerissa Ravencroft", "cardTitle": "Bewitching Elixir", "leaders": {"premium": "card-04015-5-uniq-0054-00", "standard": "card-04015-5-uniq-0054-00", "accessible-4-star": "card-04015-4-cmmn-0000-00"}},
   {"anchorCardId": "card-06004-5-uniq-0098-00", "talentId": "chr-06004", "talentName": "Juufuutei Raden", "cardTitle": "Noble Elegance", "leaders": {"premium": "card-06004-5-uniq-0098-00", "standard": "card-06004-5-uniq-0098-00", "accessible-4-star": "card-06004-4-cmmn-0000-00"}},
   {"anchorCardId": "card-06005-5-uniq-0097-00", "talentId": "chr-06005", "talentName": "Todoroki Hajime", "cardTitle": "Jiangshi Midnight Waltz", "leaders": {"premium": "card-06005-5-uniq-0097-00", "standard": "card-06005-5-uniq-0097-00", "accessible-4-star": "card-06005-4-cmmn-0000-00"}},
 
@@ -45,7 +45,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     "cardTitle": "Slurping Frenzy",
     "leaders": {
       "premium": "card-00032-5-uniq-0093-00",
-      "standard": "card-00032-5-uniq-0093-00",
+      "standard": "card-00032-5-uniq-0026-00",
       "accessible-4-star": "card-00032-4-cmmn-0000-00"
     }
   },
@@ -55,7 +55,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     "talentName": "Kaela Kovalskia",
     "cardTitle": "Shady Shiny Memory",
     "leaders": {
-      "premium": "card-03008-5-uniq-0095-00",
+      "premium": "card-03008-5-uniq-0040-00",
       "standard": "card-03008-5-uniq-0095-00",
       "accessible-4-star": "card-03008-4-cmmn-0000-00"
     }
@@ -133,7 +133,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     cardTitle: "Fluffy Flowing Summer",
     leaders: {
       premium: "card-04016-5-uniq-0079-00",
-      standard: "card-04016-5-uniq-0079-00",
+      standard: "card-04016-5-uniq-0055-00",
       "accessible-4-star": "card-04016-4-cmmn-0000-00"
     }
   },
@@ -177,7 +177,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     cardTitle: "Parasol Stray Cat",
     leaders: {
       premium: "card-00016-5-uniq-0014-00",
-      standard: "card-00016-5-uniq-0076-00",
+      standard: "card-00016-5-uniq-0014-00",
       "accessible-4-star": "card-00016-4-cmmn-0000-00",
     },
   },
@@ -276,7 +276,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     cardTitle: "Floatie Float Time",
     leaders: {
       premium: "card-00026-5-uniq-0065-00",
-      standard: "card-00026-5-uniq-0065-00",
+      standard: "card-00026-5-uniq-0021-00",
       "accessible-4-star": "card-00026-4-cmmn-0000-00",
     },
   },
@@ -364,7 +364,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     cardTitle: "A Cool, Healing Sip",
     leaders: {
       premium: "card-00030-5-uniq-0089-00",
-      standard: "card-00030-5-uniq-0024-00",
+      standard: "card-00030-5-uniq-0089-00",
       "accessible-4-star": "card-00030-4-cmmn-0000-00",
     },
   },
@@ -473,7 +473,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     talentName: "Pavolia Reine",
     cardTitle: "The Breeze of Ginkgo Trees",
     leaders: {
-      premium: "card-03006-5-uniq-0107-00",
+      premium: "card-03006-5-uniq-0038-00",
       standard: "card-03006-5-uniq-0107-00",
       "accessible-4-star": "card-03006-4-cmmn-0000-00",
     },
@@ -485,7 +485,7 @@ const EXPECTED_GUIDE_IDENTITIES = [
     cardTitle: "Drowsy Morning Routine",
     leaders: {
       premium: "card-03001-5-uniq-0114-00",
-      standard: "card-03001-5-uniq-0114-00",
+      standard: "card-03001-5-uniq-0033-00",
       "accessible-4-star": "card-03001-4-cmmn-0000-00",
     },
   },
@@ -509,6 +509,50 @@ const EXPECTED_GUIDE_IDENTITIES = [
       premium: "card-03003-5-uniq-0115-00",
       standard: "card-03003-5-uniq-0115-00",
       "accessible-4-star": "card-03003-4-cmmn-0000-00",
+    },
+  },
+  {
+    anchorCardId: "card-00015-5-uniq-0120-00",
+    talentId: "chr-00015",
+    talentName: "Sakura Miko",
+    cardTitle: "Behold, the Elite Santa!",
+    leaders: {
+      premium: "card-00015-5-uniq-0067-00",
+      standard: "card-00015-5-uniq-0067-00",
+      "accessible-4-star": "card-00015-4-cmmn-0000-00",
+    },
+  },
+  {
+    anchorCardId: "card-00028-5-uniq-0121-00",
+    talentId: "chr-00028",
+    talentName: "Himemori Luna",
+    cardTitle: "Resplendent Princess Symphony",
+    leaders: {
+      premium: "card-00028-5-uniq-0121-00",
+      standard: "card-00028-5-uniq-0121-00",
+      "accessible-4-star": "card-00028-4-cmmn-0000-00",
+    },
+  },
+  {
+    anchorCardId: "card-04003-5-uniq-0122-00",
+    talentId: "chr-04003",
+    talentName: "Ninomae Ina'nis",
+    cardTitle: "Sweet Snow INAvitation",
+    leaders: {
+      premium: "card-04003-5-uniq-0122-00",
+      standard: "card-04003-5-uniq-0122-00",
+      "accessible-4-star": "card-04003-4-cmmn-0000-00",
+    },
+  },
+  {
+    anchorCardId: "card-04013-5-uniq-0123-00",
+    talentId: "chr-04013",
+    talentName: "Shiori Novella",
+    cardTitle: "Lured by Candlelight",
+    leaders: {
+      premium: "card-04013-5-uniq-0123-00",
+      standard: "card-04013-5-uniq-0123-00",
+      "accessible-4-star": "card-04013-4-cmmn-0000-00",
     },
   },
 ] as const;
@@ -958,16 +1002,13 @@ const EXPECTED_LEADER_IDENTITIES = {
   "card-03007-5-uniq-0100-00": {"cardTitle": "Heartbeat Clinic", "costumeId": "cos-03007-uniq-0100-00", "costumeName": "Sassy Nurse", "leaderSkillId": "live_leader_skill-card-03007-5-uniq-0100-00"},
   "card-04015-4-cmmn-0000-00": {"cardTitle": "Dusk Nightingale", "costumeId": "cos-04015-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-04015-4-cmmn-0000-00"},
   "card-04015-5-uniq-0054-00": {"cardTitle": "Echoes of Nocturne", "costumeId": "cos-04015-uniq-0054-00", "costumeName": "Graceful Onyx Raven", "leaderSkillId": "live_leader_skill-card-04015-5-uniq-0054-00"},
-  "card-04015-5-uniq-0099-00": {"cardTitle": "Bewitching Elixir", "costumeId": "cos-04015-uniq-0099-00", "costumeName": "Alluring Witch", "leaderSkillId": "live_leader_skill-card-04015-5-uniq-0099-00"},
   "card-06004-4-cmmn-0000-00": {"cardTitle": "Cultural Performer", "costumeId": "cos-06004-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-06004-4-cmmn-0000-00"},
   "card-06004-5-uniq-0098-00": {"cardTitle": "Noble Elegance", "costumeId": "cos-06004-uniq-0098-00", "costumeName": "Gothic Vampire", "leaderSkillId": "live_leader_skill-card-06004-5-uniq-0098-00"},
   "card-06005-4-cmmn-0000-00": {"cardTitle": "She's the Boss", "costumeId": "cos-06005-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-06005-4-cmmn-0000-00"},
   "card-06005-5-uniq-0097-00": {"cardTitle": "Jiangshi Midnight Waltz", "costumeId": "cos-06005-uniq-0097-00", "costumeName": "Supreme Jiangshi", "leaderSkillId": "live_leader_skill-card-06005-5-uniq-0097-00"},
   "card-00002-4-cmmn-0000-00": {"cardTitle": "Dreamy Wink Concert", "costumeId": "cos-00002-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-00002-4-cmmn-0000-00"},
   "card-00002-5-uniq-0104-00": {"cardTitle": "Autumn Date with High-Spec Me", "costumeId": "cos-00002-uniq-0104-00", "costumeName": "Cloud-Padded Tartan", "leaderSkillId": "live_leader_skill-card-00002-5-uniq-0104-00"},
-  "card-00016-5-uniq-0076-00": {"cardTitle": "Parasol Stray Cat", "costumeId": "cos-00016-uniq-0076-00", "costumeName": "Salty Breeze Runway", "leaderSkillId": "live_leader_skill-card-00016-5-uniq-0076-00"},
   "card-00019-5-uniq-0108-00": {"cardTitle": "Whimsical Steps, Dressed to Shine", "costumeId": "cos-00019-uniq-0108-00", "costumeName": "Obsidian Lace", "leaderSkillId": "live_leader_skill-card-00019-5-uniq-0108-00"},
-  "card-00030-5-uniq-0024-00": {"cardTitle": "Lonely Snow Heiress", "costumeId": "cos-00030-uniq-0024-00", "costumeName": "Crystal Winter Flowers", "leaderSkillId": "live_leader_skill-card-00030-5-uniq-0024-00"},
   "card-00031-4-cmmn-0000-00": {"cardTitle": "Adrenaline Surge", "costumeId": "cos-00031-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-00031-4-cmmn-0000-00"},
   "card-00031-5-uniq-0105-00": {"cardTitle": "Vibrant Shower of Fallen Gold", "costumeId": "cos-00031-uniq-0105-00", "costumeName": "Outdoor Vibe", "leaderSkillId": "live_leader_skill-card-00031-5-uniq-0105-00"},
   "card-03001-4-cmmn-0000-00": {"cardTitle": "Roundtail Rhythm", "costumeId": "cos-03001-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-03001-4-cmmn-0000-00"},
@@ -983,6 +1024,15 @@ const EXPECTED_LEADER_IDENTITIES = {
   "card-04007-4-cmmn-0000-00": {"cardTitle": "Resonant Hope", "costumeId": "cos-04007-cmmn-0000-00", "costumeName": "Dreamy Drop", "leaderSkillId": "live_leader_skill-card-04007-4-cmmn-0000-00"},
   "card-04007-5-uniq-0047-00": {"cardTitle": "Nephilim Sonority", "costumeId": "cos-04007-uniq-0047-00", "costumeName": "Echo of Nephilim", "leaderSkillId": "live_leader_skill-card-04007-5-uniq-0047-00"},
   "card-04007-5-uniq-0106-00": {"cardTitle": "Sowing Hope", "costumeId": "cos-04007-uniq-0106-00", "costumeName": "Girly Vintage", "leaderSkillId": "live_leader_skill-card-04007-5-uniq-0106-00"},
+  "card-00028-5-uniq-0121-00": {"cardTitle": "Resplendent Princess Symphony", "costumeId": "cos-00028-uniq-0121-00", "costumeName": "Regal Fluff Pastel", "leaderSkillId": "live_leader_skill-card-00028-5-uniq-0121-00"},
+  "card-04003-5-uniq-0122-00": {"cardTitle": "Sweet Snow INAvitation", "costumeId": "cos-04003-uniq-0122-00", "costumeName": "Winter White Fairy", "leaderSkillId": "live_leader_skill-card-04003-5-uniq-0122-00"},
+  "card-04013-5-uniq-0123-00": {"cardTitle": "Lured by Candlelight", "costumeId": "cos-04013-uniq-0123-00", "costumeName": "Holly Jolly Gothmas", "leaderSkillId": "live_leader_skill-card-04013-5-uniq-0123-00"},
+  "card-00026-5-uniq-0021-00": {"cardTitle": "Woolly Smile Festival", "costumeId": "cos-00026-uniq-0021-00", "costumeName": "Woolly Fluffy Sheep", "leaderSkillId": "live_leader_skill-card-00026-5-uniq-0021-00"},
+  "card-00032-5-uniq-0026-00": {"cardTitle": "Lion’s Deadeye", "costumeId": "cos-00032-uniq-0026-00", "costumeName": "WH Lion Vanguard", "leaderSkillId": "live_leader_skill-card-00032-5-uniq-0026-00"},
+  "card-03001-5-uniq-0033-00": {"cardTitle": "Sylvan Mischief", "costumeId": "cos-03001-uniq-0033-00", "costumeName": "Magical Forest", "leaderSkillId": "live_leader_skill-card-03001-5-uniq-0033-00"},
+  "card-03006-5-uniq-0038-00": {"cardTitle": "Royal Peafowl Brew", "costumeId": "cos-03006-uniq-0038-00", "costumeName": "Regal Crest Finery", "leaderSkillId": "live_leader_skill-card-03006-5-uniq-0038-00"},
+  "card-03008-5-uniq-0040-00": {"cardTitle": "Tempered Soul Forge", "costumeId": "cos-03008-uniq-0040-00", "costumeName": "Destiny Anvil", "leaderSkillId": "live_leader_skill-card-03008-5-uniq-0040-00"},
+  "card-04016-5-uniq-0055-00": {"cardTitle": "Fluffy Donut Feast", "costumeId": "cos-04016-uniq-0055-00", "costumeName": "Cotton Cloud Aegis", "leaderSkillId": "live_leader_skill-card-04016-5-uniq-0055-00"},
 } as const;
 
 const EXPECTED_GUIDE_ANCHOR_CARD_IDS = [
@@ -1036,6 +1086,10 @@ const EXPECTED_GUIDE_ANCHOR_CARD_IDS = [
   "card-03001-5-uniq-0114-00",
   "card-03002-5-uniq-0113-00",
   "card-03003-5-uniq-0115-00",
+  "card-00015-5-uniq-0120-00",
+  "card-00028-5-uniq-0121-00",
+  "card-04003-5-uniq-0122-00",
+  "card-04013-5-uniq-0123-00",
 ].sort();
 
 const EXPECTED_FORMATION_KINDS = ["accessible-4-star", "premium", "standard"].sort();

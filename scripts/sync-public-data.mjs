@@ -16,13 +16,13 @@ const illustrationDirectory = join(root, "apps", "web", "public", "game", "illus
 const sources = {
   english: {
     repository: "https://github.com/HolodoriDB/holodori-db-eng-diff",
-    commit: "bd0d2f234590ed4bc325978057eef60224014465",
-    masterVersion: "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875",
+    commit: "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
+    masterVersion: "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
   },
   japanese: {
     repository: "https://github.com/HolodoriDB/holodori-db-jpn-diff",
-    commit: "f7e4961e2d9d5b1d1608b550345d78f9d1f6ce73",
-    masterVersion: "9171c5282eaf618dab68c4ca2459cfd386c79aad7fb56db59496f2058f78d875",
+    commit: "45316bc9d4de209fd8502e5a5250bc48a5a12fc2",
+    masterVersion: "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
   },
   art: {
     page: "https://appmedia.jp/hololive-dreams",
@@ -308,6 +308,34 @@ function parseImageTags(html) {
 }
 
 const appMediaAssetOverrideByCardId = {
+  "card-00015-5-uniq-0120-00": {
+    sourcePage: "https://appmedia.jp/hololive-dreams/80234839",
+    iconSourceUrl: "https://appmedia.jp/wp-content/uploads/2026/11/122358_icl64.webp",
+    illustrationSourcePage: "https://game8.jp/hololive-dreams/847835",
+    illustrationSourceUrl: "https://img.game8.jp/13277656/86d9d304d748b6b812e7a8e3ba800f95.webp/original",
+    allowExternalIllustration: true,
+  },
+  "card-00028-5-uniq-0121-00": {
+    sourcePage: "https://appmedia.jp/hololive-dreams/80234893",
+    iconSourceUrl: "https://appmedia.jp/wp-content/uploads/2026/11/122358_g5w4x.webp",
+    illustrationSourcePage: "https://game8.jp/hololive-dreams/847835",
+    illustrationSourceUrl: "https://img.game8.jp/13277657/8f3273f3b9a63d1da8cbef495a2f6c3b.webp/original",
+    allowExternalIllustration: true,
+  },
+  "card-04003-5-uniq-0122-00": {
+    sourcePage: "https://appmedia.jp/hololive-dreams/80234953",
+    iconSourceUrl: "https://appmedia.jp/wp-content/uploads/2026/11/122400_a7ugc.webp",
+    illustrationSourcePage: "https://game8.jp/hololive-dreams/847835",
+    illustrationSourceUrl: "https://img.game8.jp/13277658/7d2eca368c2d008d4965502c61608aff.webp/original",
+    allowExternalIllustration: true,
+  },
+  "card-04013-5-uniq-0123-00": {
+    sourcePage: "https://appmedia.jp/hololive-dreams/80234965",
+    iconSourceUrl: "https://appmedia.jp/wp-content/uploads/2026/11/122359_mt9fu.webp",
+    illustrationSourcePage: "https://game8.jp/hololive-dreams/847835",
+    illustrationSourceUrl: "https://img.game8.jp/13277654/a88b62e19c7fe74ea3edc43c33beeeb9.webp/original",
+    allowExternalIllustration: true,
+  },
   "card-00007-5-uniq-0096-00": {
     sourcePage: "https://appmedia.jp/hololive-dreams/80518837",
     iconSourceUrl: "https://appmedia.jp/wp-content/uploads/2026/10/211757_4mqxz.webp",
@@ -598,6 +626,9 @@ function appMediaImages(html, sourcePage) {
     if (!image.alt || !rawSourceUrl) return [];
 
     const sourceUrl = new URL(rawSourceUrl, sourcePage);
+    if (sourceUrl.origin === "https://appmedia.jp") {
+      sourceUrl.pathname = sourceUrl.pathname.replace(/^\/{2,}/, "/");
+    }
     const appMediaAsset =
       sourceUrl.origin === "https://appmedia.jp" &&
       sourceUrl.pathname.startsWith("/wp-content/uploads/") &&

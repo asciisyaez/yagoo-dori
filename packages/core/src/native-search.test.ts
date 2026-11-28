@@ -588,10 +588,10 @@ describe("native legal-team search", () => {
     });
 
     expect(result.counts).toMatchObject({
-      eligibleMemberCards: 155,
-      eligibleLeaderOutfits: 155,
+      eligibleMemberCards: 159,
+      eligibleLeaderOutfits: 159,
       finalistTeamSets: 2,
-      leaderTeamEvaluations: 310,
+      leaderTeamEvaluations: 318,
     });
     expect(result.counts.formationOrdersAudited).toBeGreaterThanOrEqual(120);
     expect(result.counts.localFormationOrdersAudited).toBeGreaterThan(0);
