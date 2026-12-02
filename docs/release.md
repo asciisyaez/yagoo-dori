@@ -50,6 +50,29 @@ intends to replace the live site with a later reviewed release:
 4. Push the reviewed release commit to `Green` or run **Deploy GitHub Pages** from the Actions tab with `Green` selected.
 5. Confirm the deployment environment reports `https://asciisyaez.github.io/yagoo-dori/` and run the release smoke checks.
 
+## Scheduled game updates
+
+1. Fetch `origin Green`; read production and the most recent successful Pages
+   deploy. Preserve any existing dirty worktree and start the candidate at the
+   current production commit. Run `pnpm data:patch-watch`, then cross-check
+   official notices for changes not reflected in the structured repositories.
+2. Track status against a specific production SHA, upstream revisions and notice
+   IDs. Separate an unchanged result from source failures, missing artwork, or
+   verification failures. Do not reprocess a candidate already in production.
+3. Publish independently verifiable banner or copy changes separately from
+   blocked card, chart or scoring changes where the underlying data is not
+   required. Never replace a missing input with a guessed value or claim that
+   a historical chart is current.
+4. Unattended routine releases require the owner's standing authorization.
+   Run the complete verification sequence on the proposed commit. Re-fetch
+   Green immediately before a non-force fast-forward. Do not change Pages gates
+   as part of intake. Confirm Verify and Pages on the same pushed SHA and a
+   release-specific fact on the live origin. Retain a blocked or partial
+   candidate off the production branch for a later retry.
+5. Keep site improvements that change methodology or behavior separate from
+   routine patch data. Test them on their own candidate and publish only after
+   their regression checks pass.
+
 ## Post-public hardening
 
 - Enable secret scanning, Dependabot alerts, and private vulnerability reporting.

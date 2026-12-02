@@ -54,6 +54,15 @@ pnpm project:status
 
 ## Refreshing generated results
 
+For a scheduled check, fetch `origin Green` and run `pnpm data:patch-watch`.
+It compares pinned public English and Japanese catalog inputs at the exact
+remote production commit, not the local checkout or integration branch.
+`UPSTREAM_MATCHES` applies only to those repositories: still check official
+announcements for dates, songs, and other changes. A new upstream revision
+requires review, not an automatic pin bump. If source access or the Green object
+is missing, the command exits nonzero and explains the blocker. See the
+[release runbook](docs/release.md#scheduled-game-updates).
+
 After reviewing an upstream update, regenerate deterministic outputs in order:
 
 ```powershell

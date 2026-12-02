@@ -37,6 +37,7 @@
     "data:sync:mechanics": "node scripts/sync-mechanics-data.mjs",
     "data:sync:songs": "node scripts/sync-song-data.mjs",
     "data:sync:timelines": "pnpm --filter @yagoo-dori/core timelines:sync && pnpm --filter @yagoo-dori/core timelines:project && pnpm --filter @yagoo-dori/core timelines:project:guides",
+    "data:patch-watch": "node scripts/check-patch-sources.mjs",
     "data:patch-intake": "node scripts/run-patch-intake.mjs",
     "assets:previews": "node scripts/generate-art-previews.mjs",
     "assets:icons": "node scripts/generate-reviewed-icons.mjs",
