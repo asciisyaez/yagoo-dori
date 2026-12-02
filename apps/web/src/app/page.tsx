@@ -175,6 +175,14 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="home-section" aria-labelledby="song-announcement">
+        <h2 id="song-announcement">New in the game</h2>
+        <p>
+          Hakos Baelz’s <strong>HEADSHOT</strong> arrived in hololive Dreams on{" "}
+          <time dateTime="2026-12-01T21:00:00+09:00">December 1 at 9:00 p.m. JST</time>.
+        </p>
+      </section>
+
       <section className="home-section">
         <header className="home-section-heading">
           <div><p>Start here</p><h2>Get to the answer quickly</h2></div>
