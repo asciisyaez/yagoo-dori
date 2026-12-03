@@ -175,6 +175,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="home-section" aria-labelledby="live-together-issue">
+        <h2 id="live-together-issue">Live Together workaround</h2>
+        <p>
+          As of <time dateTime="2026-12-03">December 3, 2026</time>, hololive Dreams reports that Live Together
+          can omit the Song Performer and Group Songs Holomem Board effects. After selecting a song,
+          switch to a different leader and press Confirm. You can then switch back to your original leader.
+          Solo Live is unaffected. <a href="https://x.com/holo_dreams_en/status/2125926606233645141">Official workaround</a>
+        </p>
+        <p>
+          The publisher also reports that loading a saved Holomem Board preset can cost extra Hologold.{" "}
+          <a href="https://x.com/holo_dreams_en/status/2126289144465031550">Official follow-up</a>
+        </p>
+      </section>
+
       <section className="home-section" aria-labelledby="song-announcement">
         <h2 id="song-announcement">New in the game</h2>
         <p>
