@@ -8,8 +8,8 @@ const outputFile = join(root, "data", "generated", "holodori-mechanics.json");
 
 const sourceSnapshot = {
   repository: "https://github.com/HolodoriDB/holodori-db-eng-diff",
-  commit: "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-  masterVersion: "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
+  commit: "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+  masterVersion: "e3c663d672b9f9f8eeb87eec60115f4ce37bc4de43ff405fcd1557242395dd54",
 };
 
 const retrievedAt = process.argv

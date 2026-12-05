@@ -1,411 +1,411 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "yd-mechanics-catalog-1.2.0",
-  "retrievedAt": "2026-11-28",
+  "retrievedAt": "2026-12-05",
   "sourceSnapshot": {
     "repository": "https://github.com/HolodoriDB/holodori-db-eng-diff",
-    "commit": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-    "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85"
+    "commit": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+    "masterVersion": "e3c663d672b9f9f8eeb87eec60115f4ce37bc4de43ff405fcd1557242395dd54"
   },
   "evidenceSources": [
     {
       "id": "holodori-eng:Card.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/Card.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/Card.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:CardLevel.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/CardLevel.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/CardLevel.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:CardLevelLimit.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/CardLevelLimit.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/CardLevelLimit.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:CardPotential.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/CardPotential.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/CardPotential.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:Costume.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/Costume.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/Costume.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveActiveSkillEffect.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveActiveSkillEffect.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveActiveSkillEffect.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveActiveSkillLevel.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveActiveSkillLevel.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveActiveSkillLevel.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveLeaderSkill.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveLeaderSkill.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveLeaderSkill.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LivePassiveSkillEffect.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LivePassiveSkillEffect.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LivePassiveSkillEffect.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LivePassiveSkillLevel.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LivePassiveSkillLevel.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LivePassiveSkillLevel.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveSkillEffectTarget.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveSkillEffectTarget.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveSkillEffectTarget.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveSkillTrigger.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveSkillTrigger.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveSkillTrigger.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LiveSpecialSkillLevel.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LiveSpecialSkillLevel.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LiveSpecialSkillLevel.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeConnectEffect.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeConnectEffect.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeConnectEffect.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeConnectEffectExtent.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeConnectEffectExtent.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeConnectEffectExtent.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeEffect.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeEffect.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeEffect.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeEffectPassiveTrigger.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeEffectPassiveTrigger.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeEffectPassiveTrigger.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeEffectTarget.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeEffectTarget.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeEffectTarget.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeEffectValueLimit.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeEffectValueLimit.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeEffectValueLimit.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeNode.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeNode.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeNode.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreeNodePosition.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreeNodePosition.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreeNodePosition.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:SkillTreePoint.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/SkillTreePoint.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/SkillTreePoint.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:Character.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/Character.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/Character.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:CharacterLevel.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/CharacterLevel.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/CharacterLevel.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:Condition.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/Condition.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/Condition.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangClientCommon_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangClientCommon_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangClientCommon_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveActiveSkillEffect_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveActiveSkillEffect_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveActiveSkillEffect_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLivePassiveSkillEffect_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLivePassiveSkillEffect_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLivePassiveSkillEffect_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveSkillEffectTarget_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveSkillEffectTarget_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveSkillEffectTarget_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveSkillTrigger_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveSkillTrigger_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveSkillTrigger_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedSkillTreeConnectEffect_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedSkillTreeConnectEffect_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedSkillTreeConnectEffect_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedSkillTreeEffect_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedSkillTreeEffect_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedSkillTreeEffect_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedSkillTreeEffectPassiveTrigger_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedSkillTreeEffectPassiveTrigger_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedSkillTreeEffectPassiveTrigger_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedSkillTreeEffectTarget_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedSkillTreeEffectTarget_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedSkillTreeEffectTarget_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveActiveSkillLevel_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveActiveSkillLevel_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveActiveSkillLevel_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLivePassiveSkillLevel_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLivePassiveSkillLevel_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLivePassiveSkillLevel_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveSpecialSkillLevel_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveSpecialSkillLevel_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveSpecialSkillLevel_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangGeneratedLiveLeaderSkill_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangGeneratedLiveLeaderSkill_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangGeneratedLiveLeaderSkill_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangHelpContent_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangHelpContent_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangHelpContent_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "holodori-eng:LangSkillTreePoint_Eng.json",
       "kind": "structured",
-      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/76f8000e75ca813e377ba32a50fa9b4644d6ebbd/LangSkillTreePoint_Eng.json",
-      "upstreamVersion": "76f8000e75ca813e377ba32a50fa9b4644d6ebbd",
-      "retrievedAt": "2026-11-28",
+      "url": "https://github.com/HolodoriDB/holodori-db-eng-diff/blob/093267bbb6ef6240c2f5a4c72ec453f54df57e62/LangSkillTreePoint_Eng.json",
+      "upstreamVersion": "093267bbb6ef6240c2f5a4c72ec453f54df57e62",
+      "retrievedAt": "2026-12-05",
       "transformation": "Direct ID-preserving normalization from the pinned HolodoriDB row data."
     },
     {
       "id": "official:system",
       "kind": "official",
       "url": "https://www.hololive-dreams.com/en/system",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Human-reviewed corroboration for Leader Outfits, skill synergy, Board nodes, and Connect ranges."
     },
     {
       "id": "game8:skill-order",
       "kind": "corroboration",
       "url": "https://game8.jp/hololive-dreams/801512",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Human-reviewed corroboration for the three Member skill families and left-to-right Special order."
     },
     {
       "id": "game8:sora-card",
       "kind": "corroboration",
       "url": "https://game8.jp/hololive-dreams/801297",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Independent max-level parameter cross-check for the four-star Tokino Sora fixture."
     },
     {
       "id": "appmedia:score-guide",
       "kind": "corroboration",
       "url": "https://appmedia.jp/hololive-dreams/80248429",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Editorial cross-check only; no AppMedia ranking or weight enters the mechanics model."
     },
     {
       "id": "community:score-support-observation",
       "kind": "corroboration",
       "url": "https://www.reddit.com/r/Hololive_Dreams/comments/1v8x5q3/score_up_vs_score_effect_up/",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Public score observations retained as provisional evidence, not a verified runtime equation."
     },
     {
       "id": "community:passive-target-test",
       "kind": "corroboration",
       "url": "https://www.reddit.com/r/Hololive_Dreams/comments/1v5upec/passive_skill_question/",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Public target-selection observations retained to test candidate recipient rules."
     },
     {
       "id": "community:passive-target-counterexamples",
       "kind": "corroboration",
       "url": "https://www.reddit.com/r/Hololive_Dreams/comments/1v6d9uh/questions_regarding_passive_buffs/",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Public counterexamples to simple formation-order and stat-priority recipient rules."
     },
     {
       "id": "community:active-overlap-observation",
       "kind": "corroboration",
       "url": "https://www.reddit.com/r/Hololive_Dreams/comments/1v8shq4/a_small_understanding_on_the_rpg_element_of_the/",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Public overlap observations retained as a provisional policy, not a verified mechanic."
     },
     {
       "id": "appmedia:board-guide",
       "kind": "corroboration",
       "url": "https://appmedia.jp/hololive-dreams/80246215",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Human-reviewed corroboration for Board adjacency prerequisites and the point-income boundary."
     },
     {
       "id": "game8:board-connect",
       "kind": "corroboration",
       "url": "https://game8.jp/hololive-dreams/801796",
-      "upstreamVersion": "retrieved-2026-11-28",
-      "retrievedAt": "2026-11-28",
+      "upstreamVersion": "retrieved-2026-12-05",
+      "retrievedAt": "2026-12-05",
       "transformation": "Human-reviewed corroboration for cross-board Connect-card placement exclusivity."
     }
   ],
@@ -734,6 +734,26 @@
         "unit": "permil",
         "targetId": null,
         "description": "Grants Score Support Effect of 65%.",
+        "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+      },
+      {
+        "id": "live_active_skill_effect-score_up_effect_up_permil_up-100",
+        "family": "active",
+        "kind": "score-support",
+        "value": 100,
+        "unit": "permil",
+        "targetId": null,
+        "description": "Grants Score Support Effect of 10%.",
+        "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+      },
+      {
+        "id": "live_active_skill_effect-score_up_effect_up_permil_up-150",
+        "family": "active",
+        "kind": "score-support",
+        "value": 150,
+        "unit": "permil",
+        "targetId": null,
+        "description": "Grants Score Support Effect of 15%.",
         "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
       },
       {
@@ -1836,6 +1856,56 @@
         "unit": "permil",
         "targetId": "live_skill_effect_target-attribute-attribute_2-2",
         "description": "Grants Technique UP 45% to 2 Pure Type Members.",
+        "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+      },
+      {
+        "id": "live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2",
+        "family": "passive",
+        "kind": "all-parameters-up",
+        "value": 500,
+        "unit": "permil",
+        "targetId": "live_skill_effect_target-character_grouping-grp-gen_5-2",
+        "description": "Grants All Stats UP 50% to 2 Gen 5 Members.",
+        "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+      },
+      {
+        "id": "live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self",
+        "family": "passive",
+        "kind": "all-parameters-up",
+        "value": 260,
+        "unit": "permil",
+        "targetId": "live_skill_effect_target-self",
+        "description": "Grants All Stats UP 26% to self.",
+        "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+      },
+      {
+        "id": "live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self",
+        "family": "passive",
+        "kind": "all-parameters-up",
+        "value": 350,
+        "unit": "permil",
+        "targetId": "live_skill_effect_target-self",
+        "description": "Grants All Stats UP 35% to self.",
+        "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+      },
+      {
+        "id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self",
+        "family": "passive",
+        "kind": "active-skill-effect-up",
+        "value": 190,
+        "unit": "permil",
+        "targetId": "live_skill_effect_target-self",
+        "description": "Grants Score Support Effect of 19% to self.",
+        "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+      },
+      {
+        "id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self",
+        "family": "passive",
+        "kind": "active-skill-effect-up",
+        "value": 250,
+        "unit": "permil",
+        "targetId": "live_skill_effect_target-self",
+        "description": "Grants Score Support Effect of 25% to self.",
         "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
       },
       {
@@ -5774,7 +5844,7 @@
         "characterGroupingId": "grp-advent",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Advent is the Leader,",
+        "description": "When Leader is Advent,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5785,7 +5855,7 @@
         "characterGroupingId": "grp-gamers",
         "characterIds": [],
         "judgementType": null,
-        "description": "When GAMERS is the Leader,",
+        "description": "When Leader is GAMERS,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5796,7 +5866,7 @@
         "characterGroupingId": "grp-gen_0",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 0 is the Leader,",
+        "description": "When Leader is Gen 0,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5807,7 +5877,7 @@
         "characterGroupingId": "grp-gen_1",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 1 is the Leader,",
+        "description": "When Leader is Gen 1,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5818,7 +5888,7 @@
         "characterGroupingId": "grp-gen_2",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 2 is the Leader,",
+        "description": "When Leader is Gen 2,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5829,7 +5899,7 @@
         "characterGroupingId": "grp-gen_3",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 3 is the Leader,",
+        "description": "When Leader is Gen 3,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5840,7 +5910,7 @@
         "characterGroupingId": "grp-gen_4",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 4 is the Leader,",
+        "description": "When Leader is Gen 4,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5851,7 +5921,7 @@
         "characterGroupingId": "grp-gen_5",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Gen 5 is the Leader,",
+        "description": "When Leader is Gen 5,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5862,7 +5932,7 @@
         "characterGroupingId": "grp-holox",
         "characterIds": [],
         "judgementType": null,
-        "description": "When holoX is the Leader,",
+        "description": "When Leader is holoX,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5873,7 +5943,7 @@
         "characterGroupingId": "grp-indonesia-gen_1",
         "characterIds": [],
         "judgementType": null,
-        "description": "When ID Gen 1 is the Leader,",
+        "description": "When Leader is ID Gen 1,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5884,7 +5954,7 @@
         "characterGroupingId": "grp-indonesia-gen_2",
         "characterIds": [],
         "judgementType": null,
-        "description": "When ID Gen 2 is the Leader,",
+        "description": "When Leader is ID Gen 2,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5895,7 +5965,7 @@
         "characterGroupingId": "grp-indonesia-gen_3",
         "characterIds": [],
         "judgementType": null,
-        "description": "When ID Gen 3 is the Leader,",
+        "description": "When Leader is ID Gen 3,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5906,7 +5976,7 @@
         "characterGroupingId": "grp-indonesia",
         "characterIds": [],
         "judgementType": null,
-        "description": "When hololive ID is the Leader,",
+        "description": "When Leader is hololive ID,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5917,7 +5987,7 @@
         "characterGroupingId": "grp-myth",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Myth is the Leader,",
+        "description": "When Leader is Myth,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5928,7 +5998,7 @@
         "characterGroupingId": "grp-promise",
         "characterIds": [],
         "judgementType": null,
-        "description": "When Promise is the Leader,",
+        "description": "When Leader is Promise,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -5939,7 +6009,7 @@
         "characterGroupingId": "grp-regloss",
         "characterIds": [],
         "judgementType": null,
-        "description": "When ReGLOSS is the Leader,",
+        "description": "When Leader is ReGLOSS,",
         "sourceRef": "holodori-eng:LiveSkillTrigger.json"
       },
       {
@@ -78804,6 +78874,930 @@
       "scoringEligible": false
     },
     {
+      "cardId": "card-00030-5-uniq-0125-00",
+      "talentId": "chr-00030",
+      "rarity": 5,
+      "sourceRef": "holodori-eng:Card.json",
+      "parameterDistributionPermil": {
+        "performance": 420,
+        "technique": 302,
+        "sense": 278
+      },
+      "parameterSourceRefs": [
+        "holodori-eng:Card.json",
+        "holodori-eng:CardLevel.json",
+        "holodori-eng:CardPotential.json"
+      ],
+      "progression": {
+        "maxLevel": 80,
+        "levelCurve": [
+          {
+            "level": 1,
+            "parameterBaseValue": 5247,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 2,
+            "parameterBaseValue": 5458,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 3,
+            "parameterBaseValue": 5669,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 4,
+            "parameterBaseValue": 5880,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 5,
+            "parameterBaseValue": 6091,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 6,
+            "parameterBaseValue": 6303,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 7,
+            "parameterBaseValue": 6515,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 8,
+            "parameterBaseValue": 6727,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 9,
+            "parameterBaseValue": 6939,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 10,
+            "parameterBaseValue": 7151,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 11,
+            "parameterBaseValue": 7363,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 12,
+            "parameterBaseValue": 7575,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 13,
+            "parameterBaseValue": 7787,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 14,
+            "parameterBaseValue": 7999,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 15,
+            "parameterBaseValue": 8211,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 16,
+            "parameterBaseValue": 8423,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 17,
+            "parameterBaseValue": 8635,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 18,
+            "parameterBaseValue": 8847,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 19,
+            "parameterBaseValue": 9059,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 20,
+            "parameterBaseValue": 9271,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 21,
+            "parameterBaseValue": 9483,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 22,
+            "parameterBaseValue": 9695,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 23,
+            "parameterBaseValue": 9907,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 24,
+            "parameterBaseValue": 10119,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 25,
+            "parameterBaseValue": 10331,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 26,
+            "parameterBaseValue": 10543,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 27,
+            "parameterBaseValue": 10755,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 28,
+            "parameterBaseValue": 10967,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 29,
+            "parameterBaseValue": 11179,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 30,
+            "parameterBaseValue": 11391,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 31,
+            "parameterBaseValue": 11603,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 32,
+            "parameterBaseValue": 11815,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 33,
+            "parameterBaseValue": 12027,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 34,
+            "parameterBaseValue": 12239,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 35,
+            "parameterBaseValue": 12451,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 36,
+            "parameterBaseValue": 12663,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 37,
+            "parameterBaseValue": 12875,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 38,
+            "parameterBaseValue": 13087,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 39,
+            "parameterBaseValue": 13299,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 40,
+            "parameterBaseValue": 13511,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 41,
+            "parameterBaseValue": 13763,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 42,
+            "parameterBaseValue": 14015,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 43,
+            "parameterBaseValue": 14267,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 44,
+            "parameterBaseValue": 14519,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 45,
+            "parameterBaseValue": 14771,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 46,
+            "parameterBaseValue": 15023,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 47,
+            "parameterBaseValue": 15275,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 48,
+            "parameterBaseValue": 15527,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 49,
+            "parameterBaseValue": 15779,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 50,
+            "parameterBaseValue": 16031,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 51,
+            "parameterBaseValue": 16283,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 52,
+            "parameterBaseValue": 16535,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 53,
+            "parameterBaseValue": 16787,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 54,
+            "parameterBaseValue": 17039,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 55,
+            "parameterBaseValue": 17291,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 56,
+            "parameterBaseValue": 17543,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 57,
+            "parameterBaseValue": 17795,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 58,
+            "parameterBaseValue": 18047,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 59,
+            "parameterBaseValue": 18299,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 60,
+            "parameterBaseValue": 18551,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 61,
+            "parameterBaseValue": 18804,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 62,
+            "parameterBaseValue": 19057,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 63,
+            "parameterBaseValue": 19310,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 64,
+            "parameterBaseValue": 19563,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 65,
+            "parameterBaseValue": 19816,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 66,
+            "parameterBaseValue": 20069,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 67,
+            "parameterBaseValue": 20322,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 68,
+            "parameterBaseValue": 20575,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 69,
+            "parameterBaseValue": 20828,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 70,
+            "parameterBaseValue": 21081,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 71,
+            "parameterBaseValue": 21334,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 72,
+            "parameterBaseValue": 21587,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 73,
+            "parameterBaseValue": 21840,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 74,
+            "parameterBaseValue": 22093,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 75,
+            "parameterBaseValue": 22346,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 76,
+            "parameterBaseValue": 22599,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 77,
+            "parameterBaseValue": 22852,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 78,
+            "parameterBaseValue": 23105,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 79,
+            "parameterBaseValue": 23358,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 80,
+            "parameterBaseValue": 23611,
+            "liveDeckPowerPermyriadUp": 8
+          }
+        ],
+        "limitBreaks": [
+          {
+            "limitBreakCount": 0,
+            "levelLimit": 40
+          },
+          {
+            "limitBreakCount": 1,
+            "levelLimit": 50
+          },
+          {
+            "limitBreakCount": 2,
+            "levelLimit": 60
+          },
+          {
+            "limitBreakCount": 3,
+            "levelLimit": 70
+          },
+          {
+            "limitBreakCount": 4,
+            "levelLimit": 80
+          }
+        ],
+        "potential": [
+          {
+            "id": "card_potential_grp-rarity_5:1",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 1,
+            "kind": "active-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:2",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 2,
+            "kind": "all-parameters-up",
+            "value": 100,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:3",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 3,
+            "kind": "special-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:4",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 4,
+            "kind": "passive-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:5",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 5,
+            "kind": "connect-effect-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          }
+        ],
+        "oneCopy": {
+          "level": 80,
+          "activeSkillLevel": 1,
+          "passiveSkillLevel": 1,
+          "specialSkillLevel": 1,
+          "connectEffectLevel": 1,
+          "allParameterPermilUp": 0
+        },
+        "maxPotential": {
+          "level": 80,
+          "activeSkillLevel": 2,
+          "passiveSkillLevel": 2,
+          "specialSkillLevel": 2,
+          "connectEffectLevel": 2,
+          "allParameterPermilUp": 100
+        },
+        "connectEffect": {
+          "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-content_area-005-rare_5",
+          "levels": [
+            {
+              "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-content_area-005-rare_5",
+              "level": 1,
+              "kind": "skill-tree-effect-up",
+              "extentId": "skill_tree_connect_effect_extent-content_area-005",
+              "valuePermil": 1350,
+              "description": "Grants Holomem Board Effect UP 135% to All within range.",
+              "sourceRef": "holodori-eng:SkillTreeConnectEffect.json"
+            },
+            {
+              "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-content_area-005-rare_5",
+              "level": 2,
+              "kind": "skill-tree-effect-up",
+              "extentId": "skill_tree_connect_effect_extent-content_area-005",
+              "valuePermil": 1850,
+              "description": "Grants Holomem Board Effect UP 185% to All within range.",
+              "sourceRef": "holodori-eng:SkillTreeConnectEffect.json"
+            }
+          ]
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "kind": "active",
+            "level": 1,
+            "description": "For 11s, Score UP 50%. Every 32s with a High Probability chance. With 2 or more Gen 5 Members, Score UP 105%.",
+            "cooldownMilliseconds": 32000,
+            "durationMilliseconds": 11000,
+            "activationProbabilityPermil": 550,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-500",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-500",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 500,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 50%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "conditional-override",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-1050",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-1050",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 1050,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 105%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+                  "kind": "deck-character-group-count",
+                  "threshold": 2,
+                  "attribute": null,
+                  "characterGroupingId": "grp-gen_5",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "With 2 or more Gen 5 Members,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": null
+              }
+            ]
+          },
+          {
+            "kind": "active",
+            "level": 2,
+            "description": "For 11s, Score UP 65%. Every 32s with a High Probability chance. With 2 or more Gen 5 Members, Score UP 125%.",
+            "cooldownMilliseconds": 32000,
+            "durationMilliseconds": 11000,
+            "activationProbabilityPermil": 550,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-650",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-650",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 650,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 65%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "conditional-override",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-1250",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-1250",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 1250,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 125%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_card_character_grouping-grp-gen_5-2",
+                  "kind": "deck-character-group-count",
+                  "threshold": 2,
+                  "attribute": null,
+                  "characterGroupingId": "grp-gen_5",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "With 2 or more Gen 5 Members,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": null
+              }
+            ]
+          }
+        ],
+        "passive": [
+          {
+            "kind": "passive",
+            "level": 1,
+            "description": "When Leader is Gen 5, Grants All Stats UP 26% to self.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": null,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "conditional-base",
+                "effectGroupId": "live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self",
+                "effect": {
+                  "id": "live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self",
+                  "family": "passive",
+                  "kind": "all-parameters-up",
+                  "value": 260,
+                  "unit": "permil",
+                  "targetId": "live_skill_effect_target-self",
+                  "description": "Grants All Stats UP 26% to self.",
+                  "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_leader_character_grouping-grp-gen_5",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_leader_character_grouping-grp-gen_5",
+                  "kind": "leader-character-group",
+                  "threshold": null,
+                  "attribute": null,
+                  "characterGroupingId": "grp-gen_5",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "When Leader is Gen 5,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": {
+                  "id": "live_skill_effect_target-self",
+                  "kind": "self",
+                  "attribute": null,
+                  "characterGroupingId": null,
+                  "count": null,
+                  "description": "self",
+                  "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "passive",
+            "level": 2,
+            "description": "When Leader is Gen 5, Grants All Stats UP 35% to self.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": null,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "conditional-base",
+                "effectGroupId": "live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self",
+                "effect": {
+                  "id": "live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self",
+                  "family": "passive",
+                  "kind": "all-parameters-up",
+                  "value": 350,
+                  "unit": "permil",
+                  "targetId": "live_skill_effect_target-self",
+                  "description": "Grants All Stats UP 35% to self.",
+                  "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_leader_character_grouping-grp-gen_5",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_leader_character_grouping-grp-gen_5",
+                  "kind": "leader-character-group",
+                  "threshold": null,
+                  "attribute": null,
+                  "characterGroupingId": "grp-gen_5",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "When Leader is Gen 5,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": {
+                  "id": "live_skill_effect_target-self",
+                  "kind": "self",
+                  "attribute": null,
+                  "characterGroupingId": null,
+                  "count": null,
+                  "description": "self",
+                  "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+                }
+              }
+            ]
+          }
+        ],
+        "special": [
+          {
+            "kind": "special",
+            "level": 1,
+            "description": "For 11s, Grants Score Support Effect of 110%. Skill Activation Rate UP 35%.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": 11000,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1100",
+                "effect": {
+                  "id": "live_special_skill_effect-score_up_effect_up_permil_up-1100",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 1100,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 110%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "additive",
+                "effectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-350",
+                "effect": {
+                  "id": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-350",
+                  "family": "active",
+                  "kind": "activation-rate-up",
+                  "value": 350,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Skill Activation Rate UP 35%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              }
+            ]
+          },
+          {
+            "kind": "special",
+            "level": 2,
+            "description": "For 11s, Grants Score Support Effect of 130%. Skill Activation Rate UP 45%.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": 11000,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1300",
+                "effect": {
+                  "id": "live_special_skill_effect-score_up_effect_up_permil_up-1300",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 1300,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 130%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "additive",
+                "effectGroupId": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-450",
+                "effect": {
+                  "id": "live_special_skill_effect-live_active_skill_activation_probability_up_permil_up-450",
+                  "family": "active",
+                  "kind": "activation-rate-up",
+                  "value": 450,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Skill Activation Rate UP 45%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              }
+            ]
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-00030-uniq-0125-00",
+        "talentId": "chr-00030",
+        "leaderSkillId": "live_leader_skill-card-00030-5-uniq-0125-00",
+        "applications": [
+          {
+            "channel": "primary",
+            "combination": "conditional-base",
+            "effectGroupId": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-450-live_skill_effect_target-all",
+            "effect": {
+              "id": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-450-live_skill_effect_target-all",
+              "family": "passive",
+              "kind": "active-skill-effect-up",
+              "value": 450,
+              "unit": "permil",
+              "targetId": "live_skill_effect_target-all",
+              "description": "Grants Score Support Effect of 45% to all.",
+              "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+            },
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_3-4",
+            "trigger": {
+              "id": "live_skill_trigger-deck_card_attribute-attribute_3-4",
+              "kind": "deck-attribute-count",
+              "threshold": 4,
+              "attribute": "happy",
+              "characterGroupingId": null,
+              "characterIds": [],
+              "judgementType": null,
+              "description": "With 4 or more Happy Type Members,",
+              "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+            },
+            "target": {
+              "id": "live_skill_effect_target-all",
+              "kind": "all",
+              "attribute": null,
+              "characterGroupingId": null,
+              "count": null,
+              "description": "all",
+              "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+            }
+          },
+          {
+            "channel": "additional",
+            "combination": "conditional-additive",
+            "effectGroupId": "live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2",
+            "effect": {
+              "id": "live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2",
+              "family": "passive",
+              "kind": "all-parameters-up",
+              "value": 500,
+              "unit": "permil",
+              "targetId": "live_skill_effect_target-character_grouping-grp-gen_5-2",
+              "description": "Grants All Stats UP 50% to 2 Gen 5 Members.",
+              "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+            },
+            "triggerGroupId": "live_skill_trigger-deck_card_attribute-attribute_3-4",
+            "trigger": {
+              "id": "live_skill_trigger-deck_card_attribute-attribute_3-4",
+              "kind": "deck-attribute-count",
+              "threshold": 4,
+              "attribute": "happy",
+              "characterGroupingId": null,
+              "characterIds": [],
+              "judgementType": null,
+              "description": "With 4 or more Happy Type Members,",
+              "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+            },
+            "target": {
+              "id": "live_skill_effect_target-character_grouping-grp-gen_5-2",
+              "kind": "character-group",
+              "attribute": null,
+              "characterGroupingId": "grp-gen_5",
+              "count": 2,
+              "description": "2 Gen 5 Members",
+              "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+            }
+          }
+        ],
+        "sourceRefs": [
+          "holodori-eng:Costume.json",
+          "holodori-eng:LiveLeaderSkill.json"
+        ]
+      },
+      "coverage": {
+        "allReferencesMapped": true,
+        "unresolvedReferenceIds": []
+      },
+      "unresolvedRuleIds": [
+        "runtime-score-equation",
+        "passive-target-selection-order",
+        "effect-stacking-and-rounding",
+        "special-timeline",
+        "active-skill-collision",
+        "timed-note-events"
+      ],
+      "scoringEligible": false
+    },
+    {
       "cardId": "card-00031-4-cmmn-0000-00",
       "talentId": "chr-00031",
       "rarity": 4,
@@ -93709,6 +94703,858 @@
             },
             "triggerGroupId": null,
             "trigger": null,
+            "target": {
+              "id": "live_skill_effect_target-all",
+              "kind": "all",
+              "attribute": null,
+              "characterGroupingId": null,
+              "count": null,
+              "description": "all",
+              "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+            }
+          }
+        ],
+        "sourceRefs": [
+          "holodori-eng:Costume.json",
+          "holodori-eng:LiveLeaderSkill.json"
+        ]
+      },
+      "coverage": {
+        "allReferencesMapped": true,
+        "unresolvedReferenceIds": []
+      },
+      "unresolvedRuleIds": [
+        "runtime-score-equation",
+        "passive-target-selection-order",
+        "effect-stacking-and-rounding",
+        "special-timeline",
+        "active-skill-collision",
+        "timed-note-events"
+      ],
+      "scoringEligible": false
+    },
+    {
+      "cardId": "card-00037-5-uniq-0124-00",
+      "talentId": "chr-00037",
+      "rarity": 5,
+      "sourceRef": "holodori-eng:Card.json",
+      "parameterDistributionPermil": {
+        "performance": 268,
+        "technique": 430,
+        "sense": 302
+      },
+      "parameterSourceRefs": [
+        "holodori-eng:Card.json",
+        "holodori-eng:CardLevel.json",
+        "holodori-eng:CardPotential.json"
+      ],
+      "progression": {
+        "maxLevel": 80,
+        "levelCurve": [
+          {
+            "level": 1,
+            "parameterBaseValue": 5236,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 2,
+            "parameterBaseValue": 5447,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 3,
+            "parameterBaseValue": 5658,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 4,
+            "parameterBaseValue": 5869,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 5,
+            "parameterBaseValue": 6080,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 6,
+            "parameterBaseValue": 6291,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 7,
+            "parameterBaseValue": 6502,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 8,
+            "parameterBaseValue": 6713,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 9,
+            "parameterBaseValue": 6924,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 10,
+            "parameterBaseValue": 7135,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 11,
+            "parameterBaseValue": 7346,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 12,
+            "parameterBaseValue": 7557,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 13,
+            "parameterBaseValue": 7768,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 14,
+            "parameterBaseValue": 7979,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 15,
+            "parameterBaseValue": 8190,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 16,
+            "parameterBaseValue": 8401,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 17,
+            "parameterBaseValue": 8612,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 18,
+            "parameterBaseValue": 8823,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 19,
+            "parameterBaseValue": 9034,
+            "liveDeckPowerPermyriadUp": 0
+          },
+          {
+            "level": 20,
+            "parameterBaseValue": 9245,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 21,
+            "parameterBaseValue": 9456,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 22,
+            "parameterBaseValue": 9667,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 23,
+            "parameterBaseValue": 9879,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 24,
+            "parameterBaseValue": 10091,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 25,
+            "parameterBaseValue": 10303,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 26,
+            "parameterBaseValue": 10515,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 27,
+            "parameterBaseValue": 10727,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 28,
+            "parameterBaseValue": 10939,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 29,
+            "parameterBaseValue": 11151,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 30,
+            "parameterBaseValue": 11363,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 31,
+            "parameterBaseValue": 11575,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 32,
+            "parameterBaseValue": 11787,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 33,
+            "parameterBaseValue": 11999,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 34,
+            "parameterBaseValue": 12211,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 35,
+            "parameterBaseValue": 12423,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 36,
+            "parameterBaseValue": 12635,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 37,
+            "parameterBaseValue": 12847,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 38,
+            "parameterBaseValue": 13059,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 39,
+            "parameterBaseValue": 13271,
+            "liveDeckPowerPermyriadUp": 1
+          },
+          {
+            "level": 40,
+            "parameterBaseValue": 13483,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 41,
+            "parameterBaseValue": 13734,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 42,
+            "parameterBaseValue": 13986,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 43,
+            "parameterBaseValue": 14238,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 44,
+            "parameterBaseValue": 14490,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 45,
+            "parameterBaseValue": 14742,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 46,
+            "parameterBaseValue": 14994,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 47,
+            "parameterBaseValue": 15246,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 48,
+            "parameterBaseValue": 15498,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 49,
+            "parameterBaseValue": 15750,
+            "liveDeckPowerPermyriadUp": 2
+          },
+          {
+            "level": 50,
+            "parameterBaseValue": 16002,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 51,
+            "parameterBaseValue": 16254,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 52,
+            "parameterBaseValue": 16506,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 53,
+            "parameterBaseValue": 16758,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 54,
+            "parameterBaseValue": 17010,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 55,
+            "parameterBaseValue": 17262,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 56,
+            "parameterBaseValue": 17514,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 57,
+            "parameterBaseValue": 17766,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 58,
+            "parameterBaseValue": 18018,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 59,
+            "parameterBaseValue": 18270,
+            "liveDeckPowerPermyriadUp": 3
+          },
+          {
+            "level": 60,
+            "parameterBaseValue": 18522,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 61,
+            "parameterBaseValue": 18774,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 62,
+            "parameterBaseValue": 19026,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 63,
+            "parameterBaseValue": 19278,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 64,
+            "parameterBaseValue": 19530,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 65,
+            "parameterBaseValue": 19782,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 66,
+            "parameterBaseValue": 20034,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 67,
+            "parameterBaseValue": 20286,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 68,
+            "parameterBaseValue": 20538,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 69,
+            "parameterBaseValue": 20790,
+            "liveDeckPowerPermyriadUp": 4
+          },
+          {
+            "level": 70,
+            "parameterBaseValue": 21042,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 71,
+            "parameterBaseValue": 21294,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 72,
+            "parameterBaseValue": 21546,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 73,
+            "parameterBaseValue": 21798,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 74,
+            "parameterBaseValue": 22050,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 75,
+            "parameterBaseValue": 22302,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 76,
+            "parameterBaseValue": 22554,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 77,
+            "parameterBaseValue": 22806,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 78,
+            "parameterBaseValue": 23058,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 79,
+            "parameterBaseValue": 23310,
+            "liveDeckPowerPermyriadUp": 5
+          },
+          {
+            "level": 80,
+            "parameterBaseValue": 23562,
+            "liveDeckPowerPermyriadUp": 8
+          }
+        ],
+        "limitBreaks": [
+          {
+            "limitBreakCount": 0,
+            "levelLimit": 40
+          },
+          {
+            "limitBreakCount": 1,
+            "levelLimit": 50
+          },
+          {
+            "limitBreakCount": 2,
+            "levelLimit": 60
+          },
+          {
+            "limitBreakCount": 3,
+            "levelLimit": 70
+          },
+          {
+            "limitBreakCount": 4,
+            "levelLimit": 80
+          }
+        ],
+        "potential": [
+          {
+            "id": "card_potential_grp-rarity_5:1",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 1,
+            "kind": "active-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:2",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 2,
+            "kind": "all-parameters-up",
+            "value": 100,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:3",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 3,
+            "kind": "special-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:4",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 4,
+            "kind": "passive-skill-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          },
+          {
+            "id": "card_potential_grp-rarity_5:5",
+            "groupId": "card_potential_grp-rarity_5",
+            "stage": 5,
+            "kind": "connect-effect-level-up",
+            "value": 2,
+            "sourceRef": "holodori-eng:CardPotential.json"
+          }
+        ],
+        "oneCopy": {
+          "level": 80,
+          "activeSkillLevel": 1,
+          "passiveSkillLevel": 1,
+          "specialSkillLevel": 1,
+          "connectEffectLevel": 1,
+          "allParameterPermilUp": 0
+        },
+        "maxPotential": {
+          "level": 80,
+          "activeSkillLevel": 2,
+          "passiveSkillLevel": 2,
+          "specialSkillLevel": 2,
+          "connectEffectLevel": 2,
+          "allParameterPermilUp": 100
+        },
+        "connectEffect": {
+          "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-card_area-005-rare_5",
+          "levels": [
+            {
+              "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-card_area-005-rare_5",
+              "level": 1,
+              "kind": "skill-tree-effect-up",
+              "extentId": "skill_tree_connect_effect_extent-card_area-005",
+              "valuePermil": 1350,
+              "description": "Grants Holomem Board Effect UP 135% to All within range.",
+              "sourceRef": "holodori-eng:SkillTreeConnectEffect.json"
+            },
+            {
+              "id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-card_area-005-rare_5",
+              "level": 2,
+              "kind": "skill-tree-effect-up",
+              "extentId": "skill_tree_connect_effect_extent-card_area-005",
+              "valuePermil": 1850,
+              "description": "Grants Holomem Board Effect UP 185% to All within range.",
+              "sourceRef": "holodori-eng:SkillTreeConnectEffect.json"
+            }
+          ]
+        }
+      },
+      "skills": {
+        "active": [
+          {
+            "kind": "active",
+            "level": 1,
+            "description": "For 9s, Score UP 95%. Every 28s with a High Probability chance. With 2 or more holoX Members, Grants Score Support Effect of 10%.",
+            "cooldownMilliseconds": 28000,
+            "durationMilliseconds": 9000,
+            "activationProbabilityPermil": 550,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-950",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-950",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 950,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 95%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "conditional-override",
+                "effectGroupId": "live_active_skill_effect-score_up_effect_up_permil_up-100",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_effect_up_permil_up-100",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 100,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 10%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+                  "kind": "deck-character-group-count",
+                  "threshold": 2,
+                  "attribute": null,
+                  "characterGroupingId": "grp-holox",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "With 2 or more holoX Members,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": null
+              }
+            ]
+          },
+          {
+            "kind": "active",
+            "level": 2,
+            "description": "For 9s, Score UP 110%. Every 28s with a High Probability chance. With 2 or more holoX Members, Grants Score Support Effect of 15%.",
+            "cooldownMilliseconds": 28000,
+            "durationMilliseconds": 9000,
+            "activationProbabilityPermil": 550,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_active_skill_effect-score_up_permil_up-1100",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_permil_up-1100",
+                  "family": "active",
+                  "kind": "score-up",
+                  "value": 1100,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Score UP 110%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              },
+              {
+                "channel": "additional",
+                "combination": "conditional-override",
+                "effectGroupId": "live_active_skill_effect-score_up_effect_up_permil_up-150",
+                "effect": {
+                  "id": "live_active_skill_effect-score_up_effect_up_permil_up-150",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 150,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 15%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+                  "kind": "deck-character-group-count",
+                  "threshold": 2,
+                  "attribute": null,
+                  "characterGroupingId": "grp-holox",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "With 2 or more holoX Members,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": null
+              }
+            ]
+          }
+        ],
+        "passive": [
+          {
+            "kind": "passive",
+            "level": 1,
+            "description": "When Leader is holoX, Grants Score Support Effect of 19% to self.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": null,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "conditional-base",
+                "effectGroupId": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self",
+                "effect": {
+                  "id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self",
+                  "family": "passive",
+                  "kind": "active-skill-effect-up",
+                  "value": 190,
+                  "unit": "permil",
+                  "targetId": "live_skill_effect_target-self",
+                  "description": "Grants Score Support Effect of 19% to self.",
+                  "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_leader_character_grouping-grp-holox",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_leader_character_grouping-grp-holox",
+                  "kind": "leader-character-group",
+                  "threshold": null,
+                  "attribute": null,
+                  "characterGroupingId": "grp-holox",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "When Leader is holoX,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": {
+                  "id": "live_skill_effect_target-self",
+                  "kind": "self",
+                  "attribute": null,
+                  "characterGroupingId": null,
+                  "count": null,
+                  "description": "self",
+                  "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "passive",
+            "level": 2,
+            "description": "When Leader is holoX, Grants Score Support Effect of 25% to self.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": null,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "conditional-base",
+                "effectGroupId": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self",
+                "effect": {
+                  "id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self",
+                  "family": "passive",
+                  "kind": "active-skill-effect-up",
+                  "value": 250,
+                  "unit": "permil",
+                  "targetId": "live_skill_effect_target-self",
+                  "description": "Grants Score Support Effect of 25% to self.",
+                  "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+                },
+                "triggerGroupId": "live_skill_trigger-deck_leader_character_grouping-grp-holox",
+                "trigger": {
+                  "id": "live_skill_trigger-deck_leader_character_grouping-grp-holox",
+                  "kind": "leader-character-group",
+                  "threshold": null,
+                  "attribute": null,
+                  "characterGroupingId": "grp-holox",
+                  "characterIds": [],
+                  "judgementType": null,
+                  "description": "When Leader is holoX,",
+                  "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+                },
+                "target": {
+                  "id": "live_skill_effect_target-self",
+                  "kind": "self",
+                  "attribute": null,
+                  "characterGroupingId": null,
+                  "count": null,
+                  "description": "self",
+                  "sourceRef": "holodori-eng:LiveSkillEffectTarget.json"
+                }
+              }
+            ]
+          }
+        ],
+        "special": [
+          {
+            "kind": "special",
+            "level": 1,
+            "description": "For 14s, Grants Score Support Effect of 95%.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": 14000,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-950",
+                "effect": {
+                  "id": "live_special_skill_effect-score_up_effect_up_permil_up-950",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 950,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 95%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              }
+            ]
+          },
+          {
+            "kind": "special",
+            "level": 2,
+            "description": "For 14s, Grants Score Support Effect of 115%.",
+            "cooldownMilliseconds": null,
+            "durationMilliseconds": 14000,
+            "activationProbabilityPermil": null,
+            "applications": [
+              {
+                "channel": "primary",
+                "combination": "base",
+                "effectGroupId": "live_special_skill_effect-score_up_effect_up_permil_up-1150",
+                "effect": {
+                  "id": "live_special_skill_effect-score_up_effect_up_permil_up-1150",
+                  "family": "active",
+                  "kind": "score-support",
+                  "value": 1150,
+                  "unit": "permil",
+                  "targetId": null,
+                  "description": "Grants Score Support Effect of 115%.",
+                  "sourceRef": "holodori-eng:LiveActiveSkillEffect.json"
+                },
+                "triggerGroupId": null,
+                "trigger": null,
+                "target": null
+              }
+            ]
+          }
+        ]
+      },
+      "leaderOutfit": {
+        "costumeId": "cos-00037-uniq-0124-00",
+        "talentId": "chr-00037",
+        "leaderSkillId": "live_leader_skill-card-00037-5-uniq-0124-00",
+        "applications": [
+          {
+            "channel": "primary",
+            "combination": "conditional-base",
+            "effectGroupId": "live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all",
+            "effect": {
+              "id": "live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all",
+              "family": "passive",
+              "kind": "technique-up",
+              "value": 1350,
+              "unit": "permil",
+              "targetId": "live_skill_effect_target-all",
+              "description": "Grants Technique UP 135% to all.",
+              "sourceRef": "holodori-eng:LivePassiveSkillEffect.json"
+            },
+            "triggerGroupId": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+            "trigger": {
+              "id": "live_skill_trigger-deck_card_character_grouping-grp-holox-2",
+              "kind": "deck-character-group-count",
+              "threshold": 2,
+              "attribute": null,
+              "characterGroupingId": "grp-holox",
+              "characterIds": [],
+              "judgementType": null,
+              "description": "With 2 or more holoX Members,",
+              "sourceRef": "holodori-eng:LiveSkillTrigger.json"
+            },
             "target": {
               "id": "live_skill_effect_target-all",
               "kind": "all",
@@ -154373,8 +156219,8 @@
     }
   ],
   "coverage": {
-    "cards": 159,
-    "mappedCards": 159,
+    "cards": 161,
+    "mappedCards": 161,
     "unresolvedReferences": []
   }
 }
