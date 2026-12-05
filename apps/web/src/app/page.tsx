@@ -187,9 +187,14 @@ export default function HomePage() {
           excess Hologold charges when loading Board presets.
         </p>
         <p>
-          The music video for <strong>Holy Hurry Merry Go Round!!</strong> is scheduled for{" "}
-          <time dateTime="2026-12-05T20:00:00+09:00">December 5 at 8:00 p.m. JST</time>.
-          The song was announced for the next in-game event.
+          <strong>Untying Snowbound Secrets</strong> features Yukihana Lamy and Hakui Koyori.
+          The announced start is <time dateTime="2026-12-06T12:00:00+09:00">December 6 at noon JST</time>.
+          The event set pieces are Holy Hurry Merry Go Round!!, Muteki☆Honki da Survivor!,
+          and Girls seeks Q.E.D. (2025 ver.).{" "}
+          <a href="https://x.com/holo_dreams_en/status/2129176460250517793">Official event notice</a>
+        </p>
+        <p>
+          <a href="https://youtu.be/rdGK1zm-PFk">Watch the official Holy Hurry Merry Go Round!! music video</a>.
         </p>
       </section>
 
