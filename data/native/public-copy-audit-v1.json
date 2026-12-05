@@ -204,7 +204,7 @@
       "file": "apps/web/src/app/page.tsx",
       "context": "Exact five-card formations",
       "term": "exact",
-      "location": "apps/web/src/app/page.tsx:242",
+      "location": "apps/web/src/app/page.tsx:249",
       "sourceKind": "jsx-text",
       "disposition": "allowed-scoped",
       "justification": "Exact describes the fixed five-card formation record shown by the database."
@@ -4080,7 +4080,7 @@
   "violations": [],
   "unresolved": [],
   "runtimeMetadata": {
-    "generatedAt": "2026-12-05T12:03:03.699Z"
+    "generatedAt": "2026-12-05T14:13:04.366Z"
   },
-  "stableDigest": "5b74a68eb51181f8489b87e0335615eee1648f91ab38cbeb9edf4926c7fcad42"
+  "stableDigest": "e7516d04639574ac78aab7b6c905454a582b7715da3e472817fc0699b956cd62"
 }

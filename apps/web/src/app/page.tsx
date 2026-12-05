@@ -194,6 +194,13 @@ export default function HomePage() {
           <a href="https://x.com/holo_dreams_en/status/2129176460250517793">Official event notice</a>
         </p>
         <p>
+          A gacha featuring new 5★ Members Yukihana Lamy and Hakui Koyori is scheduled for{" "}
+          <time dateTime="2026-12-06T11:00:00+09:00">December 6 at 11:00 a.m. JST</time>.{" "}
+          <a href="https://x.com/hololive_dreams/status/2129184017434263749">Lamy preview</a>
+          {" · "}
+          <a href="https://x.com/hololive_dreams/status/2129187782287413516">Koyori preview</a>
+        </p>
+        <p>
           <a href="https://youtu.be/rdGK1zm-PFk">Watch the official Holy Hurry Merry Go Round!! music video</a>.
         </p>
       </section>
