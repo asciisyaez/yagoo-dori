@@ -188,7 +188,10 @@ export default function HomePage() {
         </p>
         <p>
           <strong>Untying Snowbound Secrets</strong> features Yukihana Lamy and Hakui Koyori.
-          The announced start is <time dateTime="2026-12-06T12:00:00+09:00">December 6 at noon JST</time>.
+          The score challenge runs through{" "}
+          <time dateTime="2026-12-14T10:59:00Z">December 14 at 10:59 UTC</time>
+          {" "}(6:59 p.m. SGT).{" "}
+          <a href="https://x.com/holo_dreams_en/status/2129414888946860193">Official challenge deadline</a>.
           The event set pieces are Holy Hurry Merry Go Round!!, Muteki☆Honki da Survivor!,
           and Girls seeks Q.E.D. (2025 ver.).{" "}
           <a href="https://x.com/holo_dreams_en/status/2129176460250517793">Official event notice</a>
