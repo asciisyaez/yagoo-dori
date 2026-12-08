@@ -188,7 +188,7 @@ export default function HomePage() {
         </p>
         <p>
           <strong>Untying Snowbound Secrets</strong> features Yukihana Lamy and Hakui Koyori.
-          The score challenge runs through{" "}
+          The challenge runs through{" "}
           <time dateTime="2026-12-14T10:59:00Z">December 14 at 10:59 UTC</time>
           {" "}(6:59 p.m. SGT).{" "}
           <a href="https://x.com/holo_dreams_en/status/2129414888946860193">Official challenge deadline</a>.
