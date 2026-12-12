@@ -178,6 +178,17 @@ export default function HomePage() {
       <section className="home-section" aria-labelledby="song-announcement">
         <h2 id="song-announcement">New in the game</h2>
         <p>
+          Kobo Kanaeru’s <strong>Oh! Asmara</strong> is now playable in hololive Dreams.{" "}
+          <a href="https://x.com/holo_dreams_en/status/2131407806645567562">Official song announcement</a>.
+        </p>
+        <p>
+          Kobo’s birthday gifts include a badge and three Live Boost Drinks.
+          Claim the drinks by{" "}
+          <time dateTime="2026-12-13T14:59:00Z">December 13 at 11:59 p.m. JST</time>
+          {" "}(10:59 p.m. SGT).{" "}
+          <a href="https://x.com/holo_dreams_en/status/2131406651748163990">Official birthday notice</a>.
+        </p>
+        <p>
           Hakos Baelz’s <strong>HEADSHOT</strong> arrived in hololive Dreams on{" "}
           <time dateTime="2026-12-01T21:00:00+09:00">December 1 at 9:00 p.m. JST</time>.
         </p>
