@@ -9,3 +9,8 @@ Outcome: **BLOCKED**; candidate evidence only. Latest verified public Pages/Gree
 - Kobo's notice is already live. Upstream difficulty counts for `m0410` do not provide note timings; keep the scoring corpus and current chart availability unchanged unless independently verified.
 
 Independently, a report-only deterministic watcher would compare catalogue pins at the last successful Pages deploy, not simply Green tip. Keep any watcher implementation separate from this candidate and preserve all release gates.
+
+## December 13 hourly recheck
+
+- Checked 2026-12-13T18:16:59Z. Outcome **BLOCKED**. GitHub confirmed Green `955f9fa58bcebf4337bbf8f477fe5cf8abc5d9b7` and successful Verify 49045772952 and Pages 49045772959. A fresh live homepage fetch confirmed notices 2131767622941520227 and 2131766558108401980. Official EN/JP news indexes contain the same four entries.
+- Upstream EN `bdab97d063de4a9f3d2824c6e15c97d21c1202b9` and JP `a427c082621e955673b04d54dfec558d0f5b5702` confirmed through GitHub. Inspected candidate `cfb44cf7d6e3b44b28afea1a29e762cb7088d7a7` read-only before recording this note. The Cloud workspace reported offline, so the local Green fetch, patch watch, and artwork download could not run. Retry them when shell access returns.
