@@ -178,6 +178,17 @@ export default function HomePage() {
       <section className="home-section" aria-labelledby="song-announcement">
         <h2 id="song-announcement">New in the game</h2>
         <p>
+          Nakiri Ayame’s <strong>Kawayo</strong> is now playable in hololive Dreams.{" "}
+          <a href="https://x.com/holo_dreams_en/status/2131767622941520227">Official song announcement</a>.
+        </p>
+        <p>
+          Ayame’s birthday gifts include a badge and three Live Boost Drinks.
+          Claim the drinks by{" "}
+          <time dateTime="2026-12-14T14:59:00Z">December 14 at 11:59 p.m. JST</time>
+          {" "}(10:59 p.m. SGT).{" "}
+          <a href="https://x.com/holo_dreams_en/status/2131766558108401980">Official birthday notice</a>.
+        </p>
+        <p>
           Kobo Kanaeru’s <strong>Oh! Asmara</strong> is now playable in hololive Dreams.{" "}
           <a href="https://x.com/holo_dreams_en/status/2131407806645567562">Official song announcement</a>.
         </p>
